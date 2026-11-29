@@ -4,10 +4,10 @@
     "atcoder": {
       "username": "ParkDM",
       "profile_url": "https://atcoder.jp/users/ParkDM",
-      "rating": 587,
+      "rating": 610,
       "highest_rating": 691,
-      "rank": 29770,
-      "rated_contests": 9,
+      "rank": 28915,
+      "rated_contests": 10,
       "provisional": true,
       "history": [
         {
@@ -63,11 +63,17 @@
           "rating": 587,
           "contest": "AtCoder Beginner Contest 485",
           "place": 9007
+        },
+        {
+          "date": "2026-11-28",
+          "rating": 610,
+          "contest": "AtCoder Beginner Contest 486",
+          "place": 4279
         }
       ],
-      "latest_contest_url": "https://atcoder.jp/contests/abc485",
-      "top_percent": 23.94,
-      "updated_at": "2026-11-28T06:05:48Z"
+      "latest_contest_url": "https://atcoder.jp/contests/abc486",
+      "top_percent": 23.11,
+      "updated_at": "2026-11-29T05:24:33Z"
     },
     "leetcode": {
       "username": "Dongmyung",
@@ -78,7 +84,7 @@
         "Medium": 17,
         "Hard": 1
       },
-      "profile_rank": 4092053,
+      "profile_rank": 4093193,
       "active_days": 10,
       "activity_year": 2026,
       "contest": {
@@ -87,7 +93,7 @@
         "attended": 0,
         "top_percent": null
       },
-      "updated_at": "2026-11-28T06:05:48Z"
+      "updated_at": "2026-11-29T05:24:33Z"
     }
   }
 }
