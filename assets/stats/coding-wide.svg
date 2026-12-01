@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="294" viewBox="0 0 760 294" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">Coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 610 provisional, algorithm rank #28,915, 10 rated contests; updated 2026-11-30 UTC. LeetCode Dongmyung: 26 problems solved, Easy 8, Medium 17, Hard 1, contest rating unrated, 10 active days in 2026, profile rank #4,094,414; updated 2026-11-30 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 610 provisional, algorithm rank #28,915, 10 rated contests; updated 2026-12-01 UTC. LeetCode Dongmyung: 26 problems solved, Easy 8, Medium 17, Hard 1, contest rating unrated, 10 active days in 2026, profile rank #4,097,587; updated 2026-12-01 UTC.</desc>
 <rect x="0.5" y="0.5" width="369" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="32" fill="#9EC5FF" font-size="20" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="350" y="32" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="end">ParkDM</text>
@@ -25,7 +25,7 @@
 <circle cx="350.0" cy="209.28" r="3" fill="#9EC5FF"/>
 <text x="20" y="256" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="start">09-26</text>
 <text x="350" y="256" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="end">11-28</text>
-<text x="20" y="280" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2026-11-30 05:56 UTC</text>
+<text x="20" y="280" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2026-12-01 14:02 UTC</text>
 <rect x="390.5" y="0.5" width="369" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="410" y="32" fill="#FF9EA8" font-size="20" font-weight="600" text-anchor="start">LeetCode</text>
 <text x="740" y="32" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="end">Dongmyung</text>
@@ -42,6 +42,6 @@
 <text x="410.0" y="233" fill="#9CE5B8" font-size="14" font-weight="400" text-anchor="start">Easy 8</text>
 <text x="575.0" y="233" fill="#FFE599" font-size="14" font-weight="400" text-anchor="middle">Medium 17</text>
 <text x="740.0" y="233" fill="#FF9EA8" font-size="14" font-weight="400" text-anchor="end">Hard 1</text>
-<text x="410" y="256" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="start">Profile rank: #4,094,414</text>
-<text x="410" y="280" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2026-11-30 05:56 UTC</text>
+<text x="410" y="256" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="start">Profile rank: #4,097,587</text>
+<text x="410" y="280" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2026-12-01 14:02 UTC</text>
 </svg>
