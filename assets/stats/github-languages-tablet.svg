@@ -1,45 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="346" viewBox="0 -6 600 346" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
-<title id="title">Most used languages</title><desc id="desc">GitHub Dongmyung378: 2 stars earned, 505 public commit contributions in the last 365 days, 0 public pull requests, 0 public issues; 521 contributions on the public calendar, current streak 6 days, longest streak 27 days. Updated 2026-12-01T14:02:03Z UTC.</desc>
+<title id="title">Most used languages</title><desc id="desc">GitHub Dongmyung378: 2 stars earned, 531 public commit contributions in the last 365 days, 0 public pull requests, 0 public issues; 547 contributions on the public calendar, current streak 7 days, longest streak 27 days. Updated 2026-12-02T19:55:17Z UTC.</desc>
 <rect x=".5" y=".5" width="599" height="333" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="22" y="35" fill="#FFE599" font-size="23" font-weight="600" text-anchor="start">Most used languages</text>
 <text x="22" y="65" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="start">Public, non-fork repositories</text>
 <defs><clipPath id="bar"><rect x="22" y="83" width="556" height="12" rx="6"/></clipPath></defs>
-<rect x="22.000" y="83" width="404.982" height="12" fill="#3572A5" clip-path="url(#bar)"/>
-<rect x="426.982" y="83" width="69.194" height="12" fill="#f34b7d" clip-path="url(#bar)"/>
-<rect x="496.176" y="83" width="27.152" height="12" fill="#DA5B0B" clip-path="url(#bar)"/>
-<rect x="523.328" y="83" width="18.728" height="12" fill="#b07219" clip-path="url(#bar)"/>
-<rect x="542.056" y="83" width="13.879" height="12" fill="#4F5D95" clip-path="url(#bar)"/>
-<rect x="555.935" y="83" width="12.510" height="12" fill="#e34c26" clip-path="url(#bar)"/>
-<rect x="568.445" y="83" width="3.581" height="12" fill="#f1e05a" clip-path="url(#bar)"/>
-<rect x="572.026" y="83" width="2.066" height="12" fill="#663399" clip-path="url(#bar)"/>
-<rect x="574.091" y="83" width="3.909" height="12" fill="#8DA2B8" clip-path="url(#bar)"/>
+<rect x="22.000" y="83" width="405.312" height="12" fill="#3572A5" clip-path="url(#bar)"/>
+<rect x="427.312" y="83" width="73.602" height="12" fill="#f34b7d" clip-path="url(#bar)"/>
+<rect x="500.913" y="83" width="25.580" height="12" fill="#DA5B0B" clip-path="url(#bar)"/>
+<rect x="526.494" y="83" width="17.644" height="12" fill="#b07219" clip-path="url(#bar)"/>
+<rect x="544.137" y="83" width="13.075" height="12" fill="#4F5D95" clip-path="url(#bar)"/>
+<rect x="557.212" y="83" width="11.786" height="12" fill="#e34c26" clip-path="url(#bar)"/>
+<rect x="568.998" y="83" width="3.373" height="12" fill="#f1e05a" clip-path="url(#bar)"/>
+<rect x="572.372" y="83" width="1.946" height="12" fill="#663399" clip-path="url(#bar)"/>
+<rect x="574.318" y="83" width="3.682" height="12" fill="#8DA2B8" clip-path="url(#bar)"/>
 <circle cx="28" cy="115" r="5" fill="#3572A5"/>
 <text x="42" y="120" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">Python</text>
-<text x="578" y="120" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">72.84%</text>
+<text x="578" y="120" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">72.90%</text>
 <circle cx="28" cy="135" r="5" fill="#f34b7d"/>
 <text x="42" y="140" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">C++</text>
-<text x="578" y="140" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">12.44%</text>
+<text x="578" y="140" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">13.24%</text>
 <circle cx="28" cy="155" r="5" fill="#DA5B0B"/>
 <text x="42" y="160" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">Jupyter Notebook</text>
-<text x="578" y="160" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">4.88%</text>
+<text x="578" y="160" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">4.60%</text>
 <circle cx="28" cy="175" r="5" fill="#b07219"/>
 <text x="42" y="180" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">Java</text>
-<text x="578" y="180" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">3.37%</text>
+<text x="578" y="180" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">3.17%</text>
 <circle cx="28" cy="195" r="5" fill="#4F5D95"/>
 <text x="42" y="200" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">PHP</text>
-<text x="578" y="200" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">2.50%</text>
+<text x="578" y="200" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">2.35%</text>
 <circle cx="28" cy="215" r="5" fill="#e34c26"/>
 <text x="42" y="220" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">HTML</text>
-<text x="578" y="220" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">2.25%</text>
+<text x="578" y="220" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">2.12%</text>
 <circle cx="28" cy="235" r="5" fill="#f1e05a"/>
 <text x="42" y="240" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">JavaScript</text>
-<text x="578" y="240" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">0.64%</text>
+<text x="578" y="240" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">0.61%</text>
 <circle cx="28" cy="255" r="5" fill="#663399"/>
 <text x="42" y="260" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">CSS</text>
-<text x="578" y="260" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">0.37%</text>
+<text x="578" y="260" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">0.35%</text>
 <circle cx="28" cy="275" r="5" fill="#8DA2B8"/>
 <text x="42" y="280" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">Other</text>
-<text x="578" y="280" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">0.70%</text>
+<text x="578" y="280" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">0.66%</text>
 <text x="22" y="304" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="start">15 repositories / GitHub language bytes</text>
 <text x="22" y="322" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="start">Code volume, not proficiency or time spent.</text>
 </svg>
