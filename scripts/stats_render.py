@@ -1,7 +1,18 @@
 """Render public coding statistics as self-contained, accessible SVG cards."""
 from html import escape
 
-COLORS = {"Easy": "#9CE5B8", "Medium": "#FFE599", "Hard": "#FF9EA8"}
+TIER_COLORS = {
+    "Bronze": "#E5A97C",
+    "Silver": "#C4D4E4",
+    "Gold": "#FFE599",
+    "Platinum+": "#9CE5B8",
+}
+TIER_SHORT = {
+    "Bronze": "Brz",
+    "Silver": "Slv",
+    "Gold": "Gld",
+    "Platinum+": "Plt+",
+}
 PRIMARY = "#EEF4FC"
 MUTED = "#B6C5D6"
 
@@ -11,10 +22,10 @@ def text(x, y, value, size=14, color="#E6EEF8", weight=400, anchor="start"):
             f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
 
-def profile_rank(value):
-    if value is None:
-        return "Unavailable"
-    return "5M+" if value > 5_000_000 else f"#{value:,}"
+def class_badge(user_class, decoration=""):
+    if not user_class:
+        return "None"
+    return f"CLASS {user_class}{decoration}"
 
 
 def panel(x, y, width, record, platform, compact=False, mobile=False):
@@ -53,23 +64,48 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
         else:
             lines.append(text(left, y+219, "No rated contests yet", body, "#B6C5D6"))
     else:
-        lines += [text(left, y+88, f'{record["solved"]:,}', 36 if compact else 44, accent, weight=600), text(left, y+112, "Problems solved", small, MUTED)]
-        contest = record["contest"]
-        rating = "Unrated" if contest["rating"] is None else f'{contest["rating"]:,.0f}'
-        lines += [text(left, y+146, "Contest rating", small, MUTED), text(center+6, y+146, f'Active days {record["activity_year"]}', small, MUTED), text(left, y+171, rating, body+3, PRIMARY, weight=600), text(center+6, y+171, record["active_days"], body+4, PRIMARY, weight=600)]
-        lines.append(f'<rect x="{left}" y="{y+197}" width="{right-left}" height="10" rx="5" fill="#293A50"/>')
+        hero_size = 32 if compact else 42
+        lines += [
+            text(left, y+88, record["tier_name"], hero_size, accent, weight=600),
+            text(left, y+112, f'AC Rating {record["rating"]:,}', small, MUTED),
+        ]
+        streak_val = f'{record["current_streak"]:,}d' if compact else f'{record["current_streak"]:,} days'
+        lines += [
+            text(left, y+146, "Problems solved", small, MUTED),
+            text(center+6, y+146, "Current streak", small, MUTED),
+            text(left, y+171, f'{record["solved"]:,}', body+4, PRIMARY, weight=600),
+            text(center+6, y+171, streak_val, body+4, PRIMARY, weight=600),
+        ]
+        bar_width = right - left
+        lines.append(f'<rect x="{left}" y="{y+197}" width="{bar_width}" height="10" rx="5" fill="#293A50"/>')
+        tier_counts = record["tier_counts"]
+        has_plat = tier_counts.get("Platinum+", 0) > 0
+        display_groups = ("Bronze", "Silver", "Gold", "Platinum+") if has_plat else ("Bronze", "Silver", "Gold")
+        total_bar = sum(tier_counts.get(g, 0) for g in display_groups)
         px = left
-        for difficulty in ("Easy", "Medium", "Hard"):
-            value = record["difficulty"][difficulty]
-            segment = (right-left) * value / max(record["solved"], 1)
+        for group in display_groups:
+            value = tier_counts.get(group, 0)
+            segment = bar_width * value / max(total_bar, 1)
             if segment:
-                lines.append(f'<rect x="{px}" y="{y+197}" width="{segment}" height="10" fill="{COLORS[difficulty]}"/>')
+                lines.append(f'<rect x="{px}" y="{y+197}" width="{segment}" height="10" fill="{TIER_COLORS[group]}"/>')
             px += segment
-        for i, difficulty in enumerate(("Easy", "Medium", "Hard")):
-            px = left + (right-left) * i / 2
-            anchor = ("start", "middle", "end")[i]
-            lines.append(text(px, y+233, f'{difficulty} {record["difficulty"][difficulty]}', small, COLORS[difficulty], anchor=anchor))
-        lines.append(text(left, y+256, f'Profile rank: {profile_rank(record["profile_rank"])}', small, MUTED))
+        if len(display_groups) == 3:
+            for i, group in enumerate(display_groups):
+                px = left + bar_width * i / 2
+                anchor = ("start", "middle", "end")[i]
+                lines.append(text(px, y+233, f'{group} {tier_counts.get(group, 0)}', small, TIER_COLORS[group], anchor=anchor))
+        else:
+            anchors = ("start", "middle", "middle", "end")
+            fracs = (0.0, 0.36, 0.67, 1.0)
+            for group, frac, anchor in zip(display_groups, fracs, anchors):
+                label = TIER_SHORT[group] if compact else group
+                lines.append(text(left + bar_width * frac, y+233, f'{label} {tier_counts.get(group, 0)}', small, TIER_COLORS[group], anchor=anchor))
+        if record["class"] > 0:
+            cls = class_badge(record["class"], record.get("class_decoration", ""))
+            footer_info = f'{cls} · Max streak {record["max_streak"]:,}d'
+        else:
+            footer_info = f'Baekjoon OJ · Max streak {record["max_streak"]:,}d'
+        lines.append(text(left, y+256, footer_info, small, MUTED))
     refreshed = record["updated_at"][:16].replace("T", " ")
     lines.append(text(left, y+280, f'{refreshed} UTC', small, "#A6B9D0"))
     return lines
@@ -84,13 +120,13 @@ def render_cards(records):
         ("mobile", 360, 608, 360, [(0, 0), (0, 310)], False),
     ]:
         content = []
-        for (x, y), key, label in zip(coords, ("atcoder", "leetcode"), ("AtCoder", "LeetCode")):
+        for (x, y), key, label in zip(coords, ("atcoder", "solvedac"), ("AtCoder", "solved.ac")):
             content.extend(panel(x, y, panel_width, records[key], label, compact, name == "mobile"))
         description = alt_text(records)
         output[f"coding-{name}.svg"] = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">\n'
             '<title id="title">Coding practice</title>\n'
             f'<desc id="desc">{escape(description)}</desc>\n'+"\n".join(content)+'\n</svg>\n')
-    for key, label in (("atcoder", "AtCoder"), ("leetcode", "LeetCode")):
+    for key, label in (("atcoder", "AtCoder"), ("solvedac", "solved.ac")):
         content = panel(8, 0, 354, records[key], label, mobile=True)
         output[f"{key}.svg"] = ('<svg xmlns="http://www.w3.org/2000/svg" width="354" height="306" viewBox="8 0 354 306" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">\n'
             f'<title id="title">{label} coding practice</title>\n'
@@ -103,27 +139,33 @@ def render_cards(records):
 
 
 def alt_text(records, platform=None):
-    a, leet = records["atcoder"], records["leetcode"]
+    a, s = records["atcoder"], records["solvedac"]
     rating = "unrated" if a["rating"] is None else str(a["rating"])
     status = " provisional" if a["provisional"] else ""
     rank = "unranked" if a["rank"] is None else f'#{a["rank"]:,}'
-    contest = "unrated" if leet["contest"]["rating"] is None else f'{leet["contest"]["rating"]:.0f}'
+    tc = s["tier_counts"]
+    tier_parts = [f'{k} {tc[k]}' for k in ("Bronze", "Silver", "Gold", "Platinum+") if k in tc and (k != "Platinum+" or tc[k] > 0)]
+    cls_part = f', {class_badge(s["class"], s.get("class_decoration", ""))}' if s["class"] > 0 else ""
     descriptions = {
         "atcoder": f'AtCoder {a["username"]}: algorithm rating {rating}{status}, algorithm rank {rank}, {a["rated_contests"]} rated contests; updated {a["updated_at"][:10]} UTC.',
-        "leetcode": (f'LeetCode {leet["username"]}: {leet["solved"]} problems solved, '+', '.join(f'{k} {v}' for k,v in leet["difficulty"].items())+
-            f', contest rating {contest}, {leet["active_days"]} active days in {leet["activity_year"]}, profile rank {profile_rank(leet["profile_rank"])}; updated {leet["updated_at"][:10]} UTC.')
+        "solvedac": (
+            f'solved.ac {s["username"]}: {s["tier_name"]}, AC Rating {s["rating"]:,}, '
+            f'{s["solved"]:,} problems solved ({", ".join(tier_parts)}){cls_part}, '
+            f'streak {s["current_streak"]}d (max {s["max_streak"]}d); updated {s["updated_at"][:10]} UTC.'
+        ),
     }
     return descriptions[platform] if platform else " ".join(descriptions.values())
 
 
 def readme_block(records):
     version = max(record["updated_at"] for record in records.values()).replace("-", "").replace(":", "")+"-pastel2"
+    solvedac_url = records["solvedac"]["profile_url"]
     return '''<!-- coding-stats:start -->
 <h2>Coding Practice</h2>
 
 <p>
 <a href="https://atcoder.jp/users/ParkDM"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder.svg?v='''+version+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder-tablet.svg?v='''+version+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder.svg?v='''+version+'''" width="49%" alt="'''+escape(alt_text(records, "atcoder"), quote=True)+'''" /></picture></a>
-<a href="https://leetcode.com/u/Dongmyung/"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/leetcode.svg?v='''+version+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/leetcode-tablet.svg?v='''+version+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/leetcode.svg?v='''+version+'''" width="49%" alt="'''+escape(alt_text(records, "leetcode"), quote=True)+'''" /></picture></a>
+<a href="'''+escape(solvedac_url, quote=True)+'''"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+version+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac-tablet.svg?v='''+version+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+version+'''" width="49%" alt="'''+escape(alt_text(records, "solvedac"), quote=True)+'''" /></picture></a>
 </p>
 
 <p><sub>Open a card for the official profile / Daily at 00:00 UTC / Last successful refresh shown.</sub></p>

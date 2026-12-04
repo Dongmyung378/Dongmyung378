@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="44" viewBox="0 0 110 44" role="img" aria-labelledby="title">
+  <title id="title">solved.ac</title>
+  <rect x="1" y="3" width="108" height="38" rx="10" fill="#111C2E" stroke="#34465E"/>
+  <g transform="translate(13 13) scale(.75)" color="#FF9EA8"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5.5v6.2c0 5.1 3.4 9.6 8 10.8 4.6-1.2 8-5.7 8-10.8V5.5L12 2Z"/><path d="m8.8 12.2 2.2 2.3 4.4-4.6"/></g></g>
+  <text x="39" y="27" fill="#EEF4FC" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">solved.ac</text>
+</svg>

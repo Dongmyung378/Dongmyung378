@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="608" viewBox="0 0 360 608" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">Coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 610 provisional, algorithm rank #28,915, 10 rated contests; updated 2026-12-03 UTC. LeetCode Dongmyung: 26 problems solved, Easy 8, Medium 17, Hard 1, contest rating unrated, 10 active days in 2026, profile rank #4,101,443; updated 2026-12-03 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 610 provisional, algorithm rank #28,915, 10 rated contests; updated 2026-12-04 UTC. solved.ac parkdm378: Silver IV, AC Rating 341, 48 problems solved (Bronze 13, Silver 33, Gold 2), streak 12d (max 12d); updated 2026-12-04 UTC.</desc>
 <rect x="0.5" y="0.5" width="359" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="32" fill="#9EC5FF" font-size="24" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="340" y="32" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">ParkDM</text>
@@ -25,23 +25,23 @@
 <circle cx="340.0" cy="209.28" r="3" fill="#9EC5FF"/>
 <text x="20" y="256" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">09-26</text>
 <text x="340" y="256" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">11-28</text>
-<text x="20" y="280" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-03 23:32 UTC</text>
+<text x="20" y="280" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-04 07:30 UTC</text>
 <rect x="0.5" y="310.5" width="359" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
-<text x="20" y="342" fill="#FF9EA8" font-size="24" font-weight="600" text-anchor="start">LeetCode</text>
-<text x="340" y="342" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">Dongmyung</text>
-<text x="20" y="398" fill="#FF9EA8" font-size="44" font-weight="600" text-anchor="start">26</text>
-<text x="20" y="422" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Problems solved</text>
-<text x="20" y="456" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Contest rating</text>
-<text x="186.0" y="456" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Active days 2026</text>
-<text x="20" y="481" fill="#EEF4FC" font-size="21" font-weight="600" text-anchor="start">Unrated</text>
-<text x="186.0" y="481" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">10</text>
+<text x="20" y="342" fill="#FF9EA8" font-size="24" font-weight="600" text-anchor="start">solved.ac</text>
+<text x="340" y="342" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">parkdm378</text>
+<text x="20" y="398" fill="#FF9EA8" font-size="42" font-weight="600" text-anchor="start">Silver IV</text>
+<text x="20" y="422" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">AC Rating 341</text>
+<text x="20" y="456" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Problems solved</text>
+<text x="186.0" y="456" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Current streak</text>
+<text x="20" y="481" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">48</text>
+<text x="186.0" y="481" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">12 days</text>
 <rect x="20" y="507" width="320" height="10" rx="5" fill="#293A50"/>
-<rect x="20" y="507" width="98.46153846153847" height="10" fill="#9CE5B8"/>
-<rect x="118.46153846153847" y="507" width="209.23076923076923" height="10" fill="#FFE599"/>
-<rect x="327.6923076923077" y="507" width="12.307692307692308" height="10" fill="#FF9EA8"/>
-<text x="20.0" y="543" fill="#9CE5B8" font-size="16" font-weight="400" text-anchor="start">Easy 8</text>
-<text x="180.0" y="543" fill="#FFE599" font-size="16" font-weight="400" text-anchor="middle">Medium 17</text>
-<text x="340.0" y="543" fill="#FF9EA8" font-size="16" font-weight="400" text-anchor="end">Hard 1</text>
-<text x="20" y="566" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Profile rank: #4,101,443</text>
-<text x="20" y="590" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-03 23:32 UTC</text>
+<rect x="20" y="507" width="86.66666666666667" height="10" fill="#E5A97C"/>
+<rect x="106.66666666666667" y="507" width="220.0" height="10" fill="#C4D4E4"/>
+<rect x="326.6666666666667" y="507" width="13.333333333333334" height="10" fill="#FFE599"/>
+<text x="20.0" y="543" fill="#E5A97C" font-size="16" font-weight="400" text-anchor="start">Bronze 13</text>
+<text x="180.0" y="543" fill="#C4D4E4" font-size="16" font-weight="400" text-anchor="middle">Silver 33</text>
+<text x="340.0" y="543" fill="#FFE599" font-size="16" font-weight="400" text-anchor="end">Gold 2</text>
+<text x="20" y="566" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Baekjoon OJ · Max streak 12d</text>
+<text x="20" y="590" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-04 07:30 UTC</text>
 </svg>

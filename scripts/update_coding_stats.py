@@ -11,19 +11,19 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 from stats_atcoder import parse_atcoder
-from stats_leetcode import GRAPHQL_QUERY, parse_leetcode
+from stats_solvedac import parse_solvedac
 from stats_render import readme_block, render_cards
 
 ROOT = Path(__file__).resolve().parents[1]
 ATCODER = "ParkDM"
-LEETCODE = "Dongmyung"
+SOLVEDAC = "parkdm378"
 
 
 def request(url, payload=None):
     body = None if payload is None else json.dumps(payload).encode("utf-8")
     headers = {"User-Agent": "Dongmyung378-profile-stats/1.0", "Accept": "application/json,text/html"}
     if body is not None:
-        headers.update({"Content-Type": "application/json", "Referer": f"https://leetcode.com/u/{LEETCODE}/"})
+        headers.update({"Content-Type": "application/json"})
     for attempt in range(3):
         try:
             with urlopen(Request(url, data=body, headers=headers), timeout=25) as response:
@@ -46,15 +46,16 @@ def fetch_atcoder():
     return {"username": ATCODER, "profile_url": f"https://atcoder.jp/users/{ATCODER}", **data}
 
 
-def fetch_leetcode(year):
-    payload = json.loads(request("https://leetcode.com/graphql/", {"query": GRAPHQL_QUERY, "variables": {"username": LEETCODE, "year": year}}))
-    data = parse_leetcode(payload, LEETCODE, year)
-    return {"username": LEETCODE, "profile_url": f"https://leetcode.com/u/{LEETCODE}/", **data}
+def fetch_solvedac():
+    profile_url = f"https://solved.ac/u/{SOLVEDAC}"
+    html = request(profile_url)
+    data = parse_solvedac(html, SOLVEDAC)
+    return {"username": SOLVEDAC, "profile_url": profile_url, **data}
 
 
 def refresh(previous, fetchers, timestamp):
     """Do not relabel old data as fresh, or replace unavailable values with zero."""
-    records = dict(previous)
+    records = {k: v for k, v in previous.items() if k in fetchers}
     errors = {}
     successes = 0
     with ThreadPoolExecutor(max_workers=2) as pool:
@@ -96,12 +97,12 @@ def main():
     previous = json.loads(path.read_text(encoding="utf-8"))["profiles"] if path.exists() else {}
     if args.render_only:
         records, errors = previous, {}
-        if not all(key in records for key in ("atcoder", "leetcode")):
+        if not all(key in records for key in ("atcoder", "solvedac")):
             raise ValueError("No complete snapshot is available")
     else:
         now = datetime.now(timezone.utc)
         stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
-        records, errors = refresh(previous, {"atcoder": fetch_atcoder, "leetcode": lambda: fetch_leetcode(now.year)}, stamp)
+        records, errors = refresh(previous, {"atcoder": fetch_atcoder, "solvedac": fetch_solvedac}, stamp)
     write_outputs(ROOT, records)
     for name, error in errors.items():
         print(f"WARNING: {name}: {error}; retained the last successful values and date", file=sys.stderr)

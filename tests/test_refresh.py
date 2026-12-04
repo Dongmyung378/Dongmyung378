@@ -11,18 +11,21 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from update_coding_stats import refresh
 import update_coding_stats
-from stats_render import profile_rank, render_cards
+from stats_render import class_badge, render_cards
 
 
 class RefreshTests(unittest.TestCase):
     def test_partial_failure_preserves_previous_values_and_timestamp(self):
-        old = {"atcoder": {"rating": 123, "updated_at": "2026-10-18T00:00:00Z"}, "leetcode": {"solved": 12, "updated_at": "2026-10-18T00:00:00Z"}}
+        old = {
+            "atcoder": {"rating": 123, "updated_at": "2026-10-18T00:00:00Z"},
+            "solvedac": {"solved": 48, "updated_at": "2026-10-18T00:00:00Z"},
+        }
         before = copy.deepcopy(old)
         def fail():
             raise ValueError("upstream schema changed")
-        records, errors = refresh(old, {"atcoder": fail, "leetcode": lambda: {"solved": 16}}, "2026-10-19T00:00:00Z")
+        records, errors = refresh(old, {"atcoder": fail, "solvedac": lambda: {"solved": 52}}, "2026-10-19T00:00:00Z")
         self.assertEqual(records["atcoder"], old["atcoder"])
-        self.assertEqual(records["leetcode"], {"solved": 16, "updated_at": "2026-10-19T00:00:00Z"})
+        self.assertEqual(records["solvedac"], {"solved": 52, "updated_at": "2026-10-19T00:00:00Z"})
         self.assertEqual(list(errors), ["atcoder"])
         self.assertEqual(old, before)
 
@@ -30,23 +33,25 @@ class RefreshTests(unittest.TestCase):
         def fail():
             raise ConnectionError("unavailable")
         with self.assertRaisesRegex(RuntimeError, "left unchanged"):
-            refresh({"atcoder": {}, "leetcode": {}}, {"atcoder": fail, "leetcode": fail}, "new date")
+            refresh({"atcoder": {}, "solvedac": {}}, {"atcoder": fail, "solvedac": fail}, "new date")
 
     def test_first_snapshot_requires_both_sources(self):
         def fail():
             raise ConnectionError("unavailable")
         with self.assertRaisesRegex(RuntimeError, "Initial"):
-            refresh({}, {"atcoder": fail, "leetcode": lambda: {"solved": 0}}, "new date")
+            refresh({}, {"atcoder": fail, "solvedac": lambda: {"solved": 0}}, "new date")
 
     def test_successful_zero_values_remain_real_zero_values(self):
-        records, errors = refresh({}, {"atcoder": lambda: {"rating": 0}, "leetcode": lambda: {"solved": 0}}, "now")
+        records, errors = refresh({}, {"atcoder": lambda: {"rating": 0}, "solvedac": lambda: {"solved": 0}}, "now")
         self.assertEqual(records["atcoder"]["rating"], 0)
-        self.assertEqual(records["leetcode"]["solved"], 0)
+        self.assertEqual(records["solvedac"]["solved"], 0)
         self.assertEqual(errors, {})
 
     def test_partial_refresh_is_published_but_returns_failure_status(self):
-        old = {"atcoder": {"rating": 330, "updated_at": "2026-11-07T04:27:25Z"},
-               "leetcode": {"solved": 25, "updated_at": "2026-11-07T04:27:25Z"}}
+        old = {
+            "atcoder": {"rating": 330, "updated_at": "2026-11-07T04:27:25Z"},
+            "solvedac": {"solved": 48, "updated_at": "2026-11-07T04:27:25Z"},
+        }
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "data").mkdir()
@@ -55,7 +60,7 @@ class RefreshTests(unittest.TestCase):
             )
             with patch.object(update_coding_stats, "ROOT", root), \
                  patch.object(update_coding_stats, "fetch_atcoder", side_effect=ValueError("changed profile")), \
-                 patch.object(update_coding_stats, "fetch_leetcode", return_value={"solved": 26}), \
+                 patch.object(update_coding_stats, "fetch_solvedac", return_value={"solved": 50}), \
                  patch.object(update_coding_stats, "write_outputs") as publish, \
                  patch.object(sys, "argv", ["update_coding_stats.py"]), \
                  contextlib.redirect_stdout(io.StringIO()), \
@@ -63,25 +68,59 @@ class RefreshTests(unittest.TestCase):
                 self.assertEqual(update_coding_stats.main(), 1)
             published = publish.call_args.args[1]
             self.assertEqual(published["atcoder"], old["atcoder"])
-            self.assertEqual(published["leetcode"]["solved"], 26)
-            self.assertNotEqual(published["leetcode"]["updated_at"], old["leetcode"]["updated_at"])
+            self.assertEqual(published["solvedac"]["solved"], 50)
+            self.assertNotEqual(published["solvedac"]["updated_at"], old["solvedac"]["updated_at"])
             self.assertIn("retained the last successful values and date", errors.getvalue())
 
     def test_complete_refresh_returns_success_status(self):
         with tempfile.TemporaryDirectory() as directory:
             with patch.object(update_coding_stats, "ROOT", Path(directory)), \
                  patch.object(update_coding_stats, "fetch_atcoder", return_value={"rating": 543}), \
-                 patch.object(update_coding_stats, "fetch_leetcode", return_value={"solved": 26}), \
+                 patch.object(update_coding_stats, "fetch_solvedac", return_value={"solved": 48}), \
                  patch.object(update_coding_stats, "write_outputs") as publish, \
                  patch.object(sys, "argv", ["update_coding_stats.py"]), \
                  contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(update_coding_stats.main(), 0)
             self.assertEqual(publish.call_args.args[1]["atcoder"]["rating"], 543)
 
-    def test_large_profile_rank_is_a_lower_bound_not_a_contest_rank(self):
-        self.assertEqual(profile_rank(5_000_001), "5M+")
-        self.assertEqual(profile_rank(10), "#10")
-        self.assertEqual(profile_rank(None), "Unavailable")
+    def test_class_badge_and_card_rendering(self):
+        self.assertEqual(class_badge(0), "None")
+        self.assertEqual(class_badge(3, "+"), "CLASS 3+")
+        self.assertEqual(class_badge(5, "++"), "CLASS 5++")
+        sample = {
+            "atcoder": {
+                "username": "ParkDM",
+                "profile_url": "https://atcoder.jp/users/ParkDM",
+                "rating": 587,
+                "highest_rating": 691,
+                "rank": 29770,
+                "rated_contests": 9,
+                "provisional": True,
+                "history": [{"date": "2026-11-21", "rating": 587, "contest": "ABC", "place": 100}],
+                "updated_at": "2026-12-04T07:00:00Z",
+            },
+            "solvedac": {
+                "username": "parkdm378",
+                "profile_url": "https://solved.ac/u/parkdm378",
+                "tier": 7,
+                "tier_name": "Silver IV",
+                "rating": 341,
+                "solved": 48,
+                "class": 0,
+                "class_decoration": "",
+                "current_streak": 12,
+                "max_streak": 12,
+                "top_rated_count": 48,
+                "tier_counts": {"Bronze": 13, "Silver": 33, "Gold": 2, "Platinum+": 0},
+                "updated_at": "2026-12-04T07:00:00Z",
+            },
+        }
+        cards = render_cards(sample)
+        self.assertIn("solvedac.svg", cards)
+        self.assertIn("solvedac-tablet.svg", cards)
+        self.assertIn("Silver IV", cards["solvedac.svg"])
+        self.assertIn("AC Rating 341", cards["solvedac.svg"])
+        self.assertIn("Bronze 13", cards["solvedac.svg"])
 
 
 if __name__ == "__main__":

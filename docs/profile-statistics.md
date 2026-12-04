@@ -1,6 +1,6 @@
 # Profile statistics
 
-The profile combines GitHub activity with AtCoder and LeetCode coding practice. The scheduled workflow runs at **00:00 UTC** each day and can also be started manually. GitHub may queue scheduled jobs; this is a scheduled start, not an exact delivery-time guarantee. Each card displays its last successful refresh.
+The profile combines GitHub activity with AtCoder and solved.ac coding practice. The scheduled workflow runs at **00:00 UTC** each day and can also be started manually. GitHub may queue scheduled jobs; this is a scheduled start, not an exact delivery-time guarantee. Each card displays its last successful refresh.
 
 ## GitHub activity
 
