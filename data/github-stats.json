@@ -2,22 +2,22 @@
   "schema_version": 1,
   "profile": {
     "username": "Dongmyung378",
-    "updated_at": "2026-12-03T23:32:08Z",
+    "updated_at": "2026-12-04T07:31:08Z",
     "created_at": "2025-11-19",
-    "period_start": "2025-12-04",
-    "period_end": "2026-12-03",
+    "period_start": "2025-12-05",
+    "period_end": "2026-12-04",
     "stars": 2,
     "public_repositories": 15,
-    "commits": 539,
+    "commits": 556,
     "repositories_committed_to": 15,
     "pull_requests": 0,
     "issues": 0,
-    "total_contributions": 555,
-    "active_days": 85,
+    "total_contributions": 572,
+    "active_days": 86,
     "streaks": {
-      "current": 8,
+      "current": 9,
       "current_start": "2026-11-26",
-      "current_end": "2026-12-03",
+      "current_end": "2026-12-04",
       "longest": 27,
       "longest_start": "2026-09-01",
       "longest_end": "2026-09-27"
@@ -25,104 +25,104 @@
     "languages": [
       {
         "name": "Python",
-        "bytes": 8421189,
-        "percent": 72.81459309695796,
+        "bytes": 8442898,
+        "percent": 72.72651313546453,
         "color": "#3572A5"
       },
       {
         "name": "C++",
-        "bytes": 1558952,
-        "percent": 13.479623309450579,
+        "bytes": 1581100,
+        "percent": 13.61948112111303,
         "color": "#f34b7d"
       },
       {
         "name": "Jupyter Notebook",
         "bytes": 525387,
-        "percent": 4.542807508943387,
+        "percent": 4.5256456440315045,
         "color": "#DA5B0B"
       },
       {
         "name": "Java",
         "bytes": 362378,
-        "percent": 3.1333350453587294,
+        "percent": 3.1214979000105605,
         "color": "#b07219"
       },
       {
         "name": "PHP",
         "bytes": 268548,
-        "percent": 2.3220252326603603,
+        "percent": 2.313253061863678,
         "color": "#4F5D95"
       },
       {
         "name": "HTML",
         "bytes": 242072,
-        "percent": 2.093098038788443,
+        "percent": 2.0851907114983703,
         "color": "#e34c26"
       },
       {
         "name": "JavaScript",
         "bytes": 69283,
-        "percent": 0.5990618965488768,
+        "percent": 0.59679875435714,
         "color": "#f1e05a"
       },
       {
         "name": "CSS",
         "bytes": 39968,
-        "percent": 0.3455870254068892,
+        "percent": 0.3442814631893274,
         "color": "#663399"
       },
       {
         "name": "PowerShell",
         "bytes": 29635,
-        "percent": 0.25624178087302746,
+        "percent": 0.255273748038824,
         "color": "#012456"
       },
       {
         "name": "TeX",
         "bytes": 12967,
-        "percent": 0.1121203702574843,
+        "percent": 0.11169680077001623,
         "color": "#3D6117"
       },
       {
         "name": "Shell",
         "bytes": 11124,
-        "percent": 0.09618469952527611,
+        "percent": 0.09582133197853478,
         "color": "#89e051"
       },
       {
         "name": "Prolog",
         "bytes": 7293,
-        "percent": 0.06305960208898226,
+        "percent": 0.06282137487589484,
         "color": "#74283c"
       },
       {
         "name": "Batchfile",
         "bytes": 5078,
-        "percent": 0.04390739879444014,
+        "percent": 0.04374152497186261,
         "color": "#C1F12E"
       },
       {
         "name": "CMake",
         "bytes": 4816,
-        "percent": 0.04164199145215118,
+        "percent": 0.041484675908722,
         "color": "#DA3434"
       },
       {
         "name": "OpenEdge ABL",
         "bytes": 4494,
-        "percent": 0.03885778853529224,
+        "percent": 0.03871099118226675,
         "color": "#5ce600"
       },
       {
         "name": "Gnuplot",
         "bytes": 1569,
-        "percent": 0.013566504275005234,
+        "percent": 0.01351525259567791,
         "color": "#f0a9f0"
       },
       {
         "name": "C#",
         "bytes": 496,
-        "percent": 0.004288710083111916,
+        "percent": 0.004272508150067714,
         "color": "#7355dd"
       }
     ],
@@ -506,7 +506,8 @@
       "2026-11-30": 25,
       "2026-12-01": 5,
       "2026-12-02": 28,
-      "2026-12-03": 5
+      "2026-12-03": 7,
+      "2026-12-04": 15
     }
   }
 }

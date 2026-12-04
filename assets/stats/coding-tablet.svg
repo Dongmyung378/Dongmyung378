@@ -25,7 +25,7 @@
 <circle cx="220.0" cy="209.28" r="3" fill="#9EC5FF"/>
 <text x="20" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">09-26</text>
 <text x="220" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">11-28</text>
-<text x="20" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-04 07:30 UTC</text>
+<text x="20" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-04 07:31 UTC</text>
 <rect x="260.5" y="0.5" width="239" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="280" y="32" fill="#FF9EA8" font-size="17" font-weight="600" text-anchor="start">solved.ac</text>
 <text x="480" y="32" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">parkdm378</text>
