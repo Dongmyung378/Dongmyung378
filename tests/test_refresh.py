@@ -11,7 +11,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from update_coding_stats import refresh
 import update_coding_stats
-from stats_render import class_badge, render_cards, tier_color
+from stats_render import atcoder_color, class_badge, render_cards, tier_color
 
 
 class RefreshTests(unittest.TestCase):
@@ -123,6 +123,21 @@ class RefreshTests(unittest.TestCase):
         self.assertIn("Bronze 13", cards["solvedac.svg"])
         self.assertIn('fill="#C4D4E4" font-size="42" font-weight="600" text-anchor="start">Silver IV', cards["solvedac.svg"])
         self.assertNotIn("#FF9EA8", cards["solvedac.svg"])
+        self.assertIn('fill="#D49160" font-size="44" font-weight="600" text-anchor="start">587', cards["atcoder.svg"])
+        self.assertNotIn("#9EC5FF", cards["atcoder.svg"])
+
+    def test_atcoder_rating_color_mapping(self):
+        self.assertEqual(atcoder_color(None), "#9AA8B8")
+        self.assertEqual(atcoder_color(0), "#B0BEC5")
+        self.assertEqual(atcoder_color(399), "#B0BEC5")
+        self.assertEqual(atcoder_color(400), "#D49160")
+        self.assertEqual(atcoder_color(610), "#D49160")
+        self.assertEqual(atcoder_color(800), "#7CE09B")
+        self.assertEqual(atcoder_color(1200), "#6CDCE8")
+        self.assertEqual(atcoder_color(1600), "#8AB8FF")
+        self.assertEqual(atcoder_color(2000), "#FFE580")
+        self.assertEqual(atcoder_color(2400), "#FFB067")
+        self.assertEqual(atcoder_color(2800), "#FF7E8A")
 
     def test_solvedac_tier_color_mapping(self):
         self.assertEqual(tier_color(0), "#9AA8B8")

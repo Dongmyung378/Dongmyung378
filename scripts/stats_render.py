@@ -22,6 +22,27 @@ def text(x, y, value, size=14, color="#E6EEF8", weight=400, anchor="start"):
             f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
 
+def atcoder_color(rating):
+    """Map AtCoder algorithm rating to a dark-card-adapted official rank color."""
+    if rating is None:
+        return "#9AA8B8"
+    if rating < 400:
+        return "#B0BEC5"
+    if rating < 800:
+        return "#D49160"
+    if rating < 1200:
+        return "#7CE09B"
+    if rating < 1600:
+        return "#6CDCE8"
+    if rating < 2000:
+        return "#8AB8FF"
+    if rating < 2400:
+        return "#FFE580"
+    if rating < 2800:
+        return "#FFB067"
+    return "#FF7E8A"
+
+
 def tier_color(tier):
     """Map solved.ac integer tier (0..31) to a dark-card-adapted tier color."""
     if tier == 0:
@@ -52,7 +73,7 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
     left, right = x + 20, x + width - 20
     center = x + width / 2
     heading, body, small = (17, 13, 13) if compact else (24, 18, 16) if mobile else (20, 16, 14)
-    accent = "#9EC5FF" if platform == "AtCoder" else tier_color(record["tier"])
+    accent = atcoder_color(record["rating"]) if platform == "AtCoder" else tier_color(record["tier"])
     lines = [f'<rect x="{x+.5}" y="{y+.5}" width="{width-1}" height="{height-1}" rx="14" fill="#101B2B" stroke="#34465E"/>']
     lines += [text(left, y+32, platform, heading, accent, 600), text(right, y+32, record["username"], small, MUTED, anchor="end")]
     if platform == "AtCoder":
@@ -77,8 +98,8 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
             path = " ".join(f"{px},{py}" for px, py in points)
             lines.append(f'<path d="M {left} {y+234} H {right}" stroke="#34465E"/>')
             lines.append(f'<polyline points="{path}" fill="none" stroke="{accent}" stroke-width="2.5" stroke-linejoin="round"/>')
-            for px, py in points:
-                lines.append(f'<circle cx="{px}" cy="{py}" r="3" fill="{accent}"/>')
+            for (px, py), item in zip(points, history):
+                lines.append(f'<circle cx="{px}" cy="{py}" r="3" fill="{atcoder_color(item["rating"])}"/>')
             lines += [text(left, y+256, history[0]["date"][5:], small, "#B6C5D6"), text(right, y+256, history[-1]["date"][5:], small, "#B6C5D6", anchor="end")]
         else:
             lines.append(text(left, y+219, "No rated contests yet", body, "#B6C5D6"))
