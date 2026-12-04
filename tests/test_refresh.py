@@ -11,7 +11,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from update_coding_stats import refresh
 import update_coding_stats
-from stats_render import class_badge, render_cards
+from stats_render import class_badge, render_cards, tier_color
 
 
 class RefreshTests(unittest.TestCase):
@@ -121,6 +121,20 @@ class RefreshTests(unittest.TestCase):
         self.assertIn("Silver IV", cards["solvedac.svg"])
         self.assertIn("AC Rating 341", cards["solvedac.svg"])
         self.assertIn("Bronze 13", cards["solvedac.svg"])
+        self.assertIn('fill="#C4D4E4" font-size="42" font-weight="600" text-anchor="start">Silver IV', cards["solvedac.svg"])
+        self.assertNotIn("#FF9EA8", cards["solvedac.svg"])
+
+    def test_solvedac_tier_color_mapping(self):
+        self.assertEqual(tier_color(0), "#9AA8B8")
+        self.assertEqual(tier_color(1), "#E5A97C")
+        self.assertEqual(tier_color(5), "#E5A97C")
+        self.assertEqual(tier_color(6), "#C4D4E4")
+        self.assertEqual(tier_color(7), "#C4D4E4")
+        self.assertEqual(tier_color(11), "#FFE599")
+        self.assertEqual(tier_color(16), "#7CECC4")
+        self.assertEqual(tier_color(21), "#7AD7FF")
+        self.assertEqual(tier_color(26), "#FF7EA0")
+        self.assertEqual(tier_color(31), "#C9A3FF")
 
 
 if __name__ == "__main__":

@@ -22,6 +22,25 @@ def text(x, y, value, size=14, color="#E6EEF8", weight=400, anchor="start"):
             f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
 
+def tier_color(tier):
+    """Map solved.ac integer tier (0..31) to a dark-card-adapted tier color."""
+    if tier == 0:
+        return "#9AA8B8"
+    if tier <= 5:
+        return "#E5A97C"
+    if tier <= 10:
+        return "#C4D4E4"
+    if tier <= 15:
+        return "#FFE599"
+    if tier <= 20:
+        return "#7CECC4"
+    if tier <= 25:
+        return "#7AD7FF"
+    if tier <= 30:
+        return "#FF7EA0"
+    return "#C9A3FF"
+
+
 def class_badge(user_class, decoration=""):
     if not user_class:
         return "None"
@@ -33,7 +52,7 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
     left, right = x + 20, x + width - 20
     center = x + width / 2
     heading, body, small = (17, 13, 13) if compact else (24, 18, 16) if mobile else (20, 16, 14)
-    accent = "#9EC5FF" if platform == "AtCoder" else "#FF9EA8"
+    accent = "#9EC5FF" if platform == "AtCoder" else tier_color(record["tier"])
     lines = [f'<rect x="{x+.5}" y="{y+.5}" width="{width-1}" height="{height-1}" rx="14" fill="#101B2B" stroke="#34465E"/>']
     lines += [text(left, y+32, platform, heading, accent, 600), text(right, y+32, record["username"], small, MUTED, anchor="end")]
     if platform == "AtCoder":

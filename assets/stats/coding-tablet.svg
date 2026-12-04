@@ -25,11 +25,11 @@
 <circle cx="220.0" cy="209.28" r="3" fill="#9EC5FF"/>
 <text x="20" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">09-26</text>
 <text x="220" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">11-28</text>
-<text x="20" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-04 07:31 UTC</text>
+<text x="20" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-04 07:38 UTC</text>
 <rect x="260.5" y="0.5" width="239" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
-<text x="280" y="32" fill="#FF9EA8" font-size="17" font-weight="600" text-anchor="start">solved.ac</text>
+<text x="280" y="32" fill="#C4D4E4" font-size="17" font-weight="600" text-anchor="start">solved.ac</text>
 <text x="480" y="32" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">parkdm378</text>
-<text x="280" y="88" fill="#FF9EA8" font-size="32" font-weight="600" text-anchor="start">Silver IV</text>
+<text x="280" y="88" fill="#C4D4E4" font-size="32" font-weight="600" text-anchor="start">Silver IV</text>
 <text x="280" y="112" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">AC Rating 341</text>
 <text x="280" y="146" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Problems solved</text>
 <text x="386.0" y="146" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Current streak</text>
@@ -43,5 +43,5 @@
 <text x="380.0" y="233" fill="#C4D4E4" font-size="13" font-weight="400" text-anchor="middle">Silver 33</text>
 <text x="480.0" y="233" fill="#FFE599" font-size="13" font-weight="400" text-anchor="end">Gold 2</text>
 <text x="280" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Baekjoon OJ · Max streak 12d</text>
-<text x="280" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-04 07:30 UTC</text>
+<text x="280" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-04 07:38 UTC</text>
 </svg>
