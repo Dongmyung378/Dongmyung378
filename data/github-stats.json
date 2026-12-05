@@ -2,10 +2,10 @@
   "schema_version": 1,
   "profile": {
     "username": "Dongmyung378",
-    "updated_at": "2026-12-04T12:47:45Z",
+    "updated_at": "2026-12-05T05:51:27Z",
     "created_at": "2025-11-19",
-    "period_start": "2025-12-05",
-    "period_end": "2026-12-04",
+    "period_start": "2025-12-06",
+    "period_end": "2026-12-05",
     "stars": 2,
     "public_repositories": 15,
     "commits": 564,
@@ -25,104 +25,104 @@
     "languages": [
       {
         "name": "Python",
-        "bytes": 8451277,
-        "percent": 72.74618387714725,
+        "bytes": 8477059,
+        "percent": 72.65162976088979,
         "color": "#3572A5"
       },
       {
         "name": "C++",
-        "bytes": 1581100,
-        "percent": 13.60965820054857,
+        "bytes": 1605925,
+        "percent": 13.763389935561015,
         "color": "#f34b7d"
       },
       {
         "name": "Jupyter Notebook",
         "bytes": 525387,
-        "percent": 4.522381565373228,
+        "percent": 4.502767033376151,
         "color": "#DA5B0B"
       },
       {
         "name": "Java",
         "bytes": 362378,
-        "percent": 3.119246549489842,
+        "percent": 3.1057177128874196,
         "color": "#b07219"
       },
       {
         "name": "PHP",
         "bytes": 268548,
-        "percent": 2.3115846502061332,
+        "percent": 2.301558815271597,
         "color": "#4F5D95"
       },
       {
         "name": "HTML",
         "bytes": 242072,
-        "percent": 2.0836867876308856,
+        "percent": 2.0746493942625754,
         "color": "#e34c26"
       },
       {
         "name": "JavaScript",
         "bytes": 69283,
-        "percent": 0.5963683189606012,
+        "percent": 0.5937817425505387,
         "color": "#f1e05a"
       },
       {
         "name": "CSS",
         "bytes": 39968,
-        "percent": 0.3440331534751282,
+        "percent": 0.34254100841851437,
         "color": "#663399"
       },
       {
         "name": "PowerShell",
         "bytes": 29635,
-        "percent": 0.25508963428831627,
+        "percent": 0.25398325621704043,
         "color": "#012456"
       },
       {
         "name": "TeX",
         "bytes": 12967,
-        "percent": 0.11161624052021586,
+        "percent": 0.11113213711376291,
         "color": "#3D6117"
       },
       {
         "name": "Shell",
         "bytes": 11124,
-        "percent": 0.09575222175884023,
+        "percent": 0.09533692398037313,
         "color": "#89e051"
       },
       {
         "name": "Prolog",
         "bytes": 7293,
-        "percent": 0.06277606555980059,
+        "percent": 0.06250379239382069,
         "color": "#74283c"
       },
       {
         "name": "Batchfile",
         "bytes": 5078,
-        "percent": 0.04370997681511962,
+        "percent": 0.043520397336599674,
         "color": "#C1F12E"
       },
       {
         "name": "CMake",
         "bytes": 4816,
-        "percent": 0.04145475548279167,
+        "percent": 0.04127495737949272,
         "color": "#DA3434"
       },
       {
         "name": "OpenEdge ABL",
         "bytes": 4494,
-        "percent": 0.0386830712499306,
+        "percent": 0.03851529453144525,
         "color": "#5ce600"
       },
       {
         "name": "Gnuplot",
         "bytes": 1569,
-        "percent": 0.013505504848941058,
+        "percent": 0.0134469285980947,
         "color": "#f0a9f0"
       },
       {
         "name": "C#",
         "bytes": 496,
-        "percent": 0.004269426644407116,
+        "percent": 0.004250909231774998,
         "color": "#7355dd"
       }
     ],
@@ -507,7 +507,8 @@
       "2026-12-01": 5,
       "2026-12-02": 28,
       "2026-12-03": 7,
-      "2026-12-04": 23
+      "2026-12-04": 23,
+      "2026-12-05": 0
     }
   }
 }
