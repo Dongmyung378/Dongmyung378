@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="306" viewBox="0 0 600 306" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">solved.ac coding practice</title>
-<desc id="desc">solved.ac parkdm378: Silver IV, AC Rating 341, 48 problems solved (Bronze 13, Silver 33, Gold 2), streak 12d (max 12d); updated 2026-12-04 UTC.</desc>
+<desc id="desc">solved.ac parkdm378: Silver IV, AC Rating 375, 52 problems solved (Bronze 13, Silver 37, Gold 2), streak 13d (max 13d); updated 2026-12-06 UTC.</desc>
 <rect x="0.5" y="0.5" width="599" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="32" fill="#C4D4E4" font-size="24" font-weight="600" text-anchor="start">solved.ac</text>
 <text x="580" y="32" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">parkdm378</text>
 <text x="20" y="88" fill="#C4D4E4" font-size="42" font-weight="600" text-anchor="start">Silver IV</text>
-<text x="20" y="112" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">AC Rating 341</text>
+<text x="20" y="112" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">AC Rating 375</text>
 <text x="20" y="146" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Problems solved</text>
 <text x="306.0" y="146" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Current streak</text>
-<text x="20" y="171" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">48</text>
-<text x="306.0" y="171" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">12 days</text>
+<text x="20" y="171" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">52</text>
+<text x="306.0" y="171" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">13 days</text>
 <rect x="20" y="197" width="560" height="10" rx="5" fill="#293A50"/>
-<rect x="20" y="197" width="151.66666666666666" height="10" fill="#E5A97C"/>
-<rect x="171.66666666666666" y="197" width="385.0" height="10" fill="#C4D4E4"/>
-<rect x="556.6666666666666" y="197" width="23.333333333333332" height="10" fill="#FFE599"/>
+<rect x="20" y="197" width="140.0" height="10" fill="#E5A97C"/>
+<rect x="160.0" y="197" width="398.46153846153845" height="10" fill="#C4D4E4"/>
+<rect x="558.4615384615385" y="197" width="21.53846153846154" height="10" fill="#FFE599"/>
 <text x="20.0" y="233" fill="#E5A97C" font-size="16" font-weight="400" text-anchor="start">Bronze 13</text>
-<text x="300.0" y="233" fill="#C4D4E4" font-size="16" font-weight="400" text-anchor="middle">Silver 33</text>
+<text x="300.0" y="233" fill="#C4D4E4" font-size="16" font-weight="400" text-anchor="middle">Silver 37</text>
 <text x="580.0" y="233" fill="#FFE599" font-size="16" font-weight="400" text-anchor="end">Gold 2</text>
-<text x="20" y="256" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Baekjoon OJ · Max streak 12d</text>
-<text x="20" y="280" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-04 07:41 UTC</text>
+<text x="20" y="256" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Baekjoon OJ · Max streak 13d</text>
+<text x="20" y="280" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-06 05:38 UTC</text>
 </svg>

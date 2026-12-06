@@ -4,10 +4,10 @@
     "atcoder": {
       "username": "ParkDM",
       "profile_url": "https://atcoder.jp/users/ParkDM",
-      "rating": 610,
-      "highest_rating": 691,
-      "rank": 28915,
-      "rated_contests": 10,
+      "rating": 759,
+      "highest_rating": 759,
+      "rank": 23532,
+      "rated_contests": 11,
       "provisional": true,
       "history": [
         {
@@ -69,31 +69,37 @@
           "rating": 610,
           "contest": "AtCoder Beginner Contest 486",
           "place": 4279
+        },
+        {
+          "date": "2026-12-05",
+          "rating": 759,
+          "contest": "AtCoder Beginner Contest 487",
+          "place": 1432
         }
       ],
-      "latest_contest_url": "https://atcoder.jp/contests/abc486",
-      "top_percent": 23.12,
-      "updated_at": "2026-12-05T05:51:26Z"
+      "latest_contest_url": "https://atcoder.jp/contests/abc487",
+      "top_percent": 18.8,
+      "updated_at": "2026-12-06T05:38:08Z"
     },
     "solvedac": {
       "username": "parkdm378",
       "profile_url": "https://solved.ac/u/parkdm378",
       "tier": 7,
       "tier_name": "Silver IV",
-      "rating": 341,
-      "solved": 48,
+      "rating": 375,
+      "solved": 52,
       "class": 0,
       "class_decoration": "",
-      "current_streak": 12,
-      "max_streak": 12,
-      "top_rated_count": 48,
+      "current_streak": 13,
+      "max_streak": 13,
+      "top_rated_count": 52,
       "tier_counts": {
         "Bronze": 13,
-        "Silver": 33,
+        "Silver": 37,
         "Gold": 2,
         "Platinum+": 0
       },
-      "updated_at": "2026-12-04T07:41:20Z"
+      "updated_at": "2026-12-06T05:38:08Z"
     }
   }
 }
