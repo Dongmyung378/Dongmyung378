@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="354" height="346" viewBox="0 -6 354 346" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
-<title id="title">Most used languages</title><desc id="desc">GitHub Dongmyung378: 3 stars earned, 589 public commit contributions in the last 365 days, 0 public pull requests, 0 public issues; 605 contributions on the public calendar, current streak 10 days, longest streak 27 days. Updated 2026-12-06T05:38:09Z UTC.</desc>
+<title id="title">Most used languages</title><desc id="desc">GitHub Dongmyung378: 3 stars earned, 617 public commit contributions in the last 365 days, 0 public pull requests, 0 public issues; 633 contributions on the public calendar, current streak 12 days, longest streak 27 days. Updated 2026-12-07T05:58:19Z UTC.</desc>
 <rect x=".5" y=".5" width="353" height="333" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="22" y="35" fill="#FFE599" font-size="23" font-weight="600" text-anchor="start">Most used languages</text>
 <text x="22" y="65" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="start">Public, non-fork repositories</text>
 <defs><clipPath id="bar"><rect x="22" y="83" width="310" height="12" rx="6"/></clipPath></defs>
-<rect x="22.000" y="83" width="224.781" height="12" fill="#3572A5" clip-path="url(#bar)"/>
-<rect x="246.781" y="83" width="43.481" height="12" fill="#f34b7d" clip-path="url(#bar)"/>
-<rect x="290.262" y="83" width="13.834" height="12" fill="#DA5B0B" clip-path="url(#bar)"/>
-<rect x="304.096" y="83" width="9.542" height="12" fill="#b07219" clip-path="url(#bar)"/>
-<rect x="313.638" y="83" width="7.071" height="12" fill="#4F5D95" clip-path="url(#bar)"/>
-<rect x="320.709" y="83" width="6.374" height="12" fill="#e34c26" clip-path="url(#bar)"/>
-<rect x="327.083" y="83" width="1.824" height="12" fill="#f1e05a" clip-path="url(#bar)"/>
-<rect x="328.908" y="83" width="1.052" height="12" fill="#663399" clip-path="url(#bar)"/>
-<rect x="329.960" y="83" width="2.040" height="12" fill="#8DA2B8" clip-path="url(#bar)"/>
+<rect x="22.000" y="83" width="224.790" height="12" fill="#3572A5" clip-path="url(#bar)"/>
+<rect x="246.790" y="83" width="43.503" height="12" fill="#f34b7d" clip-path="url(#bar)"/>
+<rect x="290.293" y="83" width="13.824" height="12" fill="#DA5B0B" clip-path="url(#bar)"/>
+<rect x="304.117" y="83" width="9.535" height="12" fill="#b07219" clip-path="url(#bar)"/>
+<rect x="313.652" y="83" width="7.066" height="12" fill="#4F5D95" clip-path="url(#bar)"/>
+<rect x="320.718" y="83" width="6.369" height="12" fill="#e34c26" clip-path="url(#bar)"/>
+<rect x="327.087" y="83" width="1.823" height="12" fill="#f1e05a" clip-path="url(#bar)"/>
+<rect x="328.910" y="83" width="1.052" height="12" fill="#663399" clip-path="url(#bar)"/>
+<rect x="329.962" y="83" width="2.038" height="12" fill="#8DA2B8" clip-path="url(#bar)"/>
 <circle cx="28" cy="115" r="5" fill="#3572A5"/>
 <text x="42" y="120" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">Python</text>
 <text x="332" y="120" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">72.51%</text>
@@ -30,7 +30,7 @@
 <text x="332" y="200" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">2.28%</text>
 <circle cx="28" cy="215" r="5" fill="#e34c26"/>
 <text x="42" y="220" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">HTML</text>
-<text x="332" y="220" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">2.06%</text>
+<text x="332" y="220" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">2.05%</text>
 <circle cx="28" cy="235" r="5" fill="#f1e05a"/>
 <text x="42" y="240" fill="#EEF4FC" font-size="15" font-weight="400" text-anchor="start">JavaScript</text>
 <text x="332" y="240" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">0.59%</text>
