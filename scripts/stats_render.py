@@ -79,15 +79,15 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
     if platform == "AtCoder":
         value = "Unrated" if record["rating"] is None else f'{record["rating"]:,}'
         lines.append(text(left, y+88, value, 36 if compact else 44, accent, weight=600))
-        suffix = " (provisional)" if record["provisional"] else ""
-        lines.append(text(left, y+112, "Algorithm rating"+suffix, small, MUTED))
-        lines += [text(left, y+146, "Algorithm rank", small, MUTED), text(center+6, y+146, "Rated contests", small, MUTED)]
+        sub = "Provisional" if record["provisional"] else "Algorithm"
+        lines.append(text(left, y+112, sub, small, MUTED))
+        lines += [text(left, y+146, "Rank", small, MUTED), text(center+6, y+146, "Contests", small, MUTED)]
         rank = "Unranked" if record["rank"] is None else f'#{record["rank"]:,}'
         lines += [text(left, y+171, rank, body+4, PRIMARY, weight=600), text(center+6, y+171, record["rated_contests"], body+4, PRIMARY, weight=600)]
         history = record["history"][-12:]
         if history:
             peak = record["highest_rating"]
-            lines.append(text(left, y+200, f"Rating history / Peak {peak:,}", small, MUTED))
+            lines.append(text(left, y+200, f"Peak {peak:,}", small, MUTED))
             lo = min(0, min(item["rating"] for item in history))
             hi = max(1, max(item["rating"] for item in history))
             points = []
@@ -102,17 +102,17 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
                 lines.append(f'<circle cx="{px}" cy="{py}" r="3" fill="{atcoder_color(item["rating"])}"/>')
             lines += [text(left, y+256, history[0]["date"][5:], small, "#B6C5D6"), text(right, y+256, history[-1]["date"][5:], small, "#B6C5D6", anchor="end")]
         else:
-            lines.append(text(left, y+219, "No rated contests yet", body, "#B6C5D6"))
+            lines.append(text(left, y+219, "No rated contests", body, "#B6C5D6"))
     else:
         hero_size = 32 if compact else 42
         lines += [
             text(left, y+88, record["tier_name"], hero_size, accent, weight=600),
-            text(left, y+112, f'AC Rating {record["rating"]:,}', small, MUTED),
+            text(left, y+112, f'Rating {record["rating"]:,}', small, MUTED),
         ]
-        streak_val = f'{record["current_streak"]:,}d' if compact else f'{record["current_streak"]:,} days'
+        streak_val = f'{record["current_streak"]:,}d'
         lines += [
-            text(left, y+146, "Problems solved", small, MUTED),
-            text(center+6, y+146, "Current streak", small, MUTED),
+            text(left, y+146, "Solved", small, MUTED),
+            text(center+6, y+146, "Streak", small, MUTED),
             text(left, y+171, f'{record["solved"]:,}', body+4, PRIMARY, weight=600),
             text(center+6, y+171, streak_val, body+4, PRIMARY, weight=600),
         ]
@@ -142,11 +142,11 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
                 lines.append(text(left + bar_width * frac, y+233, f'{label} {tier_counts.get(group, 0)}', small, TIER_COLORS[group], anchor=anchor))
         if record["class"] > 0:
             cls = class_badge(record["class"], record.get("class_decoration", ""))
-            footer_info = f'{cls} · Max streak {record["max_streak"]:,}d'
+            footer_info = f'{cls} · Max {record["max_streak"]:,}d'
         else:
-            footer_info = f'Baekjoon OJ · Max streak {record["max_streak"]:,}d'
+            footer_info = f'BOJ · Max {record["max_streak"]:,}d'
         lines.append(text(left, y+256, footer_info, small, MUTED))
-    refreshed = record["updated_at"][:16].replace("T", " ")
+    refreshed = record["updated_at"][:10]
     lines.append(text(left, y+280, f'{refreshed} UTC', small, "#A6B9D0"))
     return lines
 
@@ -198,8 +198,8 @@ def alt_text(records, platform=None):
 
 
 def readme_block(records):
-    atcoder_ver = records["atcoder"]["updated_at"].replace("-", "").replace(":", "")+"-pastel2"
-    solvedac_ver = records["solvedac"]["updated_at"].replace("-", "").replace(":", "")+"-pastel2"
+    atcoder_ver = records["atcoder"]["updated_at"].replace("-", "").replace(":", "")+"-clean1"
+    solvedac_ver = records["solvedac"]["updated_at"].replace("-", "").replace(":", "")+"-clean1"
     solvedac_url = records["solvedac"]["profile_url"]
     return '''<!-- coding-stats:start -->
 <h2>Coding Practice</h2>
@@ -209,5 +209,5 @@ def readme_block(records):
 <a href="'''+escape(solvedac_url, quote=True)+'''"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+solvedac_ver+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac-tablet.svg?v='''+solvedac_ver+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+solvedac_ver+'''" width="49%" alt="'''+escape(alt_text(records, "solvedac"), quote=True)+'''" /></picture></a>
 </p>
 
-<p><sub>Open a card for the official profile / Daily at 00:00 UTC (09:00 KST) / Last successful refresh shown.</sub></p>
+<p><sub>Daily · 09:00 KST</sub></p>
 <!-- coding-stats:end -->'''

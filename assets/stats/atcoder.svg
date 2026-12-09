@@ -5,12 +5,12 @@
 <text x="28" y="32" fill="#D49160" font-size="24" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="342" y="32" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">ParkDM</text>
 <text x="28" y="88" fill="#D49160" font-size="44" font-weight="600" text-anchor="start">759</text>
-<text x="28" y="112" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Algorithm rating (provisional)</text>
-<text x="28" y="146" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Algorithm rank</text>
-<text x="191.0" y="146" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Rated contests</text>
+<text x="28" y="112" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Provisional</text>
+<text x="28" y="146" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Rank</text>
+<text x="191.0" y="146" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Contests</text>
 <text x="28" y="171" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">#23,427</text>
 <text x="191.0" y="171" fill="#EEF4FC" font-size="22" font-weight="600" text-anchor="start">11</text>
-<text x="28" y="200" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Rating history / Peak 759</text>
+<text x="28" y="200" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Peak 759</text>
 <path d="M 28 234 H 342" stroke="#34465E"/>
 <polyline points="28.0,233.93 59.4,230.24 90.8,230.57 122.2,224.19 153.6,226.44 185.0,221.83 216.4,213.93 247.8,208.47 279.2,212.31 310.6,211.46 342.0,206.0" fill="none" stroke="#D49160" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="28.0" cy="233.93" r="3" fill="#B0BEC5"/>
@@ -26,5 +26,5 @@
 <circle cx="342.0" cy="206.0" r="3" fill="#D49160"/>
 <text x="28" y="256" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">09-26</text>
 <text x="342" y="256" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">12-05</text>
-<text x="28" y="280" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-09 06:20 UTC</text>
+<text x="28" y="280" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-09 UTC</text>
 </svg>
