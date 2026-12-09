@@ -11,7 +11,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from update_coding_stats import refresh
 import update_coding_stats
-from stats_render import atcoder_color, class_badge, render_cards, tier_color
+from stats_render import atcoder_color, class_badge, readme_block, render_cards, tier_color
 
 
 class RefreshTests(unittest.TestCase):
@@ -125,6 +125,10 @@ class RefreshTests(unittest.TestCase):
         self.assertNotIn("#FF9EA8", cards["solvedac.svg"])
         self.assertIn('fill="#D49160" font-size="44" font-weight="600" text-anchor="start">587', cards["atcoder.svg"])
         self.assertNotIn("#9EC5FF", cards["atcoder.svg"])
+        sample["solvedac"]["updated_at"] = "2026-12-03T06:00:00Z"
+        block = readme_block(sample)
+        self.assertIn("atcoder.svg?v=20261204T070000Z-pastel2", block)
+        self.assertIn("solvedac.svg?v=20261203T060000Z-pastel2", block)
 
     def test_atcoder_rating_color_mapping(self):
         self.assertEqual(atcoder_color(None), "#9AA8B8")

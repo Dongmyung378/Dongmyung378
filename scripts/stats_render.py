@@ -198,15 +198,16 @@ def alt_text(records, platform=None):
 
 
 def readme_block(records):
-    version = max(record["updated_at"] for record in records.values()).replace("-", "").replace(":", "")+"-pastel2"
+    atcoder_ver = records["atcoder"]["updated_at"].replace("-", "").replace(":", "")+"-pastel2"
+    solvedac_ver = records["solvedac"]["updated_at"].replace("-", "").replace(":", "")+"-pastel2"
     solvedac_url = records["solvedac"]["profile_url"]
     return '''<!-- coding-stats:start -->
 <h2>Coding Practice</h2>
 
 <p>
-<a href="https://atcoder.jp/users/ParkDM"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder.svg?v='''+version+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder-tablet.svg?v='''+version+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder.svg?v='''+version+'''" width="49%" alt="'''+escape(alt_text(records, "atcoder"), quote=True)+'''" /></picture></a>
-<a href="'''+escape(solvedac_url, quote=True)+'''"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+version+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac-tablet.svg?v='''+version+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+version+'''" width="49%" alt="'''+escape(alt_text(records, "solvedac"), quote=True)+'''" /></picture></a>
+<a href="https://atcoder.jp/users/ParkDM"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder.svg?v='''+atcoder_ver+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder-tablet.svg?v='''+atcoder_ver+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/atcoder.svg?v='''+atcoder_ver+'''" width="49%" alt="'''+escape(alt_text(records, "atcoder"), quote=True)+'''" /></picture></a>
+<a href="'''+escape(solvedac_url, quote=True)+'''"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+solvedac_ver+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac-tablet.svg?v='''+solvedac_ver+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+solvedac_ver+'''" width="49%" alt="'''+escape(alt_text(records, "solvedac"), quote=True)+'''" /></picture></a>
 </p>
 
-<p><sub>Open a card for the official profile / Daily at 00:00 UTC / Last successful refresh shown.</sub></p>
+<p><sub>Open a card for the official profile / Twice daily at 03:23 &amp; 15:17 UTC / Last successful refresh shown.</sub></p>
 <!-- coding-stats:end -->'''

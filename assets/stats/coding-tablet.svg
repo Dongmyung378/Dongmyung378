@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="294" viewBox="0 0 500 294" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">Coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,532, 11 rated contests; updated 2026-12-08 UTC. solved.ac parkdm378: Silver IV, AC Rating 375, 52 problems solved (Bronze 13, Silver 37, Gold 2), streak 13d (max 13d); updated 2026-12-06 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,427, 11 rated contests; updated 2026-12-09 UTC. solved.ac parkdm378: Silver II, AC Rating 579, 68 problems solved (Bronze 13, Silver 49, Gold 6), CLASS 2, streak 17d (max 17d); updated 2026-12-09 UTC.</desc>
 <rect x="0.5" y="0.5" width="239" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="32" fill="#D49160" font-size="17" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="220" y="32" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">ParkDM</text>
@@ -8,41 +8,41 @@
 <text x="20" y="112" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Algorithm rating (provisional)</text>
 <text x="20" y="146" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Algorithm rank</text>
 <text x="126.0" y="146" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Rated contests</text>
-<text x="20" y="171" fill="#EEF4FC" font-size="17" font-weight="600" text-anchor="start">#23,532</text>
+<text x="20" y="171" fill="#EEF4FC" font-size="17" font-weight="600" text-anchor="start">#23,427</text>
 <text x="126.0" y="171" fill="#EEF4FC" font-size="17" font-weight="600" text-anchor="start">11</text>
 <text x="20" y="200" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Rating history / Peak 759</text>
 <path d="M 20 234 H 220" stroke="#34465E"/>
-<polyline points="20.0,233.93 40.0,230.24 60.0,230.57 80.0,224.19 100.0,226.44 120.0,221.83 140.0,213.97 160.0,208.51 180.0,212.35 200.0,211.5 220.0,206.0" fill="none" stroke="#D49160" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="20.0,233.93 40.0,230.24 60.0,230.57 80.0,224.19 100.0,226.44 120.0,221.83 140.0,213.93 160.0,208.47 180.0,212.31 200.0,211.46 220.0,206.0" fill="none" stroke="#D49160" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="20.0" cy="233.93" r="3" fill="#B0BEC5"/>
 <circle cx="40.0" cy="230.24" r="3" fill="#B0BEC5"/>
 <circle cx="60.0" cy="230.57" r="3" fill="#B0BEC5"/>
 <circle cx="80.0" cy="224.19" r="3" fill="#B0BEC5"/>
 <circle cx="100.0" cy="226.44" r="3" fill="#B0BEC5"/>
 <circle cx="120.0" cy="221.83" r="3" fill="#B0BEC5"/>
-<circle cx="140.0" cy="213.97" r="3" fill="#D49160"/>
-<circle cx="160.0" cy="208.51" r="3" fill="#D49160"/>
-<circle cx="180.0" cy="212.35" r="3" fill="#D49160"/>
-<circle cx="200.0" cy="211.5" r="3" fill="#D49160"/>
+<circle cx="140.0" cy="213.93" r="3" fill="#D49160"/>
+<circle cx="160.0" cy="208.47" r="3" fill="#D49160"/>
+<circle cx="180.0" cy="212.31" r="3" fill="#D49160"/>
+<circle cx="200.0" cy="211.46" r="3" fill="#D49160"/>
 <circle cx="220.0" cy="206.0" r="3" fill="#D49160"/>
 <text x="20" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">09-26</text>
 <text x="220" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">12-05</text>
-<text x="20" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-08 09:40 UTC</text>
+<text x="20" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-09 06:04 UTC</text>
 <rect x="260.5" y="0.5" width="239" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="280" y="32" fill="#C4D4E4" font-size="17" font-weight="600" text-anchor="start">solved.ac</text>
 <text x="480" y="32" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">parkdm378</text>
-<text x="280" y="88" fill="#C4D4E4" font-size="32" font-weight="600" text-anchor="start">Silver IV</text>
-<text x="280" y="112" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">AC Rating 375</text>
+<text x="280" y="88" fill="#C4D4E4" font-size="32" font-weight="600" text-anchor="start">Silver II</text>
+<text x="280" y="112" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">AC Rating 579</text>
 <text x="280" y="146" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Problems solved</text>
 <text x="386.0" y="146" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Current streak</text>
-<text x="280" y="171" fill="#EEF4FC" font-size="17" font-weight="600" text-anchor="start">52</text>
-<text x="386.0" y="171" fill="#EEF4FC" font-size="17" font-weight="600" text-anchor="start">13d</text>
+<text x="280" y="171" fill="#EEF4FC" font-size="17" font-weight="600" text-anchor="start">68</text>
+<text x="386.0" y="171" fill="#EEF4FC" font-size="17" font-weight="600" text-anchor="start">17d</text>
 <rect x="280" y="197" width="200" height="10" rx="5" fill="#293A50"/>
-<rect x="280" y="197" width="50.0" height="10" fill="#E5A97C"/>
-<rect x="330.0" y="197" width="142.30769230769232" height="10" fill="#C4D4E4"/>
-<rect x="472.3076923076923" y="197" width="7.6923076923076925" height="10" fill="#FFE599"/>
+<rect x="280" y="197" width="38.23529411764706" height="10" fill="#E5A97C"/>
+<rect x="318.2352941176471" y="197" width="144.11764705882354" height="10" fill="#C4D4E4"/>
+<rect x="462.3529411764706" y="197" width="17.647058823529413" height="10" fill="#FFE599"/>
 <text x="280.0" y="233" fill="#E5A97C" font-size="13" font-weight="400" text-anchor="start">Bronze 13</text>
-<text x="380.0" y="233" fill="#C4D4E4" font-size="13" font-weight="400" text-anchor="middle">Silver 37</text>
-<text x="480.0" y="233" fill="#FFE599" font-size="13" font-weight="400" text-anchor="end">Gold 2</text>
-<text x="280" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Baekjoon OJ · Max streak 13d</text>
-<text x="280" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-06 05:38 UTC</text>
+<text x="380.0" y="233" fill="#C4D4E4" font-size="13" font-weight="400" text-anchor="middle">Silver 49</text>
+<text x="480.0" y="233" fill="#FFE599" font-size="13" font-weight="400" text-anchor="end">Gold 6</text>
+<text x="280" y="256" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">CLASS 2 · Max streak 17d</text>
+<text x="280" y="280" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-09 06:04 UTC</text>
 </svg>

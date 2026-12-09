@@ -2,6 +2,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+import http.client
 import json
 from pathlib import Path
 import re
@@ -24,15 +25,16 @@ def request(url, payload=None):
     headers = {"User-Agent": "Dongmyung378-profile-stats/1.0", "Accept": "application/json,text/html"}
     if body is not None:
         headers.update({"Content-Type": "application/json"})
-    for attempt in range(3):
+    max_attempts = 4
+    for attempt in range(max_attempts):
         try:
             with urlopen(Request(url, data=body, headers=headers), timeout=25) as response:
                 return response.read().decode("utf-8")
         except HTTPError as exc:
-            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == max_attempts - 1:
                 raise
-        except (URLError, TimeoutError):
-            if attempt == 2:
+        except (URLError, TimeoutError, http.client.HTTPException, OSError):
+            if attempt == max_attempts - 1:
                 raise
         time.sleep(2 ** attempt)
     raise RuntimeError("Request retry limit reached")

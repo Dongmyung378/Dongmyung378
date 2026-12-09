@@ -6,7 +6,7 @@
       "profile_url": "https://atcoder.jp/users/ParkDM",
       "rating": 759,
       "highest_rating": 759,
-      "rank": 23532,
+      "rank": 23427,
       "rated_contests": 11,
       "provisional": true,
       "history": [
@@ -48,25 +48,25 @@
         },
         {
           "date": "2026-11-07",
-          "rating": 543,
+          "rating": 544,
           "contest": "AtCoder Beginner Contest 483",
-          "place": 1893
+          "place": 1887
         },
         {
           "date": "2026-11-14",
-          "rating": 691,
+          "rating": 692,
           "contest": "AtCoder Beginner Contest 484",
           "place": 2009
         },
         {
           "date": "2026-11-21",
-          "rating": 587,
+          "rating": 588,
           "contest": "AtCoder Beginner Contest 485",
-          "place": 9007
+          "place": 8991
         },
         {
           "date": "2026-11-28",
-          "rating": 610,
+          "rating": 611,
           "contest": "AtCoder Beginner Contest 486",
           "place": 4279
         },
@@ -78,28 +78,28 @@
         }
       ],
       "latest_contest_url": "https://atcoder.jp/contests/abc487",
-      "top_percent": 18.8,
-      "updated_at": "2026-12-08T09:40:15Z"
+      "top_percent": 18.83,
+      "updated_at": "2026-12-09T06:04:53Z"
     },
     "solvedac": {
       "username": "parkdm378",
       "profile_url": "https://solved.ac/u/parkdm378",
-      "tier": 7,
-      "tier_name": "Silver IV",
-      "rating": 375,
-      "solved": 52,
-      "class": 0,
+      "tier": 9,
+      "tier_name": "Silver II",
+      "rating": 579,
+      "solved": 68,
+      "class": 2,
       "class_decoration": "",
-      "current_streak": 13,
-      "max_streak": 13,
-      "top_rated_count": 52,
+      "current_streak": 17,
+      "max_streak": 17,
+      "top_rated_count": 68,
       "tier_counts": {
         "Bronze": 13,
-        "Silver": 37,
-        "Gold": 2,
+        "Silver": 49,
+        "Gold": 6,
         "Platinum+": 0
       },
-      "updated_at": "2026-12-06T05:38:08Z"
+      "updated_at": "2026-12-09T06:04:53Z"
     }
   }
 }
