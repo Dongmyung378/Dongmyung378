@@ -121,14 +121,14 @@ class RefreshTests(unittest.TestCase):
         self.assertIn("Silver IV", cards["solvedac.svg"])
         self.assertIn("Rating 341", cards["solvedac.svg"])
         self.assertIn("Bronze 13", cards["solvedac.svg"])
-        self.assertIn('fill="#C4D4E4" font-size="42" font-weight="600" text-anchor="start">Silver IV', cards["solvedac.svg"])
+        self.assertIn('fill="#C4D4E4" font-size="48" font-weight="600" text-anchor="start">Silver IV', cards["solvedac.svg"])
         self.assertNotIn("#FF9EA8", cards["solvedac.svg"])
-        self.assertIn('fill="#D49160" font-size="44" font-weight="600" text-anchor="start">587', cards["atcoder.svg"])
+        self.assertIn('fill="#D49160" font-size="52" font-weight="600" text-anchor="start">587', cards["atcoder.svg"])
         self.assertNotIn("#9EC5FF", cards["atcoder.svg"])
         sample["solvedac"]["updated_at"] = "2026-12-03T06:00:00Z"
         block = readme_block(sample)
-        self.assertIn("atcoder.svg?v=20261204T070000Z-clean1", block)
-        self.assertIn("solvedac.svg?v=20261203T060000Z-clean1", block)
+        self.assertIn("atcoder.svg?v=20261204T070000Z-clean2", block)
+        self.assertIn("solvedac.svg?v=20261203T060000Z-clean2", block)
 
     def test_atcoder_rating_color_mapping(self):
         self.assertEqual(atcoder_color(None), "#9AA8B8")

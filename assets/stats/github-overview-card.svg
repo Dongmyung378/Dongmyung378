@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="354" height="306" viewBox="0 -6 354 306" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="316" viewBox="0 -6 354 316" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">GitHub activity</title><desc id="desc">GitHub Dongmyung378: 3 stars earned, 616 public commit contributions in the last 365 days, 0 public pull requests, 0 public issues; 631 contributions on the public calendar, current streak 14 days, longest streak 27 days. Updated 2026-12-09T06:28:00Z UTC.</desc>
-<rect x=".5" y=".5" width="353" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
-<text x="22" y="34" fill="#9EC5FF" font-size="22" font-weight="600" text-anchor="start">Activity</text>
-<text x="332" y="34" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">365d</text>
-<circle cx="177" cy="94" r="38" fill="none" stroke="#34465E" stroke-width="6"/>
-<circle cx="177" cy="94" r="38" fill="none" stroke="#9EC5FF" stroke-width="6" stroke-dasharray="54.95 238.76" stroke-linecap="round" transform="rotate(-90 177 94)"/>
-<text x="177" y="99" fill="#9EC5FF" font-size="30" font-weight="600" text-anchor="middle">84</text>
-<text x="177" y="117" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="middle">days</text>
-<text x="22" y="160" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">Stars</text>
-<text x="332" y="160" fill="#EEF4FC" font-size="18" font-weight="600" text-anchor="end">3</text>
-<text x="22" y="184" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">Commits</text>
-<text x="332" y="184" fill="#EEF4FC" font-size="18" font-weight="600" text-anchor="end">616</text>
-<text x="22" y="208" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">PRs</text>
-<text x="332" y="208" fill="#EEF4FC" font-size="18" font-weight="600" text-anchor="end">0</text>
-<text x="22" y="232" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">Issues</text>
-<text x="332" y="232" fill="#EEF4FC" font-size="18" font-weight="600" text-anchor="end">0</text>
-<text x="22" y="256" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">Repos</text>
-<text x="332" y="256" fill="#EEF4FC" font-size="18" font-weight="600" text-anchor="end">14</text>
-<text x="22" y="282" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">2026-12-09 UTC</text>
+<rect x=".5" y=".5" width="353" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
+<text x="22" y="38" fill="#9EC5FF" font-size="26" font-weight="600" text-anchor="start">Activity</text>
+<text x="332" y="38" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">365d</text>
+<circle cx="177" cy="100" r="42" fill="none" stroke="#34465E" stroke-width="7"/>
+<circle cx="177" cy="100" r="42" fill="none" stroke="#9EC5FF" stroke-width="7" stroke-dasharray="60.73 263.89" stroke-linecap="round" transform="rotate(-90 177 100)"/>
+<text x="177" y="106" fill="#9EC5FF" font-size="35" font-weight="600" text-anchor="middle">84</text>
+<text x="177" y="126" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="middle">days</text>
+<text x="22" y="170" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Stars</text>
+<text x="332" y="170" fill="#EEF4FC" font-size="21" font-weight="600" text-anchor="end">3</text>
+<text x="22" y="195" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Commits</text>
+<text x="332" y="195" fill="#EEF4FC" font-size="21" font-weight="600" text-anchor="end">616</text>
+<text x="22" y="220" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">PRs</text>
+<text x="332" y="220" fill="#EEF4FC" font-size="21" font-weight="600" text-anchor="end">0</text>
+<text x="22" y="245" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Issues</text>
+<text x="332" y="245" fill="#EEF4FC" font-size="21" font-weight="600" text-anchor="end">0</text>
+<text x="22" y="270" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Repos</text>
+<text x="332" y="270" fill="#EEF4FC" font-size="21" font-weight="600" text-anchor="end">14</text>
+<text x="22" y="293" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2026-12-09 UTC</text>
 </svg>

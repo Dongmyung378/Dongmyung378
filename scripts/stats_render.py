@@ -69,55 +69,56 @@ def class_badge(user_class, decoration=""):
 
 
 def panel(x, y, width, record, platform, compact=False, mobile=False):
-    height = 294
+    height = 304
     left, right = x + 20, x + width - 20
     center = x + width / 2
-    heading, body, small = (17, 13, 13) if compact else (24, 18, 16) if mobile else (20, 16, 14)
+    heading, body, small = (18, 14, 13) if compact else (27, 21, 18) if mobile else (23, 19, 16)
     accent = atcoder_color(record["rating"]) if platform == "AtCoder" else tier_color(record["tier"])
     lines = [f'<rect x="{x+.5}" y="{y+.5}" width="{width-1}" height="{height-1}" rx="14" fill="#101B2B" stroke="#34465E"/>']
-    lines += [text(left, y+32, platform, heading, accent, 600), text(right, y+32, record["username"], small, MUTED, anchor="end")]
+    lines += [text(left, y+36, platform, heading, accent, 600), text(right, y+36, record["username"], small, MUTED, anchor="end")]
     if platform == "AtCoder":
         value = "Unrated" if record["rating"] is None else f'{record["rating"]:,}'
-        lines.append(text(left, y+88, value, 36 if compact else 44, accent, weight=600))
+        hero_size = 38 if compact else 52 if mobile else 48
+        lines.append(text(left, y+95, value, hero_size, accent, weight=600))
         sub = "Provisional" if record["provisional"] else "Algorithm"
-        lines.append(text(left, y+112, sub, small, MUTED))
-        lines += [text(left, y+146, "Rank", small, MUTED), text(center+6, y+146, "Contests", small, MUTED)]
+        lines.append(text(left, y+121, sub, small, MUTED))
+        lines += [text(left, y+154, "Rank", small, MUTED), text(center+6, y+154, "Contests", small, MUTED)]
         rank = "Unranked" if record["rank"] is None else f'#{record["rank"]:,}'
-        lines += [text(left, y+171, rank, body+4, PRIMARY, weight=600), text(center+6, y+171, record["rated_contests"], body+4, PRIMARY, weight=600)]
+        lines += [text(left, y+183, rank, body+5, PRIMARY, weight=600), text(center+6, y+183, record["rated_contests"], body+5, PRIMARY, weight=600)]
         history = record["history"][-12:]
         if history:
             peak = record["highest_rating"]
-            lines.append(text(left, y+200, f"Peak {peak:,}", small, MUTED))
+            lines.append(text(left, y+211, f"Peak {peak:,}", small, MUTED))
             lo = min(0, min(item["rating"] for item in history))
             hi = max(1, max(item["rating"] for item in history))
             points = []
             for i, item in enumerate(history):
                 px = left + (right-left) * i / max(len(history)-1, 1)
-                py = y+234 - 28*(item["rating"]-lo)/(hi-lo)
+                py = y+244 - 26*(item["rating"]-lo)/(hi-lo)
                 points.append((round(px, 2), round(py, 2)))
             path = " ".join(f"{px},{py}" for px, py in points)
-            lines.append(f'<path d="M {left} {y+234} H {right}" stroke="#34465E"/>')
+            lines.append(f'<path d="M {left} {y+244} H {right}" stroke="#34465E"/>')
             lines.append(f'<polyline points="{path}" fill="none" stroke="{accent}" stroke-width="2.5" stroke-linejoin="round"/>')
             for (px, py), item in zip(points, history):
-                lines.append(f'<circle cx="{px}" cy="{py}" r="3" fill="{atcoder_color(item["rating"])}"/>')
-            lines += [text(left, y+256, history[0]["date"][5:], small, "#B6C5D6"), text(right, y+256, history[-1]["date"][5:], small, "#B6C5D6", anchor="end")]
+                lines.append(f'<circle cx="{px}" cy="{py}" r="3.2" fill="{atcoder_color(item["rating"])}"/>')
+            lines += [text(left, y+268, history[0]["date"][5:], small-1, "#B6C5D6"), text(right, y+268, history[-1]["date"][5:], small-1, "#B6C5D6", anchor="end")]
         else:
-            lines.append(text(left, y+219, "No rated contests", body, "#B6C5D6"))
+            lines.append(text(left, y+228, "No rated contests", body, "#B6C5D6"))
     else:
-        hero_size = 32 if compact else 42
+        hero_size = 34 if compact else 48 if mobile else 44
         lines += [
-            text(left, y+88, record["tier_name"], hero_size, accent, weight=600),
-            text(left, y+112, f'Rating {record["rating"]:,}', small, MUTED),
+            text(left, y+95, record["tier_name"], hero_size, accent, weight=600),
+            text(left, y+121, f'Rating {record["rating"]:,}', small, MUTED),
         ]
         streak_val = f'{record["current_streak"]:,}d'
         lines += [
-            text(left, y+146, "Solved", small, MUTED),
-            text(center+6, y+146, "Streak", small, MUTED),
-            text(left, y+171, f'{record["solved"]:,}', body+4, PRIMARY, weight=600),
-            text(center+6, y+171, streak_val, body+4, PRIMARY, weight=600),
+            text(left, y+154, "Solved", small, MUTED),
+            text(center+6, y+154, "Streak", small, MUTED),
+            text(left, y+183, f'{record["solved"]:,}', body+5, PRIMARY, weight=600),
+            text(center+6, y+183, streak_val, body+5, PRIMARY, weight=600),
         ]
         bar_width = right - left
-        lines.append(f'<rect x="{left}" y="{y+197}" width="{bar_width}" height="10" rx="5" fill="#293A50"/>')
+        lines.append(f'<rect x="{left}" y="{y+205}" width="{bar_width}" height="12" rx="6" fill="#293A50"/>')
         tier_counts = record["tier_counts"]
         has_plat = tier_counts.get("Platinum+", 0) > 0
         display_groups = ("Bronze", "Silver", "Gold", "Platinum+") if has_plat else ("Bronze", "Silver", "Gold")
@@ -127,27 +128,28 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
             value = tier_counts.get(group, 0)
             segment = bar_width * value / max(total_bar, 1)
             if segment:
-                lines.append(f'<rect x="{px}" y="{y+197}" width="{segment}" height="10" fill="{TIER_COLORS[group]}"/>')
+                lines.append(f'<rect x="{px}" y="{y+205}" width="{segment}" height="12" fill="{TIER_COLORS[group]}"/>')
             px += segment
+        bar_label_size = small - 1 if (has_plat and not compact) else small
         if len(display_groups) == 3:
             for i, group in enumerate(display_groups):
                 px = left + bar_width * i / 2
                 anchor = ("start", "middle", "end")[i]
-                lines.append(text(px, y+233, f'{group} {tier_counts.get(group, 0)}', small, TIER_COLORS[group], anchor=anchor))
+                lines.append(text(px, y+242, f'{group} {tier_counts.get(group, 0)}', bar_label_size, TIER_COLORS[group], anchor=anchor))
         else:
             anchors = ("start", "middle", "middle", "end")
             fracs = (0.0, 0.36, 0.67, 1.0)
             for group, frac, anchor in zip(display_groups, fracs, anchors):
-                label = TIER_SHORT[group] if compact else group
-                lines.append(text(left + bar_width * frac, y+233, f'{label} {tier_counts.get(group, 0)}', small, TIER_COLORS[group], anchor=anchor))
+                label = TIER_SHORT[group] if (compact or mobile) else group
+                lines.append(text(left + bar_width * frac, y+242, f'{label} {tier_counts.get(group, 0)}', bar_label_size, TIER_COLORS[group], anchor=anchor))
         if record["class"] > 0:
             cls = class_badge(record["class"], record.get("class_decoration", ""))
             footer_info = f'{cls} · Max {record["max_streak"]:,}d'
         else:
             footer_info = f'BOJ · Max {record["max_streak"]:,}d'
-        lines.append(text(left, y+256, footer_info, small, MUTED))
+        lines.append(text(left, y+268, footer_info, small-1, MUTED))
     refreshed = record["updated_at"][:10]
-    lines.append(text(left, y+280, f'{refreshed} UTC', small, "#A6B9D0"))
+    lines.append(text(left, y+292, f'{refreshed} UTC', small-2, "#A6B9D0"))
     return lines
 
 
@@ -155,9 +157,9 @@ def render_cards(records):
     """Keep wide, tablet and mobile SVG content synchronized from one snapshot."""
     output = {}
     for name, width, height, panel_width, coords, compact in [
-        ("wide", 760, 294, 370, [(0, 0), (390, 0)], False),
-        ("tablet", 500, 294, 240, [(0, 0), (260, 0)], True),
-        ("mobile", 360, 608, 360, [(0, 0), (0, 310)], False),
+        ("wide", 760, 304, 370, [(0, 0), (390, 0)], False),
+        ("tablet", 500, 304, 240, [(0, 0), (260, 0)], True),
+        ("mobile", 360, 628, 360, [(0, 0), (0, 320)], False),
     ]:
         content = []
         for (x, y), key, label in zip(coords, ("atcoder", "solvedac"), ("AtCoder", "solved.ac")):
@@ -168,11 +170,11 @@ def render_cards(records):
             f'<desc id="desc">{escape(description)}</desc>\n'+"\n".join(content)+'\n</svg>\n')
     for key, label in (("atcoder", "AtCoder"), ("solvedac", "solved.ac")):
         content = panel(8, 0, 354, records[key], label, mobile=True)
-        output[f"{key}.svg"] = ('<svg xmlns="http://www.w3.org/2000/svg" width="354" height="306" viewBox="8 0 354 306" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">\n'
+        output[f"{key}.svg"] = ('<svg xmlns="http://www.w3.org/2000/svg" width="354" height="316" viewBox="8 0 354 316" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">\n'
             f'<title id="title">{label} coding practice</title>\n'
             f'<desc id="desc">{escape(alt_text(records, key))}</desc>\n'+"\n".join(content)+'\n</svg>\n')
         content = panel(0, 0, 600, records[key], label, mobile=True)
-        output[f"{key}-tablet.svg"] = ('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="306" viewBox="0 0 600 306" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">\n'
+        output[f"{key}-tablet.svg"] = ('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">\n'
             f'<title id="title">{label} coding practice</title>\n'
             f'<desc id="desc">{escape(alt_text(records, key))}</desc>\n'+"\n".join(content)+'\n</svg>\n')
     return output
@@ -198,8 +200,8 @@ def alt_text(records, platform=None):
 
 
 def readme_block(records):
-    atcoder_ver = records["atcoder"]["updated_at"].replace("-", "").replace(":", "")+"-clean1"
-    solvedac_ver = records["solvedac"]["updated_at"].replace("-", "").replace(":", "")+"-clean1"
+    atcoder_ver = records["atcoder"]["updated_at"].replace("-", "").replace(":", "")+"-clean2"
+    solvedac_ver = records["solvedac"]["updated_at"].replace("-", "").replace(":", "")+"-clean2"
     solvedac_url = records["solvedac"]["profile_url"]
     return '''<!-- coding-stats:start -->
 <h2>Coding Practice</h2>

@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="354" height="306" viewBox="0 -6 354 306" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="316" viewBox="0 -6 354 316" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">GitHub contribution streak</title><desc id="desc">GitHub Dongmyung378: 3 stars earned, 616 public commit contributions in the last 365 days, 0 public pull requests, 0 public issues; 631 contributions on the public calendar, current streak 14 days, longest streak 27 days. Updated 2026-12-09T06:28:00Z UTC.</desc>
-<rect x=".5" y=".5" width="353" height="293" rx="14" fill="#101B2B" stroke="#34465E"/>
-<text x="22" y="34" fill="#FF9EA8" font-size="22" font-weight="600" text-anchor="start">Streak</text>
-<text x="332" y="34" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">UTC</text>
-<text x="95.58000000000001" y="122" fill="#FF9EA8" font-size="48" font-weight="600" text-anchor="middle">14</text>
-<text x="95.58000000000001" y="150" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="middle">Current</text>
-<text x="265.5" y="122" fill="#EEF4FC" font-size="48" font-weight="600" text-anchor="middle">27</text>
-<text x="265.5" y="150" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="middle">Longest</text>
-<path d="M 177.0 78 V 160" stroke="#34465E"/>
-<text x="22" y="206" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Total</text>
-<text x="332" y="206" fill="#EEF4FC" font-size="24" font-weight="600" text-anchor="end">631</text>
-<text x="22" y="242" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="start">Best</text>
-<text x="332" y="242" fill="#B6C5D6" font-size="14" font-weight="400" text-anchor="end">2026-09-01 ~ 09-27</text>
-<text x="22" y="282" fill="#A6B9D0" font-size="13" font-weight="400" text-anchor="start">Since 2025-11-19</text>
+<rect x=".5" y=".5" width="353" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
+<text x="22" y="38" fill="#FF9EA8" font-size="26" font-weight="600" text-anchor="start">Streak</text>
+<text x="332" y="38" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">UTC</text>
+<text x="95.58000000000001" y="130" fill="#FF9EA8" font-size="58" font-weight="600" text-anchor="middle">14</text>
+<text x="95.58000000000001" y="164" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="middle">Current</text>
+<text x="265.5" y="130" fill="#EEF4FC" font-size="58" font-weight="600" text-anchor="middle">27</text>
+<text x="265.5" y="164" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="middle">Longest</text>
+<path d="M 177.0 78 V 172" stroke="#34465E"/>
+<text x="22" y="218" fill="#B6C5D6" font-size="19" font-weight="400" text-anchor="start">Total</text>
+<text x="332" y="218" fill="#EEF4FC" font-size="28" font-weight="600" text-anchor="end">631</text>
+<text x="22" y="256" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="start">Best</text>
+<text x="332" y="256" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="end">2026-09-01 ~ 09-27</text>
+<text x="22" y="293" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">Since 2025-11-19</text>
 </svg>
