@@ -55,7 +55,7 @@
 <a href="https://solved.ac/u/parkdm378"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v=20261209T061836Z-pastel2" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac-tablet.svg?v=20261209T061836Z-pastel2" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v=20261209T061836Z-pastel2" width="49%" alt="solved.ac parkdm378: Silver II, AC Rating 579, 68 problems solved (Bronze 13, Silver 49, Gold 6), CLASS 2, streak 17d (max 17d); updated 2026-12-09 UTC." /></picture></a>
 </p>
 
-<p><sub>Open a card for the official profile / Twice daily at 03:23 &amp; 15:17 UTC / Last successful refresh shown.</sub></p>
+<p><sub>Open a card for the official profile / Daily at 00:00 UTC (09:00 KST) / Last successful refresh shown.</sub></p>
 <!-- coding-stats:end -->
 
 </div>

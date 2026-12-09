@@ -209,5 +209,5 @@ def readme_block(records):
 <a href="'''+escape(solvedac_url, quote=True)+'''"><picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+solvedac_ver+'''" width="100%" /><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac-tablet.svg?v='''+solvedac_ver+'''" width="100%" /><img src="https://raw.githubusercontent.com/Dongmyung378/Dongmyung378/main/assets/stats/solvedac.svg?v='''+solvedac_ver+'''" width="49%" alt="'''+escape(alt_text(records, "solvedac"), quote=True)+'''" /></picture></a>
 </p>
 
-<p><sub>Open a card for the official profile / Twice daily at 03:23 &amp; 15:17 UTC / Last successful refresh shown.</sub></p>
+<p><sub>Open a card for the official profile / Daily at 00:00 UTC (09:00 KST) / Last successful refresh shown.</sub></p>
 <!-- coding-stats:end -->'''

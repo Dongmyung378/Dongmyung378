@@ -1,6 +1,6 @@
 # Profile statistics
 
-The profile combines GitHub activity with AtCoder and solved.ac coding practice. The scheduled workflow runs twice daily at off-peak times (**03:23 UTC** and **15:17 UTC**) and can also be started manually. GitHub may queue scheduled jobs; this is a scheduled start, not an exact delivery-time guarantee. Each card displays its last successful refresh.
+The profile combines GitHub activity with AtCoder and solved.ac coding practice. GitHub activity cards are refreshed automatically by GitHub Actions twice daily at off-peak times (**03:23 UTC** and **15:17 UTC**) and can also be started manually. AtCoder and solved.ac coding practice cards are refreshed daily at **09:00 KST (00:00 UTC)** via `scripts/update_coding_stats.py` from a local scheduled automation. Each card displays its last successful refresh.
 
 ## GitHub activity
 
@@ -22,7 +22,7 @@ Languages describe code volume, not proficiency, personal authorship of every li
 
 ## Refresh and failure handling
 
-The workflow uses its automatically supplied `GITHUB_TOKEN`; no additional personal access token needs to be stored for GitHub data. For reliable scheduled solved.ac refreshes from GitHub Actions, configure repository secrets `SOLVEDAC_CLIENT_ID` and `SOLVEDAC_CLIENT_SECRET` from [solved.ac Backstage](https://backstage.solved.ac/ko/developer/apps) to use official solved.ac API v4. For a local refresh, authenticate GitHub CLI or provide `GH_TOKEN` in the process environment.
+The GitHub Actions workflow uses its automatically supplied `GITHUB_TOKEN` to refresh GitHub activity cards and run the full unit test suite; no additional personal access token needs to be stored. For a local refresh of GitHub cards, authenticate GitHub CLI or provide `GH_TOKEN` in the process environment. Coding practice cards (`scripts/update_coding_stats.py`) run locally on a daily 09:00 KST schedule (and optionally support official solved.ac API v4 via `SOLVEDAC_CLIENT_ID` and `SOLVEDAC_CLIENT_SECRET`).
 
 ```bash
 python -m unittest discover -s tests -v

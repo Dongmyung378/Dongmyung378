@@ -31,13 +31,6 @@ jobs:
           python-version: "3.12"
       - name: Check parsers and fallback behavior
         run: python -m unittest discover -s tests -v
-      - name: Fetch official public statistics and render cards
-        id: coding
-        continue-on-error: true
-        env:
-          SOLVEDAC_CLIENT_ID: ${{ secrets.SOLVEDAC_CLIENT_ID }}
-          SOLVEDAC_CLIENT_SECRET: ${{ secrets.SOLVEDAC_CLIENT_SECRET }}
-        run: python scripts/update_coding_stats.py
       - name: Fetch GitHub activity and render cards
         id: github
         continue-on-error: true
@@ -47,17 +40,17 @@ jobs:
       - name: Publish refreshed cards
         shell: bash
         run: |
-          git add -- README.md data/coding-stats.json data/github-stats.json assets/stats/
+          git add -- README.md data/github-stats.json assets/stats/
           if git diff --cached --quiet; then
             echo "The public snapshot is unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh public profile statistics"
+          git commit -m "Refresh public GitHub profile statistics"
           git push origin HEAD:main
       - name: Report upstream refresh failures
-        if: steps.coding.outcome == 'failure' || steps.github.outcome == 'failure'
+        if: steps.github.outcome == 'failure'
         run: |
-          echo "One or more sources could not refresh. Their last successful cards and dates were retained."
+          echo "GitHub statistics could not refresh. The last successful cards and date were retained."
           exit 1
