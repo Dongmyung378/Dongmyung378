@@ -4,15 +4,17 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import http.client
 import json
+import os
 from pathlib import Path
 import re
 import sys
 import time
 from urllib.error import HTTPError, URLError
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 from stats_atcoder import parse_atcoder
-from stats_solvedac import parse_solvedac
+from stats_solvedac import parse_solvedac, parse_solvedac_api_v4
 from stats_render import readme_block, render_cards
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,11 +22,13 @@ ATCODER = "ParkDM"
 SOLVEDAC = "parkdm378"
 
 
-def request(url, payload=None):
+def request(url, payload=None, extra_headers=None):
     body = None if payload is None else json.dumps(payload).encode("utf-8")
     headers = {"User-Agent": "Dongmyung378-profile-stats/1.0", "Accept": "application/json,text/html"}
     if body is not None:
         headers.update({"Content-Type": "application/json"})
+    if extra_headers:
+        headers.update(extra_headers)
     max_attempts = 4
     for attempt in range(max_attempts):
         try:
@@ -50,8 +54,24 @@ def fetch_atcoder():
 
 def fetch_solvedac():
     profile_url = f"https://solved.ac/u/{SOLVEDAC}"
-    html = request(profile_url)
-    data = parse_solvedac(html, SOLVEDAC)
+    client_id = os.environ.get("SOLVEDAC_CLIENT_ID", "").strip()
+    client_secret = os.environ.get("SOLVEDAC_CLIENT_SECRET", "").strip()
+    if bool(client_id) != bool(client_secret):
+        raise ValueError("Both SOLVEDAC_CLIENT_ID and SOLVEDAC_CLIENT_SECRET must be set together")
+    if client_id and client_secret:
+        api_url = f"https://solved.ac/api/v4/users/{quote(SOLVEDAC, safe='')}"
+        raw = request(
+            api_url,
+            extra_headers={
+                "Accept": "application/json",
+                "x-client-id": client_id,
+                "x-client-secret": client_secret,
+            },
+        )
+        data = parse_solvedac_api_v4(json.loads(raw), SOLVEDAC)
+    else:
+        html = request(profile_url)
+        data = parse_solvedac(html, SOLVEDAC)
     return {"username": SOLVEDAC, "profile_url": profile_url, **data}
 
 

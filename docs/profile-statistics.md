@@ -22,7 +22,7 @@ Languages describe code volume, not proficiency, personal authorship of every li
 
 ## Refresh and failure handling
 
-The workflow uses its automatically supplied `GITHUB_TOKEN`; no additional personal access token needs to be stored. For a local refresh, authenticate GitHub CLI or provide `GH_TOKEN` in the process environment.
+The workflow uses its automatically supplied `GITHUB_TOKEN`; no additional personal access token needs to be stored for GitHub data. For reliable scheduled solved.ac refreshes from GitHub Actions, configure repository secrets `SOLVEDAC_CLIENT_ID` and `SOLVEDAC_CLIENT_SECRET` from [solved.ac Backstage](https://backstage.solved.ac/ko/developer/apps) to use official solved.ac API v4. For a local refresh, authenticate GitHub CLI or provide `GH_TOKEN` in the process environment.
 
 ```bash
 python -m unittest discover -s tests -v

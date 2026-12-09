@@ -230,22 +230,17 @@ def _check_meta_description(profile_html: str, handle: str, tier_label: str, rat
         raise ValueError("solved.ac meta description numbers do not match SSR state")
 
 
-def parse_solvedac(profile_html: str, handle: str) -> dict:
-    """Return a validated solved.ac profile snapshot from official public profile HTML."""
+def parse_solvedac_user(user: dict, handle: str) -> dict:
+    """Validate a solved.ac user profile object from API v4 JSON or public SSR HTML."""
     if not isinstance(handle, str) or not handle or handle != handle.strip():
         raise ValueError("handle must be a nonempty account name without surrounding whitespace")
-    if not isinstance(profile_html, str) or not profile_html.strip():
-        raise ValueError("solved.ac profile HTML is empty")
-
-    script_match = _SCRIPT_RE.search(profile_html)
-    if not script_match:
-        raise ValueError("solved.ac SSR data barrier script not found")
-
-    user = _extract_profile_object(script_match.group(1), handle)
+    if not isinstance(user, dict):
+        raise ValueError("solved.ac user payload must be a JSON object")
     if user.get("handle") != handle:
         raise ValueError("solved.ac returned a different account")
 
-    tier = _integer(user.get("tier"), "tier", 0, 31)
+    raw_tier = user.get("tier")
+    tier = 0 if raw_tier is None else _integer(raw_tier, "tier", 0, 31)
     tier_label = tier_name(tier)
     rating = _integer(user.get("rating"), "rating", 0)
     solved = _integer(user.get("solvedCount"), "solvedCount", 0)
@@ -276,8 +271,6 @@ def parse_solvedac(profile_html: str, handle: str) -> dict:
         "Platinum+": sum(counts[16:31]),
     }
 
-    _check_meta_description(profile_html, handle, tier_label, rating, solved)
-
     return {
         "tier": tier,
         "tier_name": tier_label,
@@ -290,3 +283,27 @@ def parse_solvedac(profile_html: str, handle: str) -> dict:
         "top_rated_count": histogram_total,
         "tier_counts": tier_counts,
     }
+
+
+def parse_solvedac_api_v4(payload: dict, handle: str) -> dict:
+    """Return a validated solved.ac profile snapshot from GET /api/v4/users/{handle} JSON."""
+    return parse_solvedac_user(payload, handle)
+
+
+def parse_solvedac(profile_html: str, handle: str) -> dict:
+    """Return a validated solved.ac profile snapshot from official public profile HTML."""
+    if not isinstance(handle, str) or not handle or handle != handle.strip():
+        raise ValueError("handle must be a nonempty account name without surrounding whitespace")
+    if not isinstance(profile_html, str) or not profile_html.strip():
+        raise ValueError("solved.ac profile HTML is empty")
+
+    script_match = _SCRIPT_RE.search(profile_html)
+    if not script_match:
+        raise ValueError("solved.ac SSR data barrier script not found")
+
+    user = _extract_profile_object(script_match.group(1), handle)
+    parsed = parse_solvedac_user(user, handle)
+    _check_meta_description(
+        profile_html, handle, parsed["tier_name"], parsed["rating"], parsed["solved"]
+    )
+    return parsed

@@ -5,7 +5,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from stats_solvedac import parse_solvedac, tier_name
+from stats_solvedac import parse_solvedac, parse_solvedac_api_v4, tier_name
 
 
 def _make_html(
@@ -144,6 +144,44 @@ class SolvedAcParserTests(unittest.TestCase):
                 _make_html(meta_desc="parkdm378 사용자는 Gold V, 레이팅 999이며 문제 48개를 풀었습니다."),
                 "parkdm378",
             )
+
+    def test_api_v4_json_payload_and_null_tier(self):
+        hist = [0, 1, 1, 2, 4, 5, 11, 14, 10, 9, 5, 4, 2] + [0] * 18
+        payload = {
+            "id": 456680,
+            "handle": "parkdm378",
+            "tier": 9,
+            "rating": 579,
+            "solvedCount": 68,
+            "class": 2,
+            "classPlus": False,
+            "classStar": False,
+            "classStars": False,
+            "currentStreak": 17,
+            "maxStreak": 17,
+            "ratingProblemsHistogram": hist,
+        }
+        self.assertEqual(
+            parse_solvedac_api_v4(payload, "parkdm378"),
+            {
+                "tier": 9,
+                "tier_name": "Silver II",
+                "rating": 579,
+                "solved": 68,
+                "class": 2,
+                "class_decoration": "",
+                "current_streak": 17,
+                "max_streak": 17,
+                "top_rated_count": 68,
+                "tier_counts": {"Bronze": 13, "Silver": 49, "Gold": 6, "Platinum+": 0},
+            },
+        )
+        unrated = {**payload, "tier": None, "rating": 0, "solvedCount": 0, "class": 0, "currentStreak": 0, "maxStreak": 0, "ratingProblemsHistogram": [0] * 31}
+        self.assertEqual(parse_solvedac_api_v4(unrated, "parkdm378")["tier_name"], "Unrated")
+        with self.assertRaises(ValueError):
+            parse_solvedac_api_v4(["not", "a", "dict"], "parkdm378")
+        with self.assertRaises(ValueError):
+            parse_solvedac_api_v4({**payload, "handle": "wrong"}, "parkdm378")
 
 
 if __name__ == "__main__":

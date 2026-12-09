@@ -34,6 +34,9 @@ jobs:
       - name: Fetch official public statistics and render cards
         id: coding
         continue-on-error: true
+        env:
+          SOLVEDAC_CLIENT_ID: ${{ secrets.SOLVEDAC_CLIENT_ID }}
+          SOLVEDAC_CLIENT_SECRET: ${{ secrets.SOLVEDAC_CLIENT_SECRET }}
         run: python scripts/update_coding_stats.py
       - name: Fetch GitHub activity and render cards
         id: github

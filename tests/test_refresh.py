@@ -155,6 +155,36 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(tier_color(26), "#FF7EA0")
         self.assertEqual(tier_color(31), "#C9A3FF")
 
+    def test_fetch_solvedac_uses_api_v4_when_credentials_configured(self):
+        hist = [0, 1, 1, 2, 4, 5, 11, 14, 10, 9, 5, 4, 2] + [0] * 18
+        api_json = json.dumps({
+            "handle": "parkdm378",
+            "tier": 9,
+            "rating": 579,
+            "solvedCount": 68,
+            "class": 2,
+            "classPlus": False,
+            "classStar": False,
+            "classStars": False,
+            "currentStreak": 17,
+            "maxStreak": 17,
+            "ratingProblemsHistogram": hist,
+        })
+        with patch.dict("os.environ", {"SOLVEDAC_CLIENT_ID": "cid_123", "SOLVEDAC_CLIENT_SECRET": "csec_456"}, clear=False), \
+             patch.object(update_coding_stats, "request", return_value=api_json) as mocked:
+            result = update_coding_stats.fetch_solvedac()
+        self.assertEqual(mocked.call_args.args[0], "https://solved.ac/api/v4/users/parkdm378")
+        self.assertEqual(
+            mocked.call_args.kwargs["extra_headers"],
+            {"Accept": "application/json", "x-client-id": "cid_123", "x-client-secret": "csec_456"},
+        )
+        self.assertEqual(result["tier_name"], "Silver II")
+        self.assertEqual(result["class"], 2)
+
+        with patch.dict("os.environ", {"SOLVEDAC_CLIENT_ID": "cid_only", "SOLVEDAC_CLIENT_SECRET": ""}, clear=False):
+            with self.assertRaisesRegex(ValueError, "must be set together"):
+                update_coding_stats.fetch_solvedac()
+
 
 if __name__ == "__main__":
     unittest.main()
