@@ -55,73 +55,73 @@ def overview(record, mobile=False):
 
 def overview_card(record):
     """Match the other cards for the three-column desktop layout."""
-    width, height = 354, 304
-    center_x, center_y, radius = 177, 100, 42
+    width, height = 326, 348
+    center_x, center_y, radius = 163, 108, 45
     circumference = 2*3.141592653589793*radius
     fraction = min(record["active_days"]/365, 1)
-    lines = [text(22,38,"Activity",26,ACTIVITY,600),
-             text(width-22,38,"365d",16,MUTED,anchor="end"),
-             f'<circle cx="{center_x}" cy="{center_y}" r="{radius}" fill="none" stroke="{LINE}" stroke-width="7"/>',
-             f'<circle cx="{center_x}" cy="{center_y}" r="{radius}" fill="none" stroke="{ACTIVE_DAYS}" stroke-width="7" '
+    lines = [text(20,40,"Activity",28,ACTIVITY,600),
+             text(width-20,40,"365d",18,MUTED,anchor="end"),
+             f'<circle cx="{center_x}" cy="{center_y}" r="{radius}" fill="none" stroke="{LINE}" stroke-width="8"/>',
+             f'<circle cx="{center_x}" cy="{center_y}" r="{radius}" fill="none" stroke="{ACTIVE_DAYS}" stroke-width="8" '
              f'stroke-dasharray="{circumference*fraction:.2f} {circumference:.2f}" stroke-linecap="round" transform="rotate(-90 {center_x} {center_y})"/>',
-             text(center_x,106,f'{record["active_days"]:,}',35,ACTIVE_DAYS,600,"middle"),
-             text(center_x,126,"days",14,MUTED,anchor="middle")]
+             text(center_x,115,f'{record["active_days"]:,}',40,ACTIVE_DAYS,600,"middle"),
+             text(center_x,137,"days",16,MUTED,anchor="middle")]
     entries = [("Stars",record["stars"]),
                ("Commits",record["commits"]),
                ("PRs",record["pull_requests"]),
                ("Issues",record["issues"]),
                ("Repos",record["repositories_committed_to"])]
     for i,(label,value) in enumerate(entries):
-        y=170+i*25
-        lines += [text(22,y,label,18,MUTED),
-                  text(width-22,y,f'{value:,}',21,PRIMARY,600,"end")]
-    lines.append(text(22,293,record["updated_at"][:10]+" UTC",14,"#A6B9D0"))
+        y=184+i*29
+        lines += [text(20,y,label,20,MUTED),
+                  text(width-20,y,f'{value:,}',24,PRIMARY,600,"end")]
+    lines.append(text(20,336,record["updated_at"][:10]+" UTC",15,"#A6B9D0"))
     return svg(width,height,"GitHub activity",description(record),lines,vertical_gap=6)
 
 
-def streak_card(record, width=354):
-    height=304
+def streak_card(record, width=326):
+    height=348
     s=record["streaks"]
     center=width/2
-    lines=[text(22,38,"Streak",26,STREAK,600),
-           text(width-22,38,"UTC",16,MUTED,anchor="end")]
+    lines=[text(20,40,"Streak",28,STREAK,600),
+           text(width-20,40,"UTC",18,MUTED,anchor="end")]
     for x, value, label, value_color in [
-        (width*.27,s["current"],"Current",STREAK),
-        (width*.75,s["longest"],"Longest",PRIMARY),
+        (width*.26,s["current"],"Current",STREAK),
+        (width*.74,s["longest"],"Longest",PRIMARY),
     ]:
-        lines += [text(x,130,value,58,value_color,weight=600,anchor="middle"),text(x,164,label,18,MUTED,anchor="middle")]
-    lines.append(f'<path d="M {center} 78 V 172" stroke="{LINE}"/>')
-    lines += [text(22,218,"Total",19,MUTED),
-              text(width-22,218,f'{record["total_contributions"]:,}',28,PRIMARY,600,"end")]
+        lines += [text(x,148,value,64,value_color,weight=600,anchor="middle"),text(x,186,label,20,MUTED,anchor="middle")]
+    lines.append(f'<path d="M {center} 86 V 196" stroke="{LINE}"/>')
+    lines += [text(20,246,"Total",21,MUTED),
+              text(width-20,246,f'{record["total_contributions"]:,}',32,PRIMARY,600,"end")]
     best = f'{s["longest_start"]} ~ {s["longest_end"][5:]}' if s["longest"] else "—"
-    lines += [text(22,256,"Best",17,MUTED),
-              text(width-22,256,best,17,MUTED,anchor="end"),
-              text(22,293,"Since "+record["created_at"],14,"#A6B9D0")]
+    lines += [text(20,290,"Best",19,MUTED),
+              text(width-20,290,best,18,MUTED,anchor="end"),
+              text(20,336,"Since "+record["created_at"],15,"#A6B9D0")]
     return svg(width,height,"GitHub contribution streak",description(record),lines,vertical_gap=6)
 
 
-def language_card(record, width=354):
-    height=304
+def language_card(record, width=326):
+    height=348
     languages=record["languages"]
     shown=languages[:4]
     if len(languages)>4:
         shown=shown+[{"name":"Other","percent":sum(x["percent"] for x in languages[4:]),"color":"#8DA2B8"}]
-    lines=[text(22,38,"Languages",26,LANGUAGES,600),
-           text(width-22,38,f'{record["public_repositories"]} repos',16,MUTED,anchor="end")]
-    lines.append(f'<defs><clipPath id="bar"><rect x="22" y="62" width="{width-44}" height="14" rx="7"/></clipPath></defs>')
-    x=22
+    lines=[text(20,40,"Languages",28,LANGUAGES,600),
+           text(width-20,40,f'{record["public_repositories"]} repos',18,MUTED,anchor="end")]
+    lines.append(f'<defs><clipPath id="bar"><rect x="20" y="66" width="{width-40}" height="16" rx="8"/></clipPath></defs>')
+    x=20
     for item in shown:
-        segment=(width-44)*item["percent"]/100
-        lines.append(f'<rect x="{x:.3f}" y="62" width="{segment:.3f}" height="14" fill="{escape(item["color"])}" clip-path="url(#bar)"/>')
+        segment=(width-40)*item["percent"]/100
+        lines.append(f'<rect x="{x:.3f}" y="66" width="{segment:.3f}" height="16" fill="{escape(item["color"])}" clip-path="url(#bar)"/>')
         x+=segment
     for i,item in enumerate(shown):
-        y=114+i*36
-        lines += [f'<circle cx="29" cy="{y-6}" r="6.5" fill="{escape(item["color"])}"/>',
-                  text(48,y,item["name"],19,PRIMARY),
-                  text(width-22,y,f'{item["percent"]:.2f}%',19,MUTED,anchor="end")]
+        y=126+i*42
+        lines += [f'<circle cx="27" cy="{y-6}" r="7" fill="{escape(item["color"])}"/>',
+                  text(44,y,item["name"],20,PRIMARY),
+                  text(width-20,y,f'{item["percent"]:.2f}%',20,MUTED,anchor="end")]
     if not shown:
-        lines.append(text(22,130,"No language data",18,MUTED))
-    lines.append(text(22,293,record["updated_at"][:10]+" UTC",14,"#A6B9D0"))
+        lines.append(text(20,140,"No language data",20,MUTED))
+    lines.append(text(20,336,record["updated_at"][:10]+" UTC",15,"#A6B9D0"))
     return svg(width,height,"Most used languages",description(record),lines,vertical_gap=6)
 
 
@@ -145,7 +145,7 @@ def render_cards(record):
 
 
 def readme_block(record):
-    version=record["updated_at"].replace("-","").replace(":","")+"-clean2"
+    version=record["updated_at"].replace("-","").replace(":","")+"-clean3"
     base=f'https://raw.githubusercontent.com/{record["username"]}/{record["username"]}/main/assets/stats/'
     alt=escape(description(record),quote=True)
     profile=f'https://github.com/{record["username"]}'
@@ -153,9 +153,9 @@ def readme_block(record):
 <h2>GitHub Stats</h2>
 
 <p>
-<a href="{profile}?tab=overview"><picture><source media="(max-width: 480px)" srcset="{base}github-overview-card.svg?v={version}" width="100%" /><source media="(max-width: 1000px)" srcset="{base}github-overview.svg?v={version}" width="100%" /><img src="{base}github-overview-card.svg?v={version}" width="32%" alt="{alt}" /></picture></a>
-<a href="{profile}?tab=overview"><picture><source media="(max-width: 480px)" srcset="{base}github-streak.svg?v={version}" width="100%" /><source media="(max-width: 1000px)" srcset="{base}github-streak-tablet.svg?v={version}" width="100%" /><img src="{base}github-streak.svg?v={version}" width="32%" alt="{alt}" /></picture></a>
-<a href="{profile}?tab=repositories"><picture><source media="(max-width: 480px)" srcset="{base}github-languages.svg?v={version}" width="100%" /><source media="(max-width: 1000px)" srcset="{base}github-languages-tablet.svg?v={version}" width="100%" /><img src="{base}github-languages.svg?v={version}" width="32%" alt="Language distribution by code bytes in public non-fork repositories. This measures code volume, not skill." /></picture></a>
+<a href="{profile}?tab=overview"><picture><source media="(max-width: 480px)" srcset="{base}github-overview-card.svg?v={version}" width="100%" /><source media="(max-width: 1000px)" srcset="{base}github-overview.svg?v={version}" width="100%" /><img src="{base}github-overview-card.svg?v={version}" width="32.5%" alt="{alt}" /></picture></a>
+<a href="{profile}?tab=overview"><picture><source media="(max-width: 480px)" srcset="{base}github-streak.svg?v={version}" width="100%" /><source media="(max-width: 1000px)" srcset="{base}github-streak-tablet.svg?v={version}" width="100%" /><img src="{base}github-streak.svg?v={version}" width="32.5%" alt="{alt}" /></picture></a>
+<a href="{profile}?tab=repositories"><picture><source media="(max-width: 480px)" srcset="{base}github-languages.svg?v={version}" width="100%" /><source media="(max-width: 1000px)" srcset="{base}github-languages-tablet.svg?v={version}" width="100%" /><img src="{base}github-languages.svg?v={version}" width="32.5%" alt="Language distribution by code bytes in public non-fork repositories. This measures code volume, not skill." /></picture></a>
 </p>
 
 <p><sub>Twice daily · <a href="docs/profile-statistics.md">Details</a></sub></p>
