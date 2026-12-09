@@ -16,7 +16,7 @@ The cards use GitHub's own GraphQL API and public contribution calendar. They ar
 | Total contributions | Contributions shown on the public calendar since the account was created. The unauthenticated public calendar is used even when API access is authenticated. |
 | Current streak | Consecutive UTC calendar dates with a contribution, ending today or yesterday. An unfinished day with no contribution does not immediately reset yesterday's streak. |
 | Longest streak | Longest consecutive run on the available public calendar since account creation. |
-| Most used languages | GitHub-reported language bytes across owned, public, non-fork repositories. The largest eight languages are shown separately and the remainder are grouped as Other. |
+| Most used languages | GitHub-reported language bytes across owned, public, non-fork repositories. The largest four languages are shown separately and the remainder are grouped as Other. |
 
 Languages describe code volume, not proficiency, personal authorship of every line, or time spent. The calendar can include any restricted-contribution counts that the account owner has chosen to display publicly; the collector does not request private calendar details. Public repository names and private API results are not written to the snapshot. Language and repository pages are checked for completeness before publishing.
 

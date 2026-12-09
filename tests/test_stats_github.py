@@ -88,6 +88,26 @@ class GitHubStatsTests(unittest.TestCase):
                 ET.fromstring(svg)
                 self.assertNotIn("nan",svg.lower())
 
+    def test_language_card_shows_top_four_and_groups_remainder_as_other(self):
+        record={"username":"Dongmyung378","updated_at":"2026-01-02T00:00:00Z","created_at":"2025-01-01",
+                "active_days":10,"stars":1,"commits":20,"pull_requests":0,"issues":0,"repositories_committed_to":3,
+                "total_contributions":20,"public_repositories":5,
+                "languages":[
+                    {"name":"Python","bytes":50,"percent":50.0,"color":"#3572A5"},
+                    {"name":"C++","bytes":20,"percent":20.0,"color":"#f34b7d"},
+                    {"name":"Java","bytes":10,"percent":10.0,"color":"#b07219"},
+                    {"name":"HTML","bytes":8,"percent":8.0,"color":"#e34c26"},
+                    {"name":"PHP","bytes":7,"percent":7.0,"color":"#4F5D95"},
+                    {"name":"CSS","bytes":5,"percent":5.0,"color":"#663399"},
+                ],
+                "streaks":streaks({"2026-01-01":1,"2026-01-02":1},date(2026,1,2))}
+        svg=render_cards(record)["github-languages.svg"]
+        ET.fromstring(svg)
+        for kept in ("Python","C++","Java","HTML","Other","12.00%"):
+            self.assertIn(kept,svg)
+        for grouped in ("PHP","CSS"):
+            self.assertNotIn(grouped,svg)
+
 
 if __name__=="__main__":
     unittest.main()

@@ -104,9 +104,9 @@ def streak_card(record, width=354):
 def language_card(record, width=354):
     height=334
     languages=record["languages"]
-    shown=languages[:8]
-    if len(languages)>8:
-        shown=shown+[{"name":"Other","percent":sum(x["percent"] for x in languages[8:]),"color":"#8DA2B8"}]
+    shown=languages[:4]
+    if len(languages)>4:
+        shown=shown+[{"name":"Other","percent":sum(x["percent"] for x in languages[4:]),"color":"#8DA2B8"}]
     lines=[text(22,35,"Most used languages",23,LANGUAGES,600),
            text(22,65,"Public, non-fork repositories",14,MUTED)]
     lines.append(f'<defs><clipPath id="bar"><rect x="22" y="83" width="{width-44}" height="12" rx="6"/></clipPath></defs>')
@@ -116,10 +116,10 @@ def language_card(record, width=354):
         lines.append(f'<rect x="{x:.3f}" y="83" width="{segment:.3f}" height="12" fill="{escape(item["color"])}" clip-path="url(#bar)"/>')
         x+=segment
     for i,item in enumerate(shown):
-        y=120+i*20
-        lines += [f'<circle cx="28" cy="{y-5}" r="5" fill="{escape(item["color"])}"/>',
-                  text(42,y,item["name"],15,PRIMARY),
-                  text(width-22,y,f'{item["percent"]:.2f}%',15,MUTED,anchor="end")]
+        y=132+i*34
+        lines += [f'<circle cx="28" cy="{y-5}" r="5.5" fill="{escape(item["color"])}"/>',
+                  text(44,y,item["name"],16,PRIMARY),
+                  text(width-22,y,f'{item["percent"]:.2f}%',16,MUTED,anchor="end")]
     if not shown:
         lines.append(text(22,138,"No language data available",16,MUTED))
     lines += [text(22,304,f'{record["public_repositories"]} repositories / GitHub language bytes',12,MUTED),
