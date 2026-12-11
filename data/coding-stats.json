@@ -6,7 +6,7 @@
       "profile_url": "https://atcoder.jp/users/ParkDM",
       "rating": 759,
       "highest_rating": 759,
-      "rank": 23427,
+      "rank": 23532,
       "rated_contests": 11,
       "provisional": true,
       "history": [
@@ -48,25 +48,25 @@
         },
         {
           "date": "2026-11-07",
-          "rating": 544,
+          "rating": 543,
           "contest": "AtCoder Beginner Contest 483",
-          "place": 1887
+          "place": 1893
         },
         {
           "date": "2026-11-14",
-          "rating": 692,
+          "rating": 691,
           "contest": "AtCoder Beginner Contest 484",
           "place": 2009
         },
         {
           "date": "2026-11-21",
-          "rating": 588,
+          "rating": 587,
           "contest": "AtCoder Beginner Contest 485",
-          "place": 8991
+          "place": 9007
         },
         {
           "date": "2026-11-28",
-          "rating": 611,
+          "rating": 610,
           "contest": "AtCoder Beginner Contest 486",
           "place": 4279
         },
@@ -78,8 +78,8 @@
         }
       ],
       "latest_contest_url": "https://atcoder.jp/contests/abc487",
-      "top_percent": 18.83,
-      "updated_at": "2026-12-11T07:39:32Z"
+      "top_percent": 18.8,
+      "updated_at": "2026-12-11T19:52:38Z"
     },
     "solvedac": {
       "username": "parkdm378",

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="304" viewBox="0 0 500 304" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">Coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,427, 11 rated contests; updated 2026-12-11 UTC. solved.ac parkdm378: Silver II, AC Rating 616, 72 problems solved (Bronze 13, Silver 53, Gold 6), CLASS 2, streak 18d (max 18d); updated 2026-12-11 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,532, 11 rated contests; updated 2026-12-11 UTC. solved.ac parkdm378: Silver II, AC Rating 616, 72 problems solved (Bronze 13, Silver 53, Gold 6), CLASS 2, streak 18d (max 18d); updated 2026-12-11 UTC.</desc>
 <rect x="0.5" y="0.5" width="239" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="36" fill="#D49160" font-size="18" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="220" y="36" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">ParkDM</text>
@@ -8,21 +8,21 @@
 <text x="20" y="121" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Provisional</text>
 <text x="20" y="154" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Rank</text>
 <text x="126.0" y="154" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Contests</text>
-<text x="20" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">#23,427</text>
+<text x="20" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">#23,532</text>
 <text x="126.0" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">11</text>
 <text x="20" y="211" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Peak 759</text>
 <path d="M 20 244 H 220" stroke="#34465E"/>
-<polyline points="20.0,243.93 40.0,240.51 60.0,240.81 80.0,234.89 100.0,236.98 120.0,232.7 140.0,225.36 160.0,220.3 180.0,223.86 200.0,223.07 220.0,218.0" fill="none" stroke="#D49160" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="20.0,243.93 40.0,240.51 60.0,240.81 80.0,234.89 100.0,236.98 120.0,232.7 140.0,225.4 160.0,220.33 180.0,223.89 200.0,223.1 220.0,218.0" fill="none" stroke="#D49160" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="20.0" cy="243.93" r="3.2" fill="#B0BEC5"/>
 <circle cx="40.0" cy="240.51" r="3.2" fill="#B0BEC5"/>
 <circle cx="60.0" cy="240.81" r="3.2" fill="#B0BEC5"/>
 <circle cx="80.0" cy="234.89" r="3.2" fill="#B0BEC5"/>
 <circle cx="100.0" cy="236.98" r="3.2" fill="#B0BEC5"/>
 <circle cx="120.0" cy="232.7" r="3.2" fill="#B0BEC5"/>
-<circle cx="140.0" cy="225.36" r="3.2" fill="#D49160"/>
-<circle cx="160.0" cy="220.3" r="3.2" fill="#D49160"/>
-<circle cx="180.0" cy="223.86" r="3.2" fill="#D49160"/>
-<circle cx="200.0" cy="223.07" r="3.2" fill="#D49160"/>
+<circle cx="140.0" cy="225.4" r="3.2" fill="#D49160"/>
+<circle cx="160.0" cy="220.33" r="3.2" fill="#D49160"/>
+<circle cx="180.0" cy="223.89" r="3.2" fill="#D49160"/>
+<circle cx="200.0" cy="223.1" r="3.2" fill="#D49160"/>
 <circle cx="220.0" cy="218.0" r="3.2" fill="#D49160"/>
 <text x="20" y="268" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="start">09-26</text>
 <text x="220" y="268" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="end">12-05</text>

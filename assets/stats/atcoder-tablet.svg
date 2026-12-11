@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">AtCoder coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,427, 11 rated contests; updated 2026-12-11 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,532, 11 rated contests; updated 2026-12-11 UTC.</desc>
 <rect x="0.5" y="0.5" width="599" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="36" fill="#D49160" font-size="27" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="580" y="36" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="end">ParkDM</text>
@@ -8,21 +8,21 @@
 <text x="20" y="121" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Provisional</text>
 <text x="20" y="154" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Rank</text>
 <text x="306.0" y="154" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Contests</text>
-<text x="20" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">#23,427</text>
+<text x="20" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">#23,532</text>
 <text x="306.0" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">11</text>
 <text x="20" y="211" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Peak 759</text>
 <path d="M 20 244 H 580" stroke="#34465E"/>
-<polyline points="20.0,243.93 76.0,240.51 132.0,240.81 188.0,234.89 244.0,236.98 300.0,232.7 356.0,225.36 412.0,220.3 468.0,223.86 524.0,223.07 580.0,218.0" fill="none" stroke="#D49160" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="20.0,243.93 76.0,240.51 132.0,240.81 188.0,234.89 244.0,236.98 300.0,232.7 356.0,225.4 412.0,220.33 468.0,223.89 524.0,223.1 580.0,218.0" fill="none" stroke="#D49160" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="20.0" cy="243.93" r="3.2" fill="#B0BEC5"/>
 <circle cx="76.0" cy="240.51" r="3.2" fill="#B0BEC5"/>
 <circle cx="132.0" cy="240.81" r="3.2" fill="#B0BEC5"/>
 <circle cx="188.0" cy="234.89" r="3.2" fill="#B0BEC5"/>
 <circle cx="244.0" cy="236.98" r="3.2" fill="#B0BEC5"/>
 <circle cx="300.0" cy="232.7" r="3.2" fill="#B0BEC5"/>
-<circle cx="356.0" cy="225.36" r="3.2" fill="#D49160"/>
-<circle cx="412.0" cy="220.3" r="3.2" fill="#D49160"/>
-<circle cx="468.0" cy="223.86" r="3.2" fill="#D49160"/>
-<circle cx="524.0" cy="223.07" r="3.2" fill="#D49160"/>
+<circle cx="356.0" cy="225.4" r="3.2" fill="#D49160"/>
+<circle cx="412.0" cy="220.33" r="3.2" fill="#D49160"/>
+<circle cx="468.0" cy="223.89" r="3.2" fill="#D49160"/>
+<circle cx="524.0" cy="223.1" r="3.2" fill="#D49160"/>
 <circle cx="580.0" cy="218.0" r="3.2" fill="#D49160"/>
 <text x="20" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="start">09-26</text>
 <text x="580" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="end">12-05</text>
