@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="354" height="430" viewBox="0 0 354 430" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
-<title id="title">GitHub activity</title><desc id="desc">GitHub Dongmyung378: 3 stars earned, 642 public commit contributions in the last 365 days, 0 public pull requests, 0 public issues; 657 contributions on the public calendar, current streak 15 days, longest streak 27 days. Updated 2026-12-10T18:36:36Z UTC.</desc>
+<title id="title">GitHub activity</title><desc id="desc">GitHub Dongmyung378: 3 stars earned, 643 public commit contributions in the last 365 days, 0 public pull requests, 0 public issues; 658 contributions on the public calendar, current streak 16 days, longest streak 27 days. Updated 2026-12-11T00:36:22Z UTC.</desc>
 <rect x=".5" y=".5" width="353" height="429" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="22" y="38" fill="#9EC5FF" font-size="26" font-weight="600" text-anchor="start">Activity</text>
 <text x="332" y="38" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">365d</text>
 <circle cx="177" cy="120" r="58" fill="none" stroke="#34465E" stroke-width="8"/>
-<circle cx="177" cy="120" r="58" fill="none" stroke="#9EC5FF" stroke-width="8" stroke-dasharray="84.87 364.42" stroke-linecap="round" transform="rotate(-90 177 120)"/>
-<text x="177" y="130" fill="#9EC5FF" font-size="46" font-weight="600" text-anchor="middle">85</text>
+<circle cx="177" cy="120" r="58" fill="none" stroke="#9EC5FF" stroke-width="8" stroke-dasharray="85.86 364.42" stroke-linecap="round" transform="rotate(-90 177 120)"/>
+<text x="177" y="130" fill="#9EC5FF" font-size="46" font-weight="600" text-anchor="middle">86</text>
 <text x="177" y="154" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="middle">days</text>
 <text x="22" y="226" fill="#B6C5D6" font-size="19" font-weight="400" text-anchor="start">Stars</text>
 <text x="332" y="226" fill="#EEF4FC" font-size="23" font-weight="600" text-anchor="end">3</text>
 <text x="22" y="261" fill="#B6C5D6" font-size="19" font-weight="400" text-anchor="start">Commits</text>
-<text x="332" y="261" fill="#EEF4FC" font-size="23" font-weight="600" text-anchor="end">642</text>
+<text x="332" y="261" fill="#EEF4FC" font-size="23" font-weight="600" text-anchor="end">643</text>
 <text x="22" y="296" fill="#B6C5D6" font-size="19" font-weight="400" text-anchor="start">PRs</text>
 <text x="332" y="296" fill="#EEF4FC" font-size="23" font-weight="600" text-anchor="end">0</text>
 <text x="22" y="331" fill="#B6C5D6" font-size="19" font-weight="400" text-anchor="start">Issues</text>
 <text x="332" y="331" fill="#EEF4FC" font-size="23" font-weight="600" text-anchor="end">0</text>
 <text x="22" y="366" fill="#B6C5D6" font-size="19" font-weight="400" text-anchor="start">Repos</text>
 <text x="332" y="366" fill="#EEF4FC" font-size="23" font-weight="600" text-anchor="end">14</text>
-<text x="22" y="414" fill="#A6B9D0" font-size="15" font-weight="400" text-anchor="start">2026-12-10 UTC</text>
+<text x="22" y="414" fill="#A6B9D0" font-size="15" font-weight="400" text-anchor="start">2026-12-11 UTC</text>
 </svg>
