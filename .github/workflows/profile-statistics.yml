@@ -37,20 +37,24 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/update_github_stats.py
+      - name: Fetch AtCoder and solved.ac activity and render cards
+        id: coding
+        continue-on-error: true
+        run: python scripts/update_coding_stats.py
       - name: Publish refreshed cards
         shell: bash
         run: |
-          git add -- README.md data/github-stats.json assets/stats/
+          git add -- README.md data/github-stats.json data/coding-stats.json assets/stats/
           if git diff --cached --quiet; then
             echo "The public snapshot is unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh public GitHub profile statistics"
+          git commit -m "Refresh public profile statistics"
           git push origin HEAD:main
       - name: Report upstream refresh failures
-        if: steps.github.outcome == 'failure'
+        if: steps.github.outcome == 'failure' || steps.coding.outcome == 'failure'
         run: |
-          echo "GitHub statistics could not refresh. The last successful cards and date were retained."
+          echo "One or more upstream statistics could not refresh. The last successful cards and date were retained."
           exit 1

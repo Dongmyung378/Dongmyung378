@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="304" viewBox="0 0 500 304" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">Coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,427, 11 rated contests; updated 2026-12-09 UTC. solved.ac parkdm378: Silver II, AC Rating 579, 68 problems solved (Bronze 13, Silver 49, Gold 6), CLASS 2, streak 17d (max 17d); updated 2026-12-09 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,427, 11 rated contests; updated 2026-12-11 UTC. solved.ac parkdm378: Silver II, AC Rating 616, 72 problems solved (Bronze 13, Silver 53, Gold 6), CLASS 2, streak 18d (max 18d); updated 2026-12-11 UTC.</desc>
 <rect x="0.5" y="0.5" width="239" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="36" fill="#D49160" font-size="18" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="220" y="36" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">ParkDM</text>
@@ -26,23 +26,23 @@
 <circle cx="220.0" cy="218.0" r="3.2" fill="#D49160"/>
 <text x="20" y="268" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="start">09-26</text>
 <text x="220" y="268" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="end">12-05</text>
-<text x="20" y="292" fill="#A6B9D0" font-size="11" font-weight="400" text-anchor="start">2026-12-09 UTC</text>
+<text x="20" y="292" fill="#A6B9D0" font-size="11" font-weight="400" text-anchor="start">2026-12-11 UTC</text>
 <rect x="260.5" y="0.5" width="239" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="280" y="36" fill="#C4D4E4" font-size="18" font-weight="600" text-anchor="start">solved.ac</text>
 <text x="480" y="36" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="end">parkdm378</text>
 <text x="280" y="95" fill="#C4D4E4" font-size="34" font-weight="600" text-anchor="start">Silver II</text>
-<text x="280" y="121" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Rating 579</text>
+<text x="280" y="121" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Rating 616</text>
 <text x="280" y="154" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Solved</text>
 <text x="386.0" y="154" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Streak</text>
-<text x="280" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">68</text>
-<text x="386.0" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">17d</text>
+<text x="280" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">72</text>
+<text x="386.0" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">18d</text>
 <rect x="280" y="205" width="200" height="12" rx="6" fill="#293A50"/>
-<rect x="280" y="205" width="38.23529411764706" height="12" fill="#E5A97C"/>
-<rect x="318.2352941176471" y="205" width="144.11764705882354" height="12" fill="#C4D4E4"/>
-<rect x="462.3529411764706" y="205" width="17.647058823529413" height="12" fill="#FFE599"/>
+<rect x="280" y="205" width="36.111111111111114" height="12" fill="#E5A97C"/>
+<rect x="316.1111111111111" y="205" width="147.22222222222223" height="12" fill="#C4D4E4"/>
+<rect x="463.3333333333333" y="205" width="16.666666666666668" height="12" fill="#FFE599"/>
 <text x="280.0" y="242" fill="#E5A97C" font-size="13" font-weight="400" text-anchor="start">Bronze 13</text>
-<text x="380.0" y="242" fill="#C4D4E4" font-size="13" font-weight="400" text-anchor="middle">Silver 49</text>
+<text x="380.0" y="242" fill="#C4D4E4" font-size="13" font-weight="400" text-anchor="middle">Silver 53</text>
 <text x="480.0" y="242" fill="#FFE599" font-size="13" font-weight="400" text-anchor="end">Gold 6</text>
-<text x="280" y="268" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="start">CLASS 2 · Max 17d</text>
-<text x="280" y="292" fill="#A6B9D0" font-size="11" font-weight="400" text-anchor="start">2026-12-09 UTC</text>
+<text x="280" y="268" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="start">CLASS 2 · Max 18d</text>
+<text x="280" y="292" fill="#A6B9D0" font-size="11" font-weight="400" text-anchor="start">2026-12-11 UTC</text>
 </svg>
