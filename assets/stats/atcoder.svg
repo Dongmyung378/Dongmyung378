@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="354" height="316" viewBox="8 0 354 316" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">AtCoder coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,532, 11 rated contests; updated 2026-12-11 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 759 provisional, algorithm rank #23,532, 11 rated contests; updated 2026-12-12 UTC.</desc>
 <rect x="8.5" y="0.5" width="353" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="28" y="36" fill="#D49160" font-size="27" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="342" y="36" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="end">ParkDM</text>
@@ -26,5 +26,5 @@
 <circle cx="342.0" cy="218.0" r="3.2" fill="#D49160"/>
 <text x="28" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="start">09-26</text>
 <text x="342" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="end">12-05</text>
-<text x="28" y="292" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-11 UTC</text>
+<text x="28" y="292" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-12 UTC</text>
 </svg>
