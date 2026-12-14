@@ -2,22 +2,22 @@
   "schema_version": 1,
   "profile": {
     "username": "Dongmyung378",
-    "updated_at": "2026-12-13T18:03:29Z",
+    "updated_at": "2026-12-14T05:42:49Z",
     "created_at": "2025-11-19",
-    "period_start": "2025-12-14",
-    "period_end": "2026-12-13",
+    "period_start": "2025-12-15",
+    "period_end": "2026-12-14",
     "stars": 3,
     "public_repositories": 14,
-    "commits": 689,
+    "commits": 690,
     "repositories_committed_to": 14,
     "pull_requests": 0,
     "issues": 0,
-    "total_contributions": 704,
-    "active_days": 87,
+    "total_contributions": 705,
+    "active_days": 88,
     "streaks": {
-      "current": 17,
-      "current_start": "2026-11-26",
-      "current_end": "2026-12-12",
+      "current": 1,
+      "current_start": "2026-12-14",
+      "current_end": "2026-12-14",
       "longest": 27,
       "longest_start": "2026-09-01",
       "longest_end": "2026-09-27"
@@ -522,7 +522,8 @@
       "2026-12-10": 15,
       "2026-12-11": 32,
       "2026-12-12": 15,
-      "2026-12-13": 0
+      "2026-12-13": 0,
+      "2026-12-14": 1
     }
   }
 }
