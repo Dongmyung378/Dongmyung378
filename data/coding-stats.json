@@ -4,9 +4,9 @@
     "atcoder": {
       "username": "ParkDM",
       "profile_url": "https://atcoder.jp/users/ParkDM",
-      "rating": 957,
-      "highest_rating": 957,
-      "rank": 16817,
+      "rating": 966,
+      "highest_rating": 966,
+      "rank": 16759,
       "rated_contests": 12,
       "provisional": true,
       "history": [
@@ -18,74 +18,74 @@
         },
         {
           "date": "2026-10-03",
-          "rating": 102,
+          "rating": 103,
           "contest": "AtCoder Beginner Contest 478",
-          "place": 3382
+          "place": 3381
         },
         {
           "date": "2026-10-11",
-          "rating": 93,
+          "rating": 94,
           "contest": "AtCoder Beginner Contest 479",
           "place": 7341
         },
         {
           "date": "2026-10-17",
-          "rating": 266,
+          "rating": 270,
           "contest": "AtCoder Beginner Contest 480",
-          "place": 2796
+          "place": 2792
         },
         {
           "date": "2026-10-24",
-          "rating": 205,
+          "rating": 208,
           "contest": "SMBC Programming Contest #2 (AtCoder Beginner Contest 481）",
           "place": 8909
         },
         {
           "date": "2026-10-31",
-          "rating": 330,
+          "rating": 335,
           "contest": "AtCoder Beginner Contest 482",
-          "place": 2559
+          "place": 2556
         },
         {
           "date": "2026-11-07",
-          "rating": 543,
+          "rating": 550,
           "contest": "AtCoder Beginner Contest 483",
-          "place": 1893
+          "place": 1887
         },
         {
           "date": "2026-11-14",
-          "rating": 691,
+          "rating": 699,
           "contest": "AtCoder Beginner Contest 484",
           "place": 2009
         },
         {
           "date": "2026-11-21",
-          "rating": 587,
+          "rating": 595,
           "contest": "AtCoder Beginner Contest 485",
-          "place": 9007
+          "place": 8991
         },
         {
           "date": "2026-11-28",
-          "rating": 610,
+          "rating": 617,
           "contest": "AtCoder Beginner Contest 486",
           "place": 4279
         },
         {
           "date": "2026-12-05",
-          "rating": 759,
+          "rating": 766,
           "contest": "AtCoder Beginner Contest 487",
           "place": 1432
         },
         {
           "date": "2026-12-12",
-          "rating": 957,
+          "rating": 966,
           "contest": "AtCoder Beginner Contest 488",
           "place": 562
         }
       ],
       "latest_contest_url": "https://atcoder.jp/contests/abc488",
-      "top_percent": 13.43,
-      "updated_at": "2026-12-14T05:42:50Z"
+      "top_percent": 13.38,
+      "updated_at": "2026-12-14T19:43:23Z"
     },
     "solvedac": {
       "username": "parkdm378",

@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">AtCoder coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 957 provisional, algorithm rank #16,817, 12 rated contests; updated 2026-12-14 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 966 provisional, algorithm rank #16,759, 12 rated contests; updated 2026-12-14 UTC.</desc>
 <rect x="0.5" y="0.5" width="599" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="36" fill="#7CE09B" font-size="27" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="580" y="36" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="end">ParkDM</text>
-<text x="20" y="95" fill="#7CE09B" font-size="52" font-weight="600" text-anchor="start">957</text>
+<text x="20" y="95" fill="#7CE09B" font-size="52" font-weight="600" text-anchor="start">966</text>
 <text x="20" y="121" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Provisional</text>
 <text x="20" y="154" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Rank</text>
 <text x="306.0" y="154" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Contests</text>
-<text x="20" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">#16,817</text>
+<text x="20" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">#16,759</text>
 <text x="306.0" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">12</text>
-<text x="20" y="211" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Peak 957</text>
+<text x="20" y="211" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Peak 966</text>
 <path d="M 20 244 H 580" stroke="#34465E"/>
-<polyline points="20.0,243.95 70.91,241.23 121.82,241.47 172.73,236.77 223.64,238.43 274.55,235.03 325.45,229.25 376.36,225.23 427.27,228.05 478.18,227.43 529.09,223.38 580.0,218.0" fill="none" stroke="#7CE09B" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="20.0,243.95 70.91,241.23 121.82,241.47 172.73,236.73 223.64,238.4 274.55,234.98 325.45,229.2 376.36,225.19 427.27,227.99 478.18,227.39 529.09,223.38 580.0,218.0" fill="none" stroke="#7CE09B" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="20.0" cy="243.95" r="3.2" fill="#B0BEC5"/>
 <circle cx="70.91" cy="241.23" r="3.2" fill="#B0BEC5"/>
 <circle cx="121.82" cy="241.47" r="3.2" fill="#B0BEC5"/>
-<circle cx="172.73" cy="236.77" r="3.2" fill="#B0BEC5"/>
-<circle cx="223.64" cy="238.43" r="3.2" fill="#B0BEC5"/>
-<circle cx="274.55" cy="235.03" r="3.2" fill="#B0BEC5"/>
-<circle cx="325.45" cy="229.25" r="3.2" fill="#D49160"/>
-<circle cx="376.36" cy="225.23" r="3.2" fill="#D49160"/>
-<circle cx="427.27" cy="228.05" r="3.2" fill="#D49160"/>
-<circle cx="478.18" cy="227.43" r="3.2" fill="#D49160"/>
+<circle cx="172.73" cy="236.73" r="3.2" fill="#B0BEC5"/>
+<circle cx="223.64" cy="238.4" r="3.2" fill="#B0BEC5"/>
+<circle cx="274.55" cy="234.98" r="3.2" fill="#B0BEC5"/>
+<circle cx="325.45" cy="229.2" r="3.2" fill="#D49160"/>
+<circle cx="376.36" cy="225.19" r="3.2" fill="#D49160"/>
+<circle cx="427.27" cy="227.99" r="3.2" fill="#D49160"/>
+<circle cx="478.18" cy="227.39" r="3.2" fill="#D49160"/>
 <circle cx="529.09" cy="223.38" r="3.2" fill="#D49160"/>
 <circle cx="580.0" cy="218.0" r="3.2" fill="#7CE09B"/>
 <text x="20" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="start">09-26</text>
