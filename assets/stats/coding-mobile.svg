@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="628" viewBox="0 0 360 628" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">Coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 966 provisional, algorithm rank #16,759, 12 rated contests; updated 2026-12-14 UTC. solved.ac parkdm378: Silver I, AC Rating 734, 84 problems solved (Bronze 13, Silver 62, Gold 9), CLASS 2, streak 21d (max 21d); updated 2026-12-14 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 966 provisional, algorithm rank #16,759, 12 rated contests; updated 2026-12-15 UTC. solved.ac parkdm378: Silver I, AC Rating 734, 84 problems solved (Bronze 13, Silver 62, Gold 9), CLASS 2, streak 21d (max 21d); updated 2026-12-14 UTC.</desc>
 <rect x="0.5" y="0.5" width="359" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="36" fill="#7CE09B" font-size="27" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="340" y="36" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="end">ParkDM</text>
@@ -27,7 +27,7 @@
 <circle cx="340.0" cy="218.0" r="3.2" fill="#7CE09B"/>
 <text x="20" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="start">09-26</text>
 <text x="340" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="end">12-12</text>
-<text x="20" y="292" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-14 UTC</text>
+<text x="20" y="292" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-15 UTC</text>
 <rect x="0.5" y="320.5" width="359" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="356" fill="#C4D4E4" font-size="27" font-weight="600" text-anchor="start">solved.ac</text>
 <text x="340" y="356" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="end">parkdm378</text>
