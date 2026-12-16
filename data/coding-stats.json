@@ -85,27 +85,27 @@
       ],
       "latest_contest_url": "https://atcoder.jp/contests/abc488",
       "top_percent": 13.38,
-      "updated_at": "2026-12-15T23:29:34Z"
+      "updated_at": "2026-12-16T03:26:36Z"
     },
     "solvedac": {
       "username": "parkdm378",
       "profile_url": "https://solved.ac/u/parkdm378",
-      "tier": 10,
-      "tier_name": "Silver I",
-      "rating": 734,
-      "solved": 84,
-      "class": 2,
+      "tier": 11,
+      "tier_name": "Gold V",
+      "rating": 903,
+      "solved": 96,
+      "class": 3,
       "class_decoration": "",
-      "current_streak": 21,
-      "max_streak": 21,
-      "top_rated_count": 84,
+      "current_streak": 24,
+      "max_streak": 24,
+      "top_rated_count": 96,
       "tier_counts": {
         "Bronze": 13,
-        "Silver": 62,
-        "Gold": 9,
+        "Silver": 72,
+        "Gold": 11,
         "Platinum+": 0
       },
-      "updated_at": "2026-12-14T00:02:11Z"
+      "updated_at": "2026-12-16T03:26:36Z"
     }
   }
 }
