@@ -158,5 +158,5 @@ def readme_block(record):
 <a href="{profile}?tab=repositories"><picture><source media="(max-width: 480px)" srcset="{base}github-languages.svg?v={version}" width="100%" /><source media="(max-width: 1000px)" srcset="{base}github-languages-tablet.svg?v={version}" width="100%" /><img src="{base}github-languages.svg?v={version}" width="32.5%" alt="Language distribution by code bytes in public non-fork repositories. This measures code volume, not skill." /></picture></a>
 </p>
 
-<p><sub>Twice daily · <a href="docs/profile-statistics.md">Details</a></sub></p>
+<p><sub>Daily 09:00 KST | <a href="docs/profile-statistics.md">Details</a></sub></p>
 <!-- github-stats:end -->'''
