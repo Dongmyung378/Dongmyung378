@@ -1,6 +1,6 @@
 # Profile statistics
 
-The profile combines GitHub activity with AtCoder and solved.ac coding practice. All profile statistics cards (GitHub activity, AtCoder, and solved.ac) are refreshed daily at **09:00 KST (00:00 UTC)** via `scripts/update_github_stats.py` and `scripts/update_coding_stats.py` from a local Antigravity scheduled automation. GitHub Actions is disabled for this repository. Each card displays its last successful refresh.
+The profile combines GitHub activity with AtCoder and solved.ac coding practice. All profile statistics cards (GitHub activity, AtCoder, and solved.ac) are refreshed daily at **13:00 KST (04:00 UTC)** via `scripts/update_github_stats.py` and `scripts/update_coding_stats.py` from a local Antigravity scheduled automation. GitHub Actions is disabled for this repository. Each card displays its last successful refresh.
 
 ## GitHub activity
 
@@ -22,7 +22,7 @@ Languages describe code volume, not proficiency, personal authorship of every li
 
 ## Refresh and failure handling
 
-All profile statistics run locally on a daily 09:00 KST schedule via Antigravity automation. GitHub cards (`scripts/update_github_stats.py`) use authenticated GitHub CLI (`gh auth token`) or `GH_TOKEN` in the process environment. Coding practice cards (`scripts/update_coding_stats.py`) fetch AtCoder and solved.ac directly (and optionally support official solved.ac API v4 via `SOLVEDAC_CLIENT_ID` and `SOLVEDAC_CLIENT_SECRET`).
+All profile statistics run locally on a daily 13:00 KST schedule via Antigravity automation. GitHub cards (`scripts/update_github_stats.py`) use authenticated GitHub CLI (`gh auth token`) or `GH_TOKEN` in the process environment. Coding practice cards (`scripts/update_coding_stats.py`) fetch AtCoder and solved.ac directly (and optionally support official solved.ac API v4 via `SOLVEDAC_CLIENT_ID` and `SOLVEDAC_CLIENT_SECRET`).
 
 ```bash
 python -m unittest discover -s tests -v
