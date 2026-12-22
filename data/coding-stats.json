@@ -6,7 +6,7 @@
       "profile_url": "https://atcoder.jp/users/ParkDM",
       "rating": 968,
       "highest_rating": 968,
-      "rank": 16729,
+      "rank": 16661,
       "rated_contests": 13,
       "provisional": true,
       "history": [
@@ -90,28 +90,28 @@
         }
       ],
       "latest_contest_url": "https://atcoder.jp/contests/abc489",
-      "top_percent": 13.38,
-      "updated_at": "2026-12-21T04:01:04Z"
+      "top_percent": 13.39,
+      "updated_at": "2026-12-22T04:01:04Z"
     },
     "solvedac": {
       "username": "parkdm378",
       "profile_url": "https://solved.ac/u/parkdm378",
       "tier": 12,
       "tier_name": "Gold IV",
-      "rating": 1037,
-      "solved": 112,
+      "rating": 1050,
+      "solved": 116,
       "class": 3,
       "class_decoration": "",
-      "current_streak": 28,
-      "max_streak": 28,
-      "top_rated_count": 112,
+      "current_streak": 29,
+      "max_streak": 29,
+      "top_rated_count": 116,
       "tier_counts": {
         "Bronze": 13,
-        "Silver": 80,
-        "Gold": 19,
+        "Silver": 83,
+        "Gold": 20,
         "Platinum+": 0
       },
-      "updated_at": "2026-12-21T04:01:04Z"
+      "updated_at": "2026-12-22T04:01:04Z"
     }
   }
 }
