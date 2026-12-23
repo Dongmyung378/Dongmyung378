@@ -91,27 +91,27 @@
       ],
       "latest_contest_url": "https://atcoder.jp/contests/abc489",
       "top_percent": 13.39,
-      "updated_at": "2026-12-22T04:01:04Z"
+      "updated_at": "2026-12-23T04:01:04Z"
     },
     "solvedac": {
       "username": "parkdm378",
       "profile_url": "https://solved.ac/u/parkdm378",
       "tier": 12,
       "tier_name": "Gold IV",
-      "rating": 1050,
-      "solved": 116,
+      "rating": 1071,
+      "solved": 120,
       "class": 3,
       "class_decoration": "",
-      "current_streak": 29,
-      "max_streak": 29,
-      "top_rated_count": 116,
+      "current_streak": 30,
+      "max_streak": 30,
+      "top_rated_count": 120,
       "tier_counts": {
         "Bronze": 13,
-        "Silver": 83,
-        "Gold": 20,
+        "Silver": 84,
+        "Gold": 23,
         "Platinum+": 0
       },
-      "updated_at": "2026-12-22T04:01:04Z"
+      "updated_at": "2026-12-23T04:01:04Z"
     }
   }
 }
