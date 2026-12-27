@@ -4,11 +4,11 @@
     "atcoder": {
       "username": "ParkDM",
       "profile_url": "https://atcoder.jp/users/ParkDM",
-      "rating": 968,
+      "rating": 870,
       "highest_rating": 968,
-      "rank": 16661,
-      "rated_contests": 13,
-      "provisional": true,
+      "rank": 19756,
+      "rated_contests": 14,
+      "provisional": false,
       "history": [
         {
           "date": "2026-09-26",
@@ -87,31 +87,37 @@
           "rating": 968,
           "contest": "UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489)",
           "place": 2592
+        },
+        {
+          "date": "2026-12-26",
+          "rating": 870,
+          "contest": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+          "place": 8098
         }
       ],
-      "latest_contest_url": "https://atcoder.jp/contests/abc489",
-      "top_percent": 13.39,
-      "updated_at": "2026-12-26T04:01:06Z"
+      "latest_contest_url": "https://atcoder.jp/contests/abc490",
+      "top_percent": 15.81,
+      "updated_at": "2026-12-27T04:01:05Z"
     },
     "solvedac": {
       "username": "parkdm378",
       "profile_url": "https://solved.ac/u/parkdm378",
       "tier": 13,
       "tier_name": "Gold III",
-      "rating": 1196,
-      "solved": 132,
+      "rating": 1199,
+      "solved": 136,
       "class": 4,
       "class_decoration": "",
-      "current_streak": 33,
-      "max_streak": 33,
-      "top_rated_count": 132,
+      "current_streak": 34,
+      "max_streak": 34,
+      "top_rated_count": 136,
       "tier_counts": {
         "Bronze": 13,
-        "Silver": 84,
+        "Silver": 88,
         "Gold": 35,
         "Platinum+": 0
       },
-      "updated_at": "2026-12-26T04:01:06Z"
+      "updated_at": "2026-12-27T04:01:05Z"
     }
   }
 }
