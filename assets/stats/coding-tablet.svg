@@ -37,19 +37,25 @@
 <text x="386.0" y="154" fill="#B6C5D6" font-size="13" font-weight="400" text-anchor="start">Streak</text>
 <text x="280" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">150</text>
 <text x="386.0" y="183" fill="#EEF4FC" font-size="19" font-weight="600" text-anchor="start">37d</text>
-<defs><clipPath id="solvedac-bar"><rect x="280" y="195" width="200" height="10" rx="5"/></clipPath></defs>
-<rect x="280" y="195" width="200" height="10" rx="5" fill="#293A50"/>
-<rect x="280" y="195" width="17.333333333333332" height="10" fill="#E5A97C" clip-path="url(#solvedac-bar)"/>
-<rect x="297.3333333333333" y="195" width="126.66666666666667" height="10" fill="#C4D4E4" clip-path="url(#solvedac-bar)"/>
-<rect x="424.0" y="195" width="50.666666666666664" height="10" fill="#FFE599" clip-path="url(#solvedac-bar)"/>
-<rect x="474.6666666666667" y="195" width="2.6666666666666665" height="10" fill="#7CECC4" clip-path="url(#solvedac-bar)"/>
-<rect x="477.33333333333337" y="195" width="2.6666666666666665" height="10" fill="#7AD7FF" clip-path="url(#solvedac-bar)"/>
-<text x="280.0" y="224" fill="#E5A97C" font-size="12" font-weight="400" text-anchor="start">Brz 13</text>
-<text x="380.0" y="224" fill="#C4D4E4" font-size="12" font-weight="400" text-anchor="middle">Slv 95</text>
-<text x="480.0" y="224" fill="#FFE599" font-size="12" font-weight="400" text-anchor="end">Gld 38</text>
-<text x="280.0" y="244" fill="#7CECC4" font-size="12" font-weight="400" text-anchor="start">Plt 2</text>
-<text x="380.0" y="244" fill="#7AD7FF" font-size="12" font-weight="400" text-anchor="middle">Dia 2</text>
-<text x="480.0" y="244" fill="#FF7EA0" font-size="12" font-weight="400" text-anchor="end">Rby 0</text>
+<defs><clipPath id="solvedac-bar"><rect x="280" y="200" width="200" height="10" rx="5"/></clipPath></defs>
+<rect x="280" y="200" width="200" height="10" rx="5" fill="#293A50"/>
+<rect x="280" y="200" width="17.333333333333332" height="10" fill="#E5A97C" clip-path="url(#solvedac-bar)"/>
+<rect x="297.3333333333333" y="200" width="126.66666666666667" height="10" fill="#C4D4E4" clip-path="url(#solvedac-bar)"/>
+<rect x="424.0" y="200" width="50.666666666666664" height="10" fill="#FFE599" clip-path="url(#solvedac-bar)"/>
+<rect x="474.6666666666667" y="200" width="2.6666666666666665" height="10" fill="#7CECC4" clip-path="url(#solvedac-bar)"/>
+<rect x="477.33333333333337" y="200" width="2.6666666666666665" height="10" fill="#7AD7FF" clip-path="url(#solvedac-bar)"/>
+<rect x="280.00" y="221" width="30.00" height="20" rx="5" fill="#E5A97C" fill-opacity="0.12" stroke="#E5A97C" stroke-opacity="0.32"/>
+<text x="295.00" y="234.50" font-size="10" text-anchor="middle"><tspan fill="#E5A97C" font-weight="700">B</tspan><tspan fill="#EEF4FC" font-weight="500"> 13</tspan></text>
+<rect x="314.00" y="221" width="30.00" height="20" rx="5" fill="#C4D4E4" fill-opacity="0.12" stroke="#C4D4E4" stroke-opacity="0.32"/>
+<text x="329.00" y="234.50" font-size="10" text-anchor="middle"><tspan fill="#C4D4E4" font-weight="700">S</tspan><tspan fill="#EEF4FC" font-weight="500"> 95</tspan></text>
+<rect x="348.00" y="221" width="30.00" height="20" rx="5" fill="#FFE599" fill-opacity="0.12" stroke="#FFE599" stroke-opacity="0.32"/>
+<text x="363.00" y="234.50" font-size="10" text-anchor="middle"><tspan fill="#FFE599" font-weight="700">G</tspan><tspan fill="#EEF4FC" font-weight="500"> 38</tspan></text>
+<rect x="382.00" y="221" width="30.00" height="20" rx="5" fill="#7CECC4" fill-opacity="0.12" stroke="#7CECC4" stroke-opacity="0.32"/>
+<text x="397.00" y="234.50" font-size="10" text-anchor="middle"><tspan fill="#7CECC4" font-weight="700">P</tspan><tspan fill="#EEF4FC" font-weight="500"> 2</tspan></text>
+<rect x="416.00" y="221" width="30.00" height="20" rx="5" fill="#7AD7FF" fill-opacity="0.12" stroke="#7AD7FF" stroke-opacity="0.32"/>
+<text x="431.00" y="234.50" font-size="10" text-anchor="middle"><tspan fill="#7AD7FF" font-weight="700">D</tspan><tspan fill="#EEF4FC" font-weight="500"> 2</tspan></text>
+<rect x="450.00" y="221" width="30.00" height="20" rx="5" fill="#162335" stroke="#26364C"/>
+<text x="465.00" y="234.50" font-size="10" text-anchor="middle" opacity="0.45"><tspan fill="#FF7EA0" font-weight="700">R</tspan><tspan fill="#B6C5D6" font-weight="400"> 0</tspan></text>
 <text x="280" y="268" fill="#B6C5D6" font-size="12" font-weight="400" text-anchor="start">CLASS 4 · Max 37d</text>
 <text x="280" y="292" fill="#A6B9D0" font-size="11" font-weight="400" text-anchor="start">2026-12-30 UTC</text>
 </svg>

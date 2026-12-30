@@ -2,10 +2,6 @@
 from html import escape
 
 TIER_GROUPS = ("Bronze", "Silver", "Gold", "Platinum", "Diamond", "Ruby")
-TIER_ROWS = (
-    ("Bronze", "Silver", "Gold"),
-    ("Platinum", "Diamond", "Ruby"),
-)
 TIER_COLORS = {
     "Bronze": "#E5A97C",
     "Silver": "#C4D4E4",
@@ -14,13 +10,13 @@ TIER_COLORS = {
     "Diamond": "#7AD7FF",
     "Ruby": "#FF7EA0",
 }
-TIER_SHORT = {
-    "Bronze": "Brz",
-    "Silver": "Slv",
-    "Gold": "Gld",
-    "Platinum": "Plt",
-    "Diamond": "Dia",
-    "Ruby": "Rby",
+TIER_INITIAL = {
+    "Bronze": "B",
+    "Silver": "S",
+    "Gold": "G",
+    "Platinum": "P",
+    "Diamond": "D",
+    "Ruby": "R",
 }
 PRIMARY = "#EEF4FC"
 MUTED = "#B6C5D6"
@@ -135,7 +131,7 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
             text(center+6, y+183, streak_val, body+5, PRIMARY, weight=600),
         ]
         bar_width = right - left
-        bar_y, bar_height = y + 195, 10
+        bar_y, bar_height = y + 200, 10
         lines.append(f'<defs><clipPath id="solvedac-bar"><rect x="{left}" y="{bar_y}" width="{bar_width}" height="{bar_height}" rx="5"/></clipPath></defs>')
         lines.append(f'<rect x="{left}" y="{bar_y}" width="{bar_width}" height="{bar_height}" rx="5" fill="#293A50"/>')
         tier_counts = normalize_tier_counts(record["tier_counts"])
@@ -147,14 +143,39 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
             if segment:
                 lines.append(f'<rect x="{px}" y="{bar_y}" width="{segment}" height="{bar_height}" fill="{TIER_COLORS[group]}" clip-path="url(#solvedac-bar)"/>')
             px += segment
-        bar_label_size = 12 if compact else 15 if mobile else 14
-        anchors = ("start", "middle", "end")
-        fracs = (0.0, 0.50, 1.0) if compact else (0.0, 0.52, 1.0)
-        for row_idx, row_groups in enumerate(TIER_ROWS):
-            row_y = y + 224 + row_idx * 20
-            for group, frac, anchor in zip(row_groups, fracs, anchors):
-                label = TIER_SHORT[group] if compact else group
-                lines.append(text(left + bar_width * frac, row_y, f'{label} {tier_counts[group]}', bar_label_size, TIER_COLORS[group], anchor=anchor))
+        pill_gap = 4 if compact else (8 if bar_width >= 480 else 6)
+        pill_w = (bar_width - pill_gap * (len(TIER_GROUPS) - 1)) / len(TIER_GROUPS)
+        pill_h = 20 if compact else 24
+        pill_y = y + 221
+        pill_rx = 5 if compact else 7
+        pill_font = 10 if compact else (14 if bar_width >= 480 else 13)
+        pill_text_y = pill_y + pill_h / 2 + pill_font * 0.35
+        for i, group in enumerate(TIER_GROUPS):
+            count = tier_counts[group]
+            color = TIER_COLORS[group]
+            bx = left + i * (pill_w + pill_gap)
+            cx = bx + pill_w / 2
+            initial = TIER_INITIAL[group]
+            if count > 0:
+                lines.append(
+                    f'<rect x="{bx:.2f}" y="{pill_y}" width="{pill_w:.2f}" height="{pill_h}" rx="{pill_rx}" '
+                    f'fill="{color}" fill-opacity="0.12" stroke="{color}" stroke-opacity="0.32"/>'
+                )
+                lines.append(
+                    f'<text x="{cx:.2f}" y="{pill_text_y:.2f}" font-size="{pill_font}" text-anchor="middle">'
+                    f'<tspan fill="{color}" font-weight="700">{initial}</tspan>'
+                    f'<tspan fill="{PRIMARY}" font-weight="500"> {count}</tspan></text>'
+                )
+            else:
+                lines.append(
+                    f'<rect x="{bx:.2f}" y="{pill_y}" width="{pill_w:.2f}" height="{pill_h}" rx="{pill_rx}" '
+                    f'fill="#162335" stroke="#26364C"/>'
+                )
+                lines.append(
+                    f'<text x="{cx:.2f}" y="{pill_text_y:.2f}" font-size="{pill_font}" text-anchor="middle" opacity="0.45">'
+                    f'<tspan fill="{color}" font-weight="700">{initial}</tspan>'
+                    f'<tspan fill="{MUTED}" font-weight="400"> {count}</tspan></text>'
+                )
         if record["class"] > 0:
             cls = class_badge(record["class"], record.get("class_decoration", ""))
             footer_info = f'{cls} · Max {record["max_streak"]:,}d'
