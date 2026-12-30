@@ -111,7 +111,14 @@ class RefreshTests(unittest.TestCase):
                 "current_streak": 12,
                 "max_streak": 12,
                 "top_rated_count": 48,
-                "tier_counts": {"Bronze": 13, "Silver": 33, "Gold": 2, "Platinum+": 0},
+                "tier_counts": {
+                    "Bronze": 13,
+                    "Silver": 33,
+                    "Gold": 2,
+                    "Platinum": 4,
+                    "Diamond": 1,
+                    "Ruby": 0,
+                },
                 "updated_at": "2026-12-04T07:00:00Z",
             },
         }
@@ -121,6 +128,12 @@ class RefreshTests(unittest.TestCase):
         self.assertIn("Silver IV", cards["solvedac.svg"])
         self.assertIn("Rating 341", cards["solvedac.svg"])
         self.assertIn("Bronze 13", cards["solvedac.svg"])
+        self.assertIn("Platinum 4", cards["solvedac.svg"])
+        self.assertIn("Diamond 1", cards["solvedac.svg"])
+        self.assertIn("Ruby 0", cards["solvedac.svg"])
+        self.assertIn("Plt 4", cards["coding-tablet.svg"])
+        self.assertIn("Dia 1", cards["coding-tablet.svg"])
+        self.assertIn("Rby 0", cards["coding-tablet.svg"])
         self.assertIn('fill="#C4D4E4" font-size="48" font-weight="600" text-anchor="start">Silver IV', cards["solvedac.svg"])
         self.assertNotIn("#FF9EA8", cards["solvedac.svg"])
         self.assertIn('fill="#D49160" font-size="52" font-weight="600" text-anchor="start">587', cards["atcoder.svg"])

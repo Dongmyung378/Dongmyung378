@@ -97,7 +97,7 @@
       ],
       "latest_contest_url": "https://atcoder.jp/contests/abc490",
       "top_percent": 15.81,
-      "updated_at": "2026-12-30T04:01:06Z"
+      "updated_at": "2026-12-30T04:06:20Z"
     },
     "solvedac": {
       "username": "parkdm378",
@@ -115,9 +115,11 @@
         "Bronze": 13,
         "Silver": 95,
         "Gold": 38,
-        "Platinum+": 4
+        "Platinum": 2,
+        "Diamond": 2,
+        "Ruby": 0
       },
-      "updated_at": "2026-12-30T04:01:06Z"
+      "updated_at": "2026-12-30T04:06:20Z"
     }
   }
 }

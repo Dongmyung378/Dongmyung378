@@ -1,20 +1,37 @@
 """Render public coding statistics as self-contained, accessible SVG cards."""
 from html import escape
 
+TIER_GROUPS = ("Bronze", "Silver", "Gold", "Platinum", "Diamond", "Ruby")
+TIER_ROWS = (
+    ("Bronze", "Silver", "Gold"),
+    ("Platinum", "Diamond", "Ruby"),
+)
 TIER_COLORS = {
     "Bronze": "#E5A97C",
     "Silver": "#C4D4E4",
     "Gold": "#FFE599",
-    "Platinum+": "#9CE5B8",
+    "Platinum": "#7CECC4",
+    "Diamond": "#7AD7FF",
+    "Ruby": "#FF7EA0",
 }
 TIER_SHORT = {
     "Bronze": "Brz",
     "Silver": "Slv",
     "Gold": "Gld",
-    "Platinum+": "Plt+",
+    "Platinum": "Plt",
+    "Diamond": "Dia",
+    "Ruby": "Rby",
 }
 PRIMARY = "#EEF4FC"
 MUTED = "#B6C5D6"
+
+
+def normalize_tier_counts(tier_counts):
+    """Return counts for all six solved.ac tier groups, supporting legacy Platinum+ snapshots."""
+    normalized = {group: tier_counts.get(group, 0) for group in TIER_GROUPS}
+    if "Platinum" not in tier_counts and "Platinum+" in tier_counts:
+        normalized["Platinum"] = tier_counts["Platinum+"]
+    return normalized
 
 
 def text(x, y, value, size=14, color="#E6EEF8", weight=400, anchor="start"):
@@ -118,30 +135,26 @@ def panel(x, y, width, record, platform, compact=False, mobile=False):
             text(center+6, y+183, streak_val, body+5, PRIMARY, weight=600),
         ]
         bar_width = right - left
-        lines.append(f'<rect x="{left}" y="{y+205}" width="{bar_width}" height="12" rx="6" fill="#293A50"/>')
-        tier_counts = record["tier_counts"]
-        has_plat = tier_counts.get("Platinum+", 0) > 0
-        display_groups = ("Bronze", "Silver", "Gold", "Platinum+") if has_plat else ("Bronze", "Silver", "Gold")
-        total_bar = sum(tier_counts.get(g, 0) for g in display_groups)
+        bar_y, bar_height = y + 195, 10
+        lines.append(f'<defs><clipPath id="solvedac-bar"><rect x="{left}" y="{bar_y}" width="{bar_width}" height="{bar_height}" rx="5"/></clipPath></defs>')
+        lines.append(f'<rect x="{left}" y="{bar_y}" width="{bar_width}" height="{bar_height}" rx="5" fill="#293A50"/>')
+        tier_counts = normalize_tier_counts(record["tier_counts"])
+        total_bar = sum(tier_counts[g] for g in TIER_GROUPS)
         px = left
-        for group in display_groups:
-            value = tier_counts.get(group, 0)
+        for group in TIER_GROUPS:
+            value = tier_counts[group]
             segment = bar_width * value / max(total_bar, 1)
             if segment:
-                lines.append(f'<rect x="{px}" y="{y+205}" width="{segment}" height="12" fill="{TIER_COLORS[group]}"/>')
+                lines.append(f'<rect x="{px}" y="{bar_y}" width="{segment}" height="{bar_height}" fill="{TIER_COLORS[group]}" clip-path="url(#solvedac-bar)"/>')
             px += segment
-        bar_label_size = small - 1 if (has_plat and not compact) else small
-        if len(display_groups) == 3:
-            for i, group in enumerate(display_groups):
-                px = left + bar_width * i / 2
-                anchor = ("start", "middle", "end")[i]
-                lines.append(text(px, y+242, f'{group} {tier_counts.get(group, 0)}', bar_label_size, TIER_COLORS[group], anchor=anchor))
-        else:
-            anchors = ("start", "middle", "middle", "end")
-            fracs = (0.0, 0.36, 0.67, 1.0)
-            for group, frac, anchor in zip(display_groups, fracs, anchors):
-                label = TIER_SHORT[group] if (compact or mobile) else group
-                lines.append(text(left + bar_width * frac, y+242, f'{label} {tier_counts.get(group, 0)}', bar_label_size, TIER_COLORS[group], anchor=anchor))
+        bar_label_size = 12 if compact else 15 if mobile else 14
+        anchors = ("start", "middle", "end")
+        fracs = (0.0, 0.50, 1.0) if compact else (0.0, 0.52, 1.0)
+        for row_idx, row_groups in enumerate(TIER_ROWS):
+            row_y = y + 224 + row_idx * 20
+            for group, frac, anchor in zip(row_groups, fracs, anchors):
+                label = TIER_SHORT[group] if compact else group
+                lines.append(text(left + bar_width * frac, row_y, f'{label} {tier_counts[group]}', bar_label_size, TIER_COLORS[group], anchor=anchor))
         if record["class"] > 0:
             cls = class_badge(record["class"], record.get("class_decoration", ""))
             footer_info = f'{cls} · Max {record["max_streak"]:,}d'
@@ -185,8 +198,8 @@ def alt_text(records, platform=None):
     rating = "unrated" if a["rating"] is None else str(a["rating"])
     status = " provisional" if a["provisional"] else ""
     rank = "unranked" if a["rank"] is None else f'#{a["rank"]:,}'
-    tc = s["tier_counts"]
-    tier_parts = [f'{k} {tc[k]}' for k in ("Bronze", "Silver", "Gold", "Platinum+") if k in tc and (k != "Platinum+" or tc[k] > 0)]
+    tc = normalize_tier_counts(s["tier_counts"])
+    tier_parts = [f'{k} {tc[k]}' for k in TIER_GROUPS]
     cls_part = f', {class_badge(s["class"], s.get("class_decoration", ""))}' if s["class"] > 0 else ""
     descriptions = {
         "atcoder": f'AtCoder {a["username"]}: algorithm rating {rating}{status}, algorithm rank {rank}, {a["rated_contests"]} rated contests; updated {a["updated_at"][:10]} UTC.',

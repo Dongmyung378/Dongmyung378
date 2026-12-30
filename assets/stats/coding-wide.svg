@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="304" viewBox="0 0 760 304" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">Coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 870, algorithm rank #19,754, 14 rated contests; updated 2026-12-30 UTC. solved.ac parkdm378: Gold II, AC Rating 1,277, 150 problems solved (Bronze 13, Silver 95, Gold 38, Platinum+ 4), CLASS 4, streak 37d (max 37d); updated 2026-12-30 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 870, algorithm rank #19,754, 14 rated contests; updated 2026-12-30 UTC. solved.ac parkdm378: Gold II, AC Rating 1,277, 150 problems solved (Bronze 13, Silver 95, Gold 38, Platinum 2, Diamond 2, Ruby 0), CLASS 4, streak 37d (max 37d); updated 2026-12-30 UTC.</desc>
 <rect x="0.5" y="0.5" width="369" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="36" fill="#7CE09B" font-size="23" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="350" y="36" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">ParkDM</text>
@@ -37,15 +37,19 @@
 <text x="581.0" y="154" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Streak</text>
 <text x="410" y="183" fill="#EEF4FC" font-size="24" font-weight="600" text-anchor="start">150</text>
 <text x="581.0" y="183" fill="#EEF4FC" font-size="24" font-weight="600" text-anchor="start">37d</text>
-<rect x="410" y="205" width="330" height="12" rx="6" fill="#293A50"/>
-<rect x="410" y="205" width="28.6" height="12" fill="#E5A97C"/>
-<rect x="438.6" y="205" width="209.0" height="12" fill="#C4D4E4"/>
-<rect x="647.6" y="205" width="83.6" height="12" fill="#FFE599"/>
-<rect x="731.2" y="205" width="8.8" height="12" fill="#9CE5B8"/>
-<text x="410.0" y="242" fill="#E5A97C" font-size="15" font-weight="400" text-anchor="start">Bronze 13</text>
-<text x="528.8" y="242" fill="#C4D4E4" font-size="15" font-weight="400" text-anchor="middle">Silver 95</text>
-<text x="631.1" y="242" fill="#FFE599" font-size="15" font-weight="400" text-anchor="middle">Gold 38</text>
-<text x="740.0" y="242" fill="#9CE5B8" font-size="15" font-weight="400" text-anchor="end">Platinum+ 4</text>
+<defs><clipPath id="solvedac-bar"><rect x="410" y="195" width="330" height="10" rx="5"/></clipPath></defs>
+<rect x="410" y="195" width="330" height="10" rx="5" fill="#293A50"/>
+<rect x="410" y="195" width="28.6" height="10" fill="#E5A97C" clip-path="url(#solvedac-bar)"/>
+<rect x="438.6" y="195" width="209.0" height="10" fill="#C4D4E4" clip-path="url(#solvedac-bar)"/>
+<rect x="647.6" y="195" width="83.6" height="10" fill="#FFE599" clip-path="url(#solvedac-bar)"/>
+<rect x="731.2" y="195" width="4.4" height="10" fill="#7CECC4" clip-path="url(#solvedac-bar)"/>
+<rect x="735.6" y="195" width="4.4" height="10" fill="#7AD7FF" clip-path="url(#solvedac-bar)"/>
+<text x="410.0" y="224" fill="#E5A97C" font-size="14" font-weight="400" text-anchor="start">Bronze 13</text>
+<text x="581.6" y="224" fill="#C4D4E4" font-size="14" font-weight="400" text-anchor="middle">Silver 95</text>
+<text x="740.0" y="224" fill="#FFE599" font-size="14" font-weight="400" text-anchor="end">Gold 38</text>
+<text x="410.0" y="244" fill="#7CECC4" font-size="14" font-weight="400" text-anchor="start">Platinum 2</text>
+<text x="581.6" y="244" fill="#7AD7FF" font-size="14" font-weight="400" text-anchor="middle">Diamond 2</text>
+<text x="740.0" y="244" fill="#FF7EA0" font-size="14" font-weight="400" text-anchor="end">Ruby 0</text>
 <text x="410" y="268" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">CLASS 4 · Max 37d</text>
 <text x="410" y="292" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2026-12-30 UTC</text>
 </svg>

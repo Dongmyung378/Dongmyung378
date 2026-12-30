@@ -268,7 +268,9 @@ def parse_solvedac_user(user: dict, handle: str) -> dict:
         "Bronze": sum(counts[1:6]),
         "Silver": sum(counts[6:11]),
         "Gold": sum(counts[11:16]),
-        "Platinum+": sum(counts[16:31]),
+        "Platinum": sum(counts[16:21]),
+        "Diamond": sum(counts[21:26]),
+        "Ruby": sum(counts[26:31]),
     }
 
     return {

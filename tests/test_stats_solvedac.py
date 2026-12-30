@@ -53,7 +53,14 @@ class SolvedAcParserTests(unittest.TestCase):
                 "current_streak": 12,
                 "max_streak": 12,
                 "top_rated_count": 48,
-                "tier_counts": {"Bronze": 13, "Silver": 33, "Gold": 2, "Platinum+": 0},
+                "tier_counts": {
+                    "Bronze": 13,
+                    "Silver": 33,
+                    "Gold": 2,
+                    "Platinum": 0,
+                    "Diamond": 0,
+                    "Ruby": 0,
+                },
             },
         )
 
@@ -71,7 +78,7 @@ class SolvedAcParserTests(unittest.TestCase):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
                 tier_name(bad)
 
-    def test_class_decorations_and_platinum_plus_counts(self):
+    def test_class_decorations_and_high_tier_counts(self):
         hist = [0] * 31
         hist[1] = 10
         hist[6] = 20
@@ -95,7 +102,10 @@ class SolvedAcParserTests(unittest.TestCase):
         self.assertEqual(result["tier_name"], "Platinum V")
         self.assertEqual(result["class"], 4)
         self.assertEqual(result["class_decoration"], "+")
-        self.assertEqual(result["tier_counts"], {"Bronze": 10, "Silver": 20, "Gold": 30, "Platinum+": 9})
+        self.assertEqual(
+            result["tier_counts"],
+            {"Bronze": 10, "Silver": 20, "Gold": 30, "Platinum": 5, "Diamond": 3, "Ruby": 1},
+        )
         self.assertEqual(result["top_rated_count"], 69)
 
         html_stars = _make_html(
@@ -173,7 +183,14 @@ class SolvedAcParserTests(unittest.TestCase):
                 "current_streak": 17,
                 "max_streak": 17,
                 "top_rated_count": 68,
-                "tier_counts": {"Bronze": 13, "Silver": 49, "Gold": 6, "Platinum+": 0},
+                "tier_counts": {
+                    "Bronze": 13,
+                    "Silver": 49,
+                    "Gold": 6,
+                    "Platinum": 0,
+                    "Diamond": 0,
+                    "Ruby": 0,
+                },
             },
         )
         unrated = {**payload, "tier": None, "rating": 0, "solvedCount": 0, "class": 0, "currentStreak": 0, "maxStreak": 0, "ratingProblemsHistogram": [0] * 31}
