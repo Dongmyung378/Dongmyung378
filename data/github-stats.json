@@ -2,22 +2,22 @@
   "schema_version": 1,
   "profile": {
     "username": "Dongmyung378",
-    "updated_at": "2026-12-28T04:00:58Z",
+    "updated_at": "2026-12-30T04:00:59Z",
     "created_at": "2025-11-19",
-    "period_start": "2025-12-29",
-    "period_end": "2026-12-28",
+    "period_start": "2025-12-31",
+    "period_end": "2026-12-30",
     "stars": 4,
     "public_repositories": 14,
-    "commits": 717,
+    "commits": 732,
     "repositories_committed_to": 14,
     "pull_requests": 0,
     "issues": 0,
-    "total_contributions": 732,
-    "active_days": 99,
+    "total_contributions": 747,
+    "active_days": 100,
     "streaks": {
-      "current": 7,
-      "current_start": "2026-12-21",
-      "current_end": "2026-12-27",
+      "current": 0,
+      "current_start": null,
+      "current_end": null,
       "longest": 27,
       "longest_start": "2026-09-01",
       "longest_end": "2026-09-27"
@@ -25,110 +25,110 @@
     "languages": [
       {
         "name": "Python",
-        "bytes": 5977050,
-        "percent": 59.72528198900612,
+        "bytes": 6166002,
+        "percent": 61.040525807630935,
         "color": "#3572A5"
       },
       {
         "name": "C++",
         "bytes": 2464152,
-        "percent": 24.622878019051775,
+        "percent": 24.393948258519114,
         "color": "#f34b7d"
       },
       {
         "name": "Jupyter Notebook",
-        "bytes": 525387,
-        "percent": 5.249895304265141,
+        "bytes": 430466,
+        "percent": 4.261411362225905,
         "color": "#DA5B0B"
       },
       {
         "name": "Java",
         "bytes": 362378,
-        "percent": 3.6210385117427597,
+        "percent": 3.5873721191004613,
         "color": "#b07219"
       },
       {
         "name": "PHP",
         "bytes": 268548,
-        "percent": 2.6834483612457007,
+        "percent": 2.6584991578964248,
         "color": "#4F5D95"
       },
       {
         "name": "HTML",
         "bytes": 242290,
-        "percent": 2.421067010166603,
+        "percent": 2.398557282000703,
         "color": "#e34c26"
       },
       {
         "name": "JavaScript",
         "bytes": 69283,
-        "percent": 0.6923058552370001,
+        "percent": 0.6858691822562001,
         "color": "#f1e05a"
       },
       {
         "name": "CSS",
         "bytes": 39968,
-        "percent": 0.39937763119542197,
+        "percent": 0.3956644411531805,
         "color": "#663399"
       },
       {
         "name": "TeX",
         "bytes": 12967,
-        "percent": 0.12957190111366684,
+        "percent": 0.1283672139820179,
         "color": "#3D6117"
       },
       {
         "name": "Shell",
-        "bytes": 11124,
-        "percent": 0.1111558439105753,
+        "bytes": 11011,
+        "percent": 0.10900373202406101,
         "color": "#89e051"
       },
       {
         "name": "PowerShell",
         "bytes": 9652,
-        "percent": 0.09644697999144848,
+        "percent": 0.09555026986615538,
         "color": "#012456"
       },
       {
         "name": "Prolog",
         "bytes": 7293,
-        "percent": 0.07287482646888041,
+        "percent": 0.07219727705489755,
         "color": "#74283c"
       },
       {
         "name": "Batchfile",
         "bytes": 5078,
-        "percent": 0.05074158354709649,
+        "percent": 0.05026981665772244,
         "color": "#C1F12E"
       },
       {
         "name": "CMake",
         "bytes": 4888,
-        "percent": 0.04884302094883963,
+        "percent": 0.04838890583358552,
         "color": "#DA3434"
       },
       {
         "name": "OpenEdge ABL",
         "bytes": 4494,
-        "percent": 0.04490600166613857,
+        "percent": 0.04448849075616476,
         "color": "#5ce600"
       },
       {
         "name": "Gnuplot",
         "bytes": 1569,
-        "percent": 0.015678130087710594,
+        "percent": 0.015532363595109592,
         "color": "#f0a9f0"
       },
       {
         "name": "Dockerfile",
         "bytes": 954,
-        "percent": 0.009532782730194969,
+        "percent": 0.009444152243297994,
         "color": "#384d54"
       },
       {
         "name": "C#",
         "bytes": 496,
-        "percent": 0.004956247624923171,
+        "percent": 0.004910167204062688,
         "color": "#7355dd"
       }
     ],
@@ -537,7 +537,9 @@
       "2026-12-25": 1,
       "2026-12-26": 7,
       "2026-12-27": 9,
-      "2026-12-28": 0
+      "2026-12-28": 15,
+      "2026-12-29": 0,
+      "2026-12-30": 0
     }
   }
 }
