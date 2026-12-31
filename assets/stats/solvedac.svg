@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="354" height="316" viewBox="8 0 354 316" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">solved.ac coding practice</title>
-<desc id="desc">solved.ac parkdm378: Gold II, AC Rating 1,277, 150 problems solved (Bronze 13, Silver 95, Gold 38, Platinum 2, Diamond 2, Ruby 0), CLASS 4, streak 37d (max 37d); updated 2026-12-30 UTC.</desc>
+<desc id="desc">solved.ac parkdm378: Gold II, AC Rating 1,279, 154 problems solved (Bronze 13, Silver 99, Gold 38, Platinum 2, Diamond 2, Ruby 0), CLASS 4, streak 38d (max 38d); updated 2026-12-31 UTC.</desc>
 <rect x="8.5" y="0.5" width="353" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="28" y="36" fill="#FFE599" font-size="27" font-weight="600" text-anchor="start">solved.ac</text>
 <text x="342" y="36" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="end">parkdm378</text>
 <text x="28" y="95" fill="#FFE599" font-size="48" font-weight="600" text-anchor="start">Gold II</text>
-<text x="28" y="121" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Rating 1,277</text>
+<text x="28" y="121" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Rating 1,279</text>
 <text x="28" y="154" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Solved</text>
 <text x="191.0" y="154" fill="#B6C5D6" font-size="18" font-weight="400" text-anchor="start">Streak</text>
-<text x="28" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">150</text>
-<text x="191.0" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">37d</text>
+<text x="28" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">154</text>
+<text x="191.0" y="183" fill="#EEF4FC" font-size="26" font-weight="600" text-anchor="start">38d</text>
 <defs><clipPath id="solvedac-bar"><rect x="28" y="200" width="314" height="10" rx="5"/></clipPath></defs>
 <rect x="28" y="200" width="314" height="10" rx="5" fill="#293A50"/>
-<rect x="28" y="200" width="27.213333333333335" height="10" fill="#E5A97C" clip-path="url(#solvedac-bar)"/>
-<rect x="55.21333333333334" y="200" width="198.86666666666667" height="10" fill="#C4D4E4" clip-path="url(#solvedac-bar)"/>
-<rect x="254.08" y="200" width="79.54666666666667" height="10" fill="#FFE599" clip-path="url(#solvedac-bar)"/>
-<rect x="333.62666666666667" y="200" width="4.1866666666666665" height="10" fill="#7CECC4" clip-path="url(#solvedac-bar)"/>
-<rect x="337.81333333333333" y="200" width="4.1866666666666665" height="10" fill="#7AD7FF" clip-path="url(#solvedac-bar)"/>
+<rect x="28" y="200" width="26.506493506493506" height="10" fill="#E5A97C" clip-path="url(#solvedac-bar)"/>
+<rect x="54.506493506493506" y="200" width="201.85714285714286" height="10" fill="#C4D4E4" clip-path="url(#solvedac-bar)"/>
+<rect x="256.3636363636364" y="200" width="77.48051948051948" height="10" fill="#FFE599" clip-path="url(#solvedac-bar)"/>
+<rect x="333.84415584415586" y="200" width="4.077922077922078" height="10" fill="#7CECC4" clip-path="url(#solvedac-bar)"/>
+<rect x="337.92207792207796" y="200" width="4.077922077922078" height="10" fill="#7AD7FF" clip-path="url(#solvedac-bar)"/>
 <rect x="28.00" y="221" width="47.33" height="24" rx="7" fill="#E5A97C" fill-opacity="0.12" stroke="#E5A97C" stroke-opacity="0.32"/>
 <text x="51.67" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#E5A97C" font-weight="700">B</tspan><tspan fill="#EEF4FC" font-weight="500"> 13</tspan></text>
 <rect x="81.33" y="221" width="47.33" height="24" rx="7" fill="#C4D4E4" fill-opacity="0.12" stroke="#C4D4E4" stroke-opacity="0.32"/>
-<text x="105.00" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#C4D4E4" font-weight="700">S</tspan><tspan fill="#EEF4FC" font-weight="500"> 95</tspan></text>
+<text x="105.00" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#C4D4E4" font-weight="700">S</tspan><tspan fill="#EEF4FC" font-weight="500"> 99</tspan></text>
 <rect x="134.67" y="221" width="47.33" height="24" rx="7" fill="#FFE599" fill-opacity="0.12" stroke="#FFE599" stroke-opacity="0.32"/>
 <text x="158.33" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#FFE599" font-weight="700">G</tspan><tspan fill="#EEF4FC" font-weight="500"> 38</tspan></text>
 <rect x="188.00" y="221" width="47.33" height="24" rx="7" fill="#7CECC4" fill-opacity="0.12" stroke="#7CECC4" stroke-opacity="0.32"/>
@@ -29,6 +29,6 @@
 <text x="265.00" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#7AD7FF" font-weight="700">D</tspan><tspan fill="#EEF4FC" font-weight="500"> 2</tspan></text>
 <rect x="294.67" y="221" width="47.33" height="24" rx="7" fill="#162335" stroke="#26364C"/>
 <text x="318.33" y="237.55" font-size="13" text-anchor="middle" opacity="0.45"><tspan fill="#FF7EA0" font-weight="700">R</tspan><tspan fill="#B6C5D6" font-weight="400"> 0</tspan></text>
-<text x="28" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="start">CLASS 4 · Max 37d</text>
-<text x="28" y="292" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-30 UTC</text>
+<text x="28" y="268" fill="#B6C5D6" font-size="17" font-weight="400" text-anchor="start">CLASS 4 · Max 38d</text>
+<text x="28" y="292" fill="#A6B9D0" font-size="16" font-weight="400" text-anchor="start">2026-12-31 UTC</text>
 </svg>
