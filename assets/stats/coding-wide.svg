@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="304" viewBox="0 0 760 304" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
 <title id="title">Coding practice</title>
-<desc id="desc">AtCoder ParkDM: algorithm rating 870, algorithm rank #19,754, 14 rated contests; updated 2027-01-01 UTC. solved.ac parkdm378: Gold II, AC Rating 1,283, 162 problems solved (Bronze 13, Silver 107, Gold 38, Platinum 2, Diamond 2, Ruby 0), CLASS 4, streak 40d (max 40d); updated 2027-01-01 UTC.</desc>
+<desc id="desc">AtCoder ParkDM: algorithm rating 870, algorithm rank #19,754, 14 rated contests; updated 2027-01-02 UTC. solved.ac parkdm378: Gold II, AC Rating 1,285, 166 problems solved (Bronze 13, Silver 111, Gold 38, Platinum 2, Diamond 2, Ruby 0), CLASS 4, streak 41d (max 41d); updated 2027-01-02 UTC.</desc>
 <rect x="0.5" y="0.5" width="369" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="20" y="36" fill="#7CE09B" font-size="23" font-weight="600" text-anchor="start">AtCoder</text>
 <text x="350" y="36" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">ParkDM</text>
@@ -27,27 +27,27 @@
 <circle cx="350.0" cy="220.63" r="3.2" fill="#7CE09B"/>
 <text x="20" y="268" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">10-11</text>
 <text x="350" y="268" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="end">12-26</text>
-<text x="20" y="292" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2027-01-01 UTC</text>
+<text x="20" y="292" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2027-01-02 UTC</text>
 <rect x="390.5" y="0.5" width="369" height="303" rx="14" fill="#101B2B" stroke="#34465E"/>
 <text x="410" y="36" fill="#FFE599" font-size="23" font-weight="600" text-anchor="start">solved.ac</text>
 <text x="740" y="36" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="end">parkdm378</text>
 <text x="410" y="95" fill="#FFE599" font-size="44" font-weight="600" text-anchor="start">Gold II</text>
-<text x="410" y="121" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Rating 1,283</text>
+<text x="410" y="121" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Rating 1,285</text>
 <text x="410" y="154" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Solved</text>
 <text x="581.0" y="154" fill="#B6C5D6" font-size="16" font-weight="400" text-anchor="start">Streak</text>
-<text x="410" y="183" fill="#EEF4FC" font-size="24" font-weight="600" text-anchor="start">162</text>
-<text x="581.0" y="183" fill="#EEF4FC" font-size="24" font-weight="600" text-anchor="start">40d</text>
+<text x="410" y="183" fill="#EEF4FC" font-size="24" font-weight="600" text-anchor="start">166</text>
+<text x="581.0" y="183" fill="#EEF4FC" font-size="24" font-weight="600" text-anchor="start">41d</text>
 <defs><clipPath id="solvedac-bar"><rect x="410" y="200" width="330" height="10" rx="5"/></clipPath></defs>
 <rect x="410" y="200" width="330" height="10" rx="5" fill="#293A50"/>
-<rect x="410" y="200" width="26.48148148148148" height="10" fill="#E5A97C" clip-path="url(#solvedac-bar)"/>
-<rect x="436.48148148148147" y="200" width="217.96296296296296" height="10" fill="#C4D4E4" clip-path="url(#solvedac-bar)"/>
-<rect x="654.4444444444445" y="200" width="77.4074074074074" height="10" fill="#FFE599" clip-path="url(#solvedac-bar)"/>
-<rect x="731.8518518518518" y="200" width="4.074074074074074" height="10" fill="#7CECC4" clip-path="url(#solvedac-bar)"/>
-<rect x="735.9259259259259" y="200" width="4.074074074074074" height="10" fill="#7AD7FF" clip-path="url(#solvedac-bar)"/>
+<rect x="410" y="200" width="25.843373493975903" height="10" fill="#E5A97C" clip-path="url(#solvedac-bar)"/>
+<rect x="435.8433734939759" y="200" width="220.66265060240963" height="10" fill="#C4D4E4" clip-path="url(#solvedac-bar)"/>
+<rect x="656.5060240963855" y="200" width="75.5421686746988" height="10" fill="#FFE599" clip-path="url(#solvedac-bar)"/>
+<rect x="732.0481927710844" y="200" width="3.9759036144578315" height="10" fill="#7CECC4" clip-path="url(#solvedac-bar)"/>
+<rect x="736.0240963855422" y="200" width="3.9759036144578315" height="10" fill="#7AD7FF" clip-path="url(#solvedac-bar)"/>
 <rect x="410.00" y="221" width="50.00" height="24" rx="7" fill="#E5A97C" fill-opacity="0.12" stroke="#E5A97C" stroke-opacity="0.32"/>
 <text x="435.00" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#E5A97C" font-weight="700">B</tspan><tspan fill="#EEF4FC" font-weight="500"> 13</tspan></text>
 <rect x="466.00" y="221" width="50.00" height="24" rx="7" fill="#C4D4E4" fill-opacity="0.12" stroke="#C4D4E4" stroke-opacity="0.32"/>
-<text x="491.00" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#C4D4E4" font-weight="700">S</tspan><tspan fill="#EEF4FC" font-weight="500"> 107</tspan></text>
+<text x="491.00" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#C4D4E4" font-weight="700">S</tspan><tspan fill="#EEF4FC" font-weight="500"> 111</tspan></text>
 <rect x="522.00" y="221" width="50.00" height="24" rx="7" fill="#FFE599" fill-opacity="0.12" stroke="#FFE599" stroke-opacity="0.32"/>
 <text x="547.00" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#FFE599" font-weight="700">G</tspan><tspan fill="#EEF4FC" font-weight="500"> 38</tspan></text>
 <rect x="578.00" y="221" width="50.00" height="24" rx="7" fill="#7CECC4" fill-opacity="0.12" stroke="#7CECC4" stroke-opacity="0.32"/>
@@ -56,6 +56,6 @@
 <text x="659.00" y="237.55" font-size="13" text-anchor="middle"><tspan fill="#7AD7FF" font-weight="700">D</tspan><tspan fill="#EEF4FC" font-weight="500"> 2</tspan></text>
 <rect x="690.00" y="221" width="50.00" height="24" rx="7" fill="#162335" stroke="#26364C"/>
 <text x="715.00" y="237.55" font-size="13" text-anchor="middle" opacity="0.45"><tspan fill="#FF7EA0" font-weight="700">R</tspan><tspan fill="#B6C5D6" font-weight="400"> 0</tspan></text>
-<text x="410" y="268" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">CLASS 4 · Max 40d</text>
-<text x="410" y="292" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2027-01-01 UTC</text>
+<text x="410" y="268" fill="#B6C5D6" font-size="15" font-weight="400" text-anchor="start">CLASS 4 · Max 41d</text>
+<text x="410" y="292" fill="#A6B9D0" font-size="14" font-weight="400" text-anchor="start">2027-01-02 UTC</text>
 </svg>
